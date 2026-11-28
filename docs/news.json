@@ -1,6 +1,114 @@
 {
- "updated": "2026-11-28T10:39:38+00:00",
+ "updated": "2026-11-28T19:00:26+00:00",
  "stories": [
+  {
+   "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+   "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+   "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and…",
+   "source": "Guardian Tech",
+   "category": "AI",
+   "when": "2026-11-28T18:37:22+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+   "source": "Simon Willison",
+   "category": "AI",
+   "when": "2026-11-28T17:45:40+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
+   "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
+   "summary": "Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the last line.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-11-28T13:00:00+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "On the Thélyson Orélien ‘scandal’ and the use of AI for writing",
+   "url": "https://www.r-bloggers.com/2026/11/on-the-thelyson-orelien-scandal-and-the-use-of-ai-for-writing/",
+   "summary": "Since the Thélyson Orélien 'scandal', I've been thinking about whether a classifier can actually detect a writing style. No, I'm not a Natural Language Processing expert (yet).",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-11-28T00:00:00+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it.",
+   "source": "The Verge",
+   "category": "Tech",
+   "when": "2026-11-28T18:54:58+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "Rotating bios in Matrix",
+   "url": "https://nexy.blog/2026/11/13/which-bio/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-11-28T18:53:02+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "This new sports app is designed specifically for women’s sports",
+   "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+   "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-11-28T16:43:39+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test",
+   "url": "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
+   "summary": "A packet of millet chips marketed as guilt-free could carry a warning for high salt. A snack claiming “no added.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-11-28T14:40:58+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "The safest way to eject a stuck disc from your PS5",
+   "url": "https://www.engadget.com/2326022/how-to-eject-stuck-disc-from-ps5/",
+   "summary": "Discs getting stuck in your PS5 is no fun, since you can't switch to another game. You can reclaim the disc by following a short process carefully.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-11-28T18:45:00+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "Why your tablet speakers sound muffled (and how to fix them)",
+   "url": "https://www.engadget.com/2326018/tablet-speaker-muffled-sound-fix/",
+   "summary": "Poor sound can make watching videos on your tablet frustrating. Learn how to narrow down what's causing the problem and what you might be able to do about it.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-11-28T18:30:00+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+   "url": "https://www.livemint.com/technology/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted-11795887335722.html",
+   "summary": "",
+   "source": "Livemint Tech",
+   "category": "Security",
+   "when": "2026-11-28T17:35:35+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
+  {
+   "title": "UK Department for Work and Pensions hit by cyber attack",
+   "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
+   "summary": "Agency says it has taken most of its online services down while it investigates.",
+   "source": "Financial Times Tech",
+   "category": "Security",
+   "when": "2026-11-28T17:33:49+00:00",
+   "batch": "2026-11-28T19:00:26+00:00"
+  },
   {
    "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
    "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-11-21T00:00:00+00:00",
    "batch": "2026-11-22T09:57:21+00:00"
-  },
-  {
-   "title": "Passive 'ghost' radar can detect airborne threats without revealing its own position",
-   "url": "https://www.theregister.com/offbeat/2026/11/22/passive-ghost-radar-can-detect-airborne-threats-without-revealing-its-own-position/5311023",
-   "summary": "Kit piggybacks off TV and mobile signals and can be neatly stuffed into an SUV.",
-   "source": "The Register",
-   "category": "Tech",
-   "when": "2026-11-22T09:15:00+00:00",
-   "batch": "2026-11-22T09:57:21+00:00"
-  },
-  {
-   "title": "It will soon be too late to regulate use of autonomous weapons, warns Red Cross",
-   "url": "https://www.theguardian.com/science/2026/nov/22/red-cross-warns-too-late-regulate-autonomous-weapons-united-nations",
-   "summary": "Warning about putting ‘genie back in the bottle’ comes as UN conference fails to agree on regulation instrument The International Committee of the Red Cross and rights groups have warned that it will soon be too late to put the…",
-   "source": "Guardian Tech",
-   "category": "Tech",
-   "when": "2026-11-22T09:00:22+00:00",
-   "batch": "2026-11-22T09:57:21+00:00"
-  },
-  {
-   "title": "The GTA VI-Sized Hole In Indian Gaming",
-   "url": "https://inc42.com/features/the-gta-vi-sized-hole-in-indian-gaming/",
-   "summary": "At midnight on Thursday, when Grand Theft Auto VI finally launched, India was just another market waiting to play the.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-11-22T05:30:37+00:00",
-   "batch": "2026-11-22T09:57:21+00:00"
-  },
-  {
-   "title": "Indian Startup IPO Tracker 2026",
-   "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-   "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-11-21T23:31:54+00:00",
-   "batch": "2026-11-22T09:57:21+00:00"
-  },
-  {
-   "title": "No new Galaxy Watch in 2027 as Samsung eyes a two-year cycle for smartwatches",
-   "url": "https://www.digitaltrends.com/wearables/no-new-galaxy-watch-in-2027-as-samsung-plans-a-two-year-release-cycle-for-smartwatches/",
-   "summary": "This would be the first time Samsung has skipped a yearly smartwatch release since the Galaxy Watch brand debuted in 2018,. as rising costs and stagnant growth demand radical changes.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-22T09:18:08+00:00",
-   "batch": "2026-11-22T09:57:21+00:00"
-  },
-  {
-   "title": "Moto Tag 3 shows up in new colors before Motorola even announces it",
-   "url": "https://www.digitaltrends.com/phones/moto-tag-3-appears-in-new-color-options-before-motorola-has-even-announced-it/",
-   "summary": "Premature retailer listings show the unannounced Moto Tag 3 in Lucent White and Indigo Blue. It has the same model number and specs as the Moto Tag 2.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-22T09:08:36+00:00",
-   "batch": "2026-11-22T09:57:21+00:00"
-  },
-  {
-   "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-   "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-   "summary": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week.",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-11-22T05:06:55+00:00",
-   "batch": "2026-11-22T09:57:21+00:00"
-  },
-  {
-   "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-   "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-   "summary": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it.",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-11-22T05:03:41+00:00",
-   "batch": "2026-11-22T09:57:21+00:00"
-  },
-  {
-   "title": "Forget searching for GIFs, Gemini can now make its own",
-   "url": "https://www.digitaltrends.com/cool-tech/google-gemini-ai-gif-generation/",
-   "summary": "Gemini can now turn text prompts, photos, and videos into short looping GIFs using Google's Omni 1.2 Flash model.",
-   "source": "Digital Trends",
-   "category": "AI",
-   "when": "2026-11-21T20:35:18+00:00",
-   "batch": "2026-11-21T20:36:40+00:00"
-  },
-  {
-   "title": "Two groups verify mathematician’s claim that Claude helped prove mathematics problem",
-   "url": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
-   "summary": "Anthropic’s Levent Alpöge says it took six weeks for him using the AI tool to solve 19th-century Riemann hypothesis A mathematician at Anthropic has convincingly said that the San Francisco -based artificial intelligence (AI)…",
-   "source": "Guardian Tech",
-   "category": "AI",
-   "when": "2026-11-21T20:15:57+00:00",
-   "batch": "2026-11-21T20:36:40+00:00"
-  },
-  {
-   "title": "Agentic Data Quality: Why Your Data Needs It Twice",
-   "url": "https://montecarlo.ai/blog-agentic-data-quality",
-   "summary": "Agentic data quality means two things: quality for the data agents use, and agents that fix data issues. Here's why you need both, and how to start.",
-   "source": "Monte Carlo",
-   "category": "Data Engineering",
-   "when": "2026-11-20T17:01:41+00:00",
-   "batch": "2026-11-21T20:36:40+00:00"
-  },
-  {
-   "title": "Drowning in clicks: Scaling Black Friday pipelines with Managed Airflow agents",
-   "url": "https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/",
-   "summary": "When an Airflow pipeline fails in production, the hard part is rarely the fix. It's finding out what to fix. A task dies without a traceback. Is it the code, the data, or the environment?",
-   "source": "Google Cloud Data",
-   "category": "Data Engineering",
-   "when": "2026-11-20T17:00:00+00:00",
-   "batch": "2026-11-21T20:36:40+00:00"
   }
  ]
 }
