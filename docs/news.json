@@ -1,6 +1,114 @@
 {
- "updated": "2026-11-29T10:41:39+00:00",
+ "updated": "2026-11-29T19:27:37+00:00",
  "stories": [
+  {
+   "title": "Insanely dangerous flaw in electric trailer braking system found after Claude reverse-engineers software",
+   "url": "https://www.techradar.com/pro/security/insanely-dangerous-flaw-in-electric-trailer-braking-system-found-after-claude-reverse-engineers-software",
+   "summary": "Using Claude, cybersecurity researchers discovered how nearby attackers could remotely activate trailer brakes, exposing weaknesses in connected vehicle safety equipment.",
+   "source": "TechRadar",
+   "category": "AI",
+   "when": "2026-11-29T19:05:00+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "Internal OpenAI doc: 15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users' emotions (Kashmir Hill/New York Times)",
+   "url": "https://www.techmeme.com/261129/p12",
+   "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: 15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users' emotions — Kyle wanted to meet the woman he…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-11-29T18:50:01+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
+   "url": "https://www.techmeme.com/261129/p10",
+   "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more — Leopold Aschenbrenner's Q3…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-11-29T17:35:01+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "The TechBeat: 45 Agent Skills Turn Claude Into a Data Analyst That Writes SQL, Runs Stats and Builds Charts (11/29/2026)",
+   "url": "https://hackernoon.com/11-29-2026-techbeat?source=rss",
+   "summary": "11/29/2026: Trending stories on Hackernoon today!",
+   "source": "Hacker Noon",
+   "category": "BI & Analytics",
+   "when": "2026-11-29T15:01:00+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "If this app were around when I visited New Zealand, India, and Eastern Europe, I'd have a lot more memories captured",
+   "url": "https://www.techradar.com/computing/websites-apps/if-this-app-were-around-when-i-visited-new-zealand-india-and-eastern-europe-id-have-a-lot-more-memories-captured",
+   "summary": "Homescreen Heroes: Polarsteps is the ultimate travel journal app, and best of all, it’s ad-free.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-11-29T19:00:00+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "If you want failover to work, use it often",
+   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-11-29T18:55:41+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "Trump-backed crypto token takes another dive",
+   "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+   "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-11-29T18:38:49+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+   "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+   "summary": "At over $300, the QuietOn are a pricey purchase.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-11-29T18:00:00+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "Starlink was reportedly used in Iran's drone attacks against the US",
+   "url": "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/",
+   "summary": "A report reveals two new instances of unauthorized Starlink usage for wartime purposes.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-11-29T19:24:12+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "Lenovo made a portable monitor that doesn’t need a power outlet, and I’m all for it",
+   "url": "https://www.digitaltrends.com/home-theater/lenovo-portable-monitor-built-in-battery/",
+   "summary": "There is no shortage of portable monitors out there, including some that are slim enough to slip right into your laptop bag. But there’s one issue that has always bothered me.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-11-29T19:17:00+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+   "url": "https://arxiv.org/html/2605.10754",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Security",
+   "when": "2026-11-29T18:42:55+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
+  {
+   "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+   "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+   "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.",
+   "source": "The Verge",
+   "category": "Security",
+   "when": "2026-11-29T18:00:21+00:00",
+   "batch": "2026-11-29T19:27:37+00:00"
+  },
   {
    "title": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
    "url": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-11-22T19:40:06+00:00",
    "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "Seeing nucleotides as images",
-   "url": "https://www.r-bloggers.com/2026/11/seeing-nucleotides-as-images/",
-   "summary": "In 2022 I spent a few months on a problem far from anything I had done before: finding single letters in the tails of RNA molecules, from the electric current of a nanopore sequencer.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-11-22T00:00:00+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "pyr.js: Python and R in HTML, documentation and examples",
-   "url": "https://www.r-bloggers.com/2026/11/pyr-js-python-and-r-in-html-documentation-and-examples/",
-   "summary": "pyr.js runs Python and R code directly in HTML pages, in the browser, with one script tag: no server, no build step, no install. Pyodide and webR do the heavy lifting.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-11-22T00:00:00+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "CrowdStrike agrees to acquire Zscaler, which develops network security tools, for $43.9B in an all-stock deal, one of the largest-ever deals in the sector (Bloomberg)",
-   "url": "https://www.techmeme.com/261123/p12",
-   "summary": "Bloomberg : CrowdStrike agrees to acquire Zscaler, which develops network security tools, for $43.9B in an all-stock deal, one of the largest-ever deals in the sector — CrowdStrike Holdings Inc.",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-11-23T10:55:03+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "Simple Sudoku Solver in Verilog",
-   "url": "https://blog.veitheller.de/Simple_Sudoku_Solvers_SIII%2C_EIII%3A_Verilog.html",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-11-23T10:40:21+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "Taking a personal loan with variable income? Here's how to plan your EMI smartly",
-   "url": "https://yourstory.com/2026/11/taking-a-personal-loan-with-variable-income-heres-how-to-plan-your-emi-smartly",
-   "summary": "Taking a personal loan with variable income? Here's how to plan your EMI smartly For freelancers and self-employed professionals, monthly income can fluctuate significantly.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-11-23T10:35:00+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "Pee Safe’s revenue jumps 54% to Rs 126 Cr in FY26, posts Rs 7 Cr loss",
-   "url": "https://entrackr.com/fintrackr/pee-safes-revenue-jumps-54-to-rs-126-cr-in-fy26-posts-rs-7-cr-loss-12834219",
-   "summary": "Personal hygiene and wellness brand Pee Safe reported a 54% year-on-year growth in its operating revenue in FY26. However, the company continued to remain in the red during the fiscal year.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-11-23T10:27:34+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "Reader survey says this is the best new Android app launched in 2026",
-   "url": "https://www.androidauthority.com/best-new-android-app-2026-poll-results-3738186/",
-   "summary": "A free PDF toolkit takes home the win.",
-   "source": "Android Authority",
-   "category": "Gadgets",
-   "when": "2026-11-23T10:50:27+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "Cybercriminals may hijack account if WhatsApp Web session left logged in on public computer: Govt",
-   "url": "https://www.thehindu.com/news/national/cybercriminals-may-hijack-account-if-whatsapp-web-session-left-logged-in-on-public-computer-govt/article71734286.ece",
-   "summary": "NCTAU, I4C advised users that simply closing a browser window or a tab is not enough to end an authenticated session, and that they must manually log out after each session.",
-   "source": "The Hindu Tech",
-   "category": "Security",
-   "when": "2026-11-23T10:45:58+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "OpenAI shares its models' perplexity, or how well they predict data, and proposes pacing limits on such metrics, citing a possible 2027 \"avalanche\" of advances (Jakub Pachocki/OpenAI)",
-   "url": "https://www.techmeme.com/261122/p9",
-   "summary": "Jakub Pachocki / OpenAI : OpenAI shares its models' perplexity, or how well they predict data, and proposes pacing limits on such metrics, citing a possible 2027 “avalanche” of advances — - Difficulty of comparison across labs.",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-11-22T18:25:01+00:00",
-   "batch": "2026-11-22T18:35:47+00:00"
-  },
-  {
-   "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-   "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-   "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music.",
-   "source": "The Verge",
-   "category": "AI",
-   "when": "2026-11-22T17:25:20+00:00",
-   "batch": "2026-11-22T18:35:47+00:00"
-  },
-  {
-   "title": "RANSAC, Explained: Consensus Fitting for Image Feature Matching",
-   "url": "https://towardsdatascience.com/ransac-explained-consensus-fitting-for-image-feature-matching/",
-   "summary": "How random sampling of 4 matched pairs, an error threshold, and inlier counts turn noisy SIFT matches into an accurate homography matrix.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-22T15:00:00+00:00",
-   "batch": "2026-11-22T18:35:47+00:00"
-  },
-  {
-   "title": "How AI Changes the Four Types of Analytics for Data Scientists",
-   "url": "https://towardsdatascience.com/how-ai-changes-the-four-types-of-analytics-for-data-scientists/",
-   "summary": "Treat AI agents as junior teammates and move up the abstraction ladder, owning problem framing, model evaluation, and business partnership.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-22T13:00:00+00:00",
-   "batch": "2026-11-22T18:35:47+00:00"
   }
  ]
 }
