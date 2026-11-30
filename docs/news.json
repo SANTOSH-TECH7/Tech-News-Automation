@@ -1,6 +1,114 @@
 {
- "updated": "2026-11-29T19:27:37+00:00",
+ "updated": "2026-11-30T11:55:54+00:00",
  "stories": [
+  {
+   "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
+   "url": "https://www.techmeme.com/261130/p13",
+   "summary": "Andy Greenberg / Wired : Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second — Bel-0, the first large language model to…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-11-30T11:40:01+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "AI Debt Boom Has Upended Credit’s Playbook for Market Stress",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/ai-debt-boom-has-upended-credit-s-playbook-for-market-stress",
+   "summary": "This year’s flood of AI-related debt issuance is ripping up one of the oldest rules in the credit investor playbook: in volatile markets, move money to safer bonds.",
+   "source": "Bloomberg Tech",
+   "category": "AI",
+   "when": "2026-11-30T11:39:07+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "Data Engineering Weekly #298",
+   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
+   "summary": "The Weekly Data Engineering Newsletter.",
+   "source": "Data Engineering Weekly",
+   "category": "Data Engineering",
+   "when": "2026-11-30T04:30:06+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "October 2026 Top 40 New CRAN Packages",
+   "url": "https://www.r-bloggers.com/2026/11/october-2026-top-40-new-cran-packages/",
+   "summary": "Agriculture fieldopt v0.1.0: Facilitates the design of agricultural and other area-frame and dual-frame (area plus list) sample surveys that go to the field, with the real cost of field work including travel between sampling…",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-11-29T00:00:00+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "You probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway",
+   "url": "https://www.r-bloggers.com/2026/11/you-probably-dont-care-about-unix-file-mode-octmode-bitwise-comparison-but-lets-talk-about-it-anyway/",
+   "summary": "For some reason during the summer holidays I was browsing the R source code and stumbled upon this piece of code in check permissions. ## Phase A. Directories at least 700, files at least 400. if (length(allfiles)) { mode.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-11-29T00:00:00+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "Handling Errors Action Sequences In Dataflows Gen2",
+   "url": "https://blog.crossjoin.co.uk/2026/11/29/handling-errors-action-sequences-in-dataflows-gen2/",
+   "summary": "Following on from my post two weeks ago about report bursting in Dataflows Gen2, I’ve learned something new about action sequences in M (thanks to Curt Hagenlocher for this, although it is mentioned in Ben Gribaudo’s post on…",
+   "source": "Chris Webb BI",
+   "category": "BI & Analytics",
+   "when": "2026-11-29T20:41:47+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "Samsung plans to unveil its first humanoid robot at CES in January",
+   "url": "https://thenextweb.com/news/samsung-humanoid-robot-ces-2027-board-demo",
+   "summary": "Samsung Electronics plans to unveil its first humanoid robot at CES in Las Vegas in January. It showed a prototype to its board last week, Reuters reported, citing a person familiar with the matter. Samsung declined to comment.",
+   "source": "The Next Web",
+   "category": "Tech",
+   "when": "2026-11-30T11:46:48+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "Jackery Explorer 2000 Plus v2 review with Battery Pack 2000",
+   "url": "https://www.techradar.com/pro/jackery-explorer-2000-plus-v2-review-with-battery-pack-2000",
+   "summary": "A solid power upgrade but has issues with the handles.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-11-30T11:42:58+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "Peak XV’s Mohit Bhatnagar, Rohit Bhagat exit Meesho’s board",
+   "url": "https://entrackr.com/snippets/peak-xvs-mohit-bhatnagar-rohit-bhagat-exit-meeshos-board-12853731",
+   "summary": "Ecommerce marketplace Meesho has seen two board-level exits, with Peak XV Partners managing director Mohit Bhatnagar and independent director Rohit Bhagat stepping down, effective November 30, 2026.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-11-30T11:19:11+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "Two independent directors resign from Meesho board",
+   "url": "https://yourstory.com/2026/11/two-independent-directors-resign-from-meesho-board",
+   "summary": "The reasons for the resignation of two independent directors, Rohit Bhagat and Mohit Bhatnagar, are personal in nature and to avoid any conflict of interest.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-11-30T11:15:47+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "A Tesla–SpaceX merger could simplify Musk’s empire, but the customer payoff is less clear",
+   "url": "https://www.digitaltrends.com/cars/a-tesla-spacex-merger-could-simplify-musks-empire-but-the-customer-payoff-is-less-clear/",
+   "summary": "Tesla and SpaceX already share technology and pursue joint projects. A merger could simplify decisions, but the companies still need to show what that would deliver for customers beyond their existing partnerships.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-11-30T11:55:37+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
+  {
+   "title": "Grab this CyberPowerPC 9800X3D gaming rig at a nearly pre-AI shortage price",
+   "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-this-cyberpowerpc-9800x3d-gaming-rig-at-a-nearly-pre-ai-shortage-price-radeon-rx-9070-gre-powered-gaming-pc-is-just-usd1599",
+   "summary": "With 32GB of fast DDR5, a 2TB SSD, and one of the fastest gaming CPUs on the planet, this machine is an absolute steal at $1,599.",
+   "source": "Tom's Hardware",
+   "category": "Security",
+   "when": "2026-11-30T11:51:51+00:00",
+   "batch": "2026-11-30T11:55:54+00:00"
+  },
   {
    "title": "Insanely dangerous flaw in electric trailer braking system found after Claude reverse-engineers software",
    "url": "https://www.techradar.com/pro/security/insanely-dangerous-flaw-in-electric-trailer-braking-system-found-after-claude-reverse-engineers-software",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-11-23T20:00:00+00:00",
    "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "How to Use AI Tools to Learn Data Science Faster in 2026",
-   "url": "https://www.kdnuggets.com/how-to-use-ai-tools-to-learn-data-science-faster-in-2026",
-   "summary": "Discover how to combine AI assistants, coding tools, and adaptive platforms to cut your learning curve and build practical skills more efficiently.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-11-23T15:00:00+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "AI Math Proofs Aren't Knowledge Until Someone Explains Them",
-   "url": "https://towardsdatascience.com/ai-math-proofs-arent-knowledge-until-someone-explains-them/",
-   "summary": "From the Four Color Theorem to OpenAI's October 2026 claims, why computer-checked proofs still need people to explain, test, and extend them.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-23T15:00:00+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "Katy Kaminsky Reacts to NVDA Surge After Huang Returns",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-23/katy-kaminsky-reacts-to-nvda-surge-after-huang-returns-video",
-   "summary": "Katy Kaminski, Chief Research Strategist and Portfolio Manager at AlphaSimplex Group, says Nvidia’s sharp jump underscored how concentrated and pervasive the AI trade has become.",
-   "source": "Bloomberg Tech",
-   "category": "Tech",
-   "when": "2026-11-23T22:38:33+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "Peterson: Expect a Lot of Damage From Keeping Huang",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-23/peterson-expect-a-lot-of-damage-from-keeping-huang-video",
-   "summary": "Randall Peterson, a Professor of Organizational Behavior and Founding Director of the London Business School Leadership Institute, discusses why markets have reacted so strongly both to the upside today and to the downside over…",
-   "source": "Bloomberg Tech",
-   "category": "Tech",
-   "when": "2026-11-23T22:26:10+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-   "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-   "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-11-23T21:47:41+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "Steadview Capital Sells Lenskart Shares Worth ₹921 Cr",
-   "url": "https://inc42.com/buzz/steadview-capital-sells-lenskart-shares-worth-%e2%82%b9921-cr/",
-   "summary": "Early backer and hedge fund Steadview Capital has sold 1.27 Cr shares of omnichannel eyewear giant Lenskart via multiple block.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-11-23T19:59:22+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "Apple plans to put MacBook Neo on a colorful annual update cycle",
-   "url": "https://www.digitaltrends.com/computing/apple-plans-to-put-macbook-neo-on-a-colorful-annual-update-cycle-joining-macbook-air-and-macbook-pro/",
-   "summary": "Bloomberg's Mark Gurman reports that Apple has placed the MacBook Neo on an annual update cycle, with a spring follow-up code-named J701 expected to bring an A19 Pro chip, 12GB of RAM, and potential new color finishes.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-23T22:23:54+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
-   "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-   "summary": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-11-23T20:54:51+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "From Sarvam Tie-Up to Drones, All That Happened at Bengaluru Tech Summit 2026",
-   "url": "https://analyticsindiamag.com/ai-features/from-sarvam-to-all-that-happened-at-the-bengaluru-tech-summit-2026",
-   "summary": "At the Bengaluru Tech Summit 2026, Karnataka announced six initiatives to strengthen its research and innovation infrastructure.",
-   "source": "Analytics India",
-   "category": "AI",
-   "when": "2026-11-23T10:55:02+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "Z.ai launches GLM-5.4, a 750B-parameter flagship model built on its Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T models (Z.ai)",
-   "url": "https://www.techmeme.com/261123/p11",
-   "summary": "Z.ai : Z.ai launches GLM-5.4, a 750B-parameter flagship model built on its Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T models — Over the past three months, we have aggressively scaled both loop…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-11-23T10:50:12+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "Data Engineering Weekly #297",
-   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-297",
-   "summary": "The Weekly Data Engineering Newsletter.",
-   "source": "Data Engineering Weekly",
-   "category": "Data Engineering",
-   "when": "2026-11-23T03:27:26+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
-  },
-  {
-   "title": "Mind the Seams: KPIs for the AI Platform Team",
-   "url": "https://montecarlo.ai/kpis-for-the-ai-platform-team",
-   "summary": "AI platform team KPIs that go beyond uptime and token spend: how to measure adoption, speed, cost, and whether agents are right at every team handoff.",
-   "source": "Monte Carlo",
-   "category": "Data Engineering",
-   "when": "2026-11-22T19:40:06+00:00",
-   "batch": "2026-11-23T10:56:14+00:00"
   }
  ]
 }
