@@ -1,6 +1,114 @@
 {
- "updated": "2026-11-30T11:55:54+00:00",
+ "updated": "2026-12-01T04:49:04+00:00",
  "stories": [
+  {
+   "title": "Nothing Essential app teased ahead of 8 December launch: What to expect from its new AI-powered features",
+   "url": "https://www.livemint.com/technology/tech-news/nothing-essential-app-teased-ahead-of-8-december-launch-what-to-expect-from-its-new-ai-powered-features-11796097967307.html",
+   "summary": "Nothing has teased its new Essential AI app alongside the upcoming Ear (note), promising to turn voice recordings into searchable transcripts, meeting summaries and actionable tasks.",
+   "source": "Livemint Tech",
+   "category": "AI",
+   "when": "2026-12-01T04:38:47+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Anthropic Delays AI Model, Renews Calls for Safeguards",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video",
+   "summary": "Anthropic Chief Executive Officer Dario Amodei says his company has delayed the release of a new AI model and advocated for the US government to be empowered to temporarily halt development of advanced artificial intelligence…",
+   "source": "Bloomberg Tech",
+   "category": "AI",
+   "when": "2026-12-01T03:42:33+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Databricks wins five 2026 AWS Partner of the Year awards",
+   "url": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
+   "summary": "Databricks, the Data and AI company, has been named a winner in five categories of.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-01T03:00:00+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
+   "summary": "Microsoft is introducing a new way to consume Fabric called on-demand billing . This includes a new F0 SKU , enabling customers to get started with zero upfront commitment, as well as a hybrid option that pairs any traditional F…",
+   "source": "Microsoft Fabric",
+   "category": "Data Engineering",
+   "when": "2026-11-30T18:06:36+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model",
+   "url": "https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/",
+   "summary": "Across three synthetic worlds, the same 40-neuron absolute-value network grouped related features below chance, at chance, or at 2.2 times chance.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-11-30T18:30:00+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic",
+   "url": "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/",
+   "summary": "After SARIMAX systematically overpredicted traffic and LightGBM corrections offered little improvement, TimesFM 2.5 and Chronos-2 outperformed the weekday baseline.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-11-30T17:17:44+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+   "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+   "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+   "source": "TechCrunch",
+   "category": "BI & Analytics",
+   "when": "2026-11-30T15:30:00+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Filing: SpaceX plans to use Bloom Energy's natural gas-powered fuel cells to deploy 4.3GW of capacity to power a super-compute facility at Starbase, Texas (Bloomberg)",
+   "url": "https://www.techmeme.com/261130/p59",
+   "summary": "Bloomberg : Filing: SpaceX plans to use Bloom Energy's natural gas-powered fuel cells to deploy 4.3GW of capacity to power a super-compute facility at Starbase, Texas — SpaceX plans to use Bloom Energy Corp.",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-01T04:25:00+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Malaysia Asks US for Nvidia Chip Buyer List to Aid Enforcement",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
+   "summary": "Malaysia has asked the US to identify companies in the Southeast Asian nation importing Nvidia Corp. artificial-intelligence chips, saying it needs the information to enforce Washington’s restrictions on the movement of advanced…",
+   "source": "Bloomberg Tech",
+   "category": "Tech",
+   "when": "2026-12-01T04:08:39+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
+   "url": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
+   "summary": "Gurugram-based home loan distribution startup Ambak has raised $15 million in a funding round co-led by Z47 and Quona Capital, with participation from existing backers Peak XV Partners, AdvantEdge VC, and DeVC.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-01T04:33:30+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces’",
+   "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
+   "summary": "Following a viral case where a user’s account was banned, Google has updated the terms of service for Antigravity to explicitly decouple account bans and allow more flexibility in how Antigravity can be used. more.",
+   "source": "9to5Google",
+   "category": "Gadgets",
+   "when": "2026-12-01T04:30:00+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
+  {
+   "title": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools (Thomas Seal/Bloomberg)",
+   "url": "https://www.techmeme.com/261130/p57",
+   "summary": "Thomas Seal / Bloomberg : Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools — Canada took down a government web service…",
+   "source": "Techmeme",
+   "category": "Security",
+   "when": "2026-12-01T04:05:02+00:00",
+   "batch": "2026-12-01T04:49:04+00:00"
+  },
   {
    "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
    "url": "https://www.techmeme.com/261130/p13",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-11-24T08:22:07+00:00",
    "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "How to Calculate and Operationalize Customer Lifetime Value",
-   "url": "https://towardsdatascience.com/how-to-calculate-and-operationalize-customer-lifetime-value/",
-   "summary": "For analysts and commercial leaders: how cohort churn, BTYD models, and behavioral segments turn CLV from a board-deck KPI into daily decisions.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-24T12:00:00+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "How Stale PostgreSQL Statistics Made a Query 580 Times Slower",
-   "url": "https://hackernoon.com/how-stale-postgresql-statistics-made-a-query-580-times-slower?source=rss",
-   "summary": "PostgreSQL 18, like 17, auto-analyzes a table only after 10% of it changes, and a 9.3% backfill left a query on the wrong index.",
-   "source": "Hacker Noon",
-   "category": "Data Science",
-   "when": "2026-11-24T06:30:03+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "Arianespace's Ariane 6 rocket launches 36 Amazon Leo satellites from ESA's spaceport in French Guiana, its fourth Amazon mission and the rocket's 10th flight (Summer Maxwell/Bloomberg)",
-   "url": "https://www.techmeme.com/261124/p15",
-   "summary": "Summer Maxwell / Bloomberg : Arianespace's Ariane 6 rocket launches 36 Amazon Leo satellites from ESA's spaceport in French Guiana, its fourth Amazon mission and the rocket's 10th flight — A European rocket blasted off Tuesday…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-11-24T12:35:00+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "8 Best Espresso Machines for Home (2026), Tested by Coffee Pros",
-   "url": "https://www.wired.com/gallery/best-espresso-machines/",
-   "summary": "The best espresso makers can turn your kitchen into a café and help you hone the art of the perfect shot.",
-   "source": "Wired",
-   "category": "Tech",
-   "when": "2026-11-24T12:32:00+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "GST department conducts search at Turtlemint subsidiary in Mumbai",
-   "url": "https://entrackr.com/news/gst-department-conducts-search-at-turtlemint-subsidiary-in-mumbai-12838148",
-   "summary": "The Maharashtra Goods and Services Tax (GST) Department has initiated inspection, search and seizure proceedings at the premises of Turtlemint Insurance Broking Services, a wholly owned subsidiary of insurance distribution…",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-11-24T12:12:51+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "Fintech startup Vegapay to raise Rs 38.4 Cr in Series A funding round led by Prosus",
-   "url": "https://yourstory.com/2026/11/vegapay-to-raise-rs-384-cr-series-a-funding-led-by-prosus",
-   "summary": "The round will also see participation from existing investors Elevation Capital, Vertex Ventures and Eximius Ventures.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-11-24T12:07:53+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "Go ad-free across Tom’s Hardware by subscribing to Premium from $7 a month, or $29 annually",
-   "url": "https://www.tomshardware.com/tech-industry/go-ad-free-across-toms-hardware-by-subscribing-to-premium-from-usd7-a-month-or-usd29-annually-support-us-to-get-seamless-browsing-read-a-treasure-trove-of-exclusive-content-and-unlock-access-to-bench",
-   "summary": "Tom’s Hardware is going ad-free, exclusively for Premium members.",
-   "source": "Tom's Hardware",
-   "category": "Gadgets",
-   "when": "2026-11-24T12:30:00+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "La Liga confirms hackers stole football fans personal data — and it still doesn't know who was responsible",
-   "url": "https://www.techradar.com/pro/security/la-liga-confirms-hackers-stole-football-fans-personal-data-and-it-still-doesnt-know-who-was-responsible",
-   "summary": "La Liga doesn't even know how many people are exposed, but it did oust the attackers.",
-   "source": "TechRadar",
-   "category": "Security",
-   "when": "2026-11-24T12:30:00+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "Google Search AI Mode adds Wallet Personal Intelligence, with Drive and Gemini coming soon",
-   "url": "https://www.androidauthority.com/personal-intelligence-ai-mode-3738563/",
-   "summary": "Google Drive and Gemini connections hit AI Mode in the next few weeks.",
-   "source": "Android Authority",
-   "category": "AI",
-   "when": "2026-11-23T22:17:15+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Megaspeed has been accused of funneling AI chips to China after a former executive's affair with Jensen Huang became public.",
-   "source": "BBC Technology",
-   "category": "AI",
-   "when": "2026-11-23T22:15:26+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "Closing the gender gap in tech sales | Blog | Fivetran",
-   "url": "https://wf.fivetran.com/blog/closing-the-gender-gap-in-tech-sales",
-   "summary": "How we strive to create the best experience for the women we support and promote at Fivetran.",
-   "source": "Fivetran",
-   "category": "Data Engineering",
-   "when": "2026-11-23T20:33:28+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
-  },
-  {
-   "title": "Enable Azure Blob Storage Events Without Compromising Your Tenant Private Links Policy",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Enable-Azure-Blob-Storage-Events-Without-Compromising-Your/ba-p/5408564",
-   "summary": "Learn how to keep Microsoft Fabric tenant private links enabled while allowing approved Azure Blob Storage events through workspace Resource Instance Rules.",
-   "source": "Microsoft Fabric",
-   "category": "Data Engineering",
-   "when": "2026-11-23T20:00:00+00:00",
-   "batch": "2026-11-23T22:46:11+00:00"
   }
  ]
 }
