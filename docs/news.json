@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-01T04:49:04+00:00",
+ "updated": "2026-12-02T00:03:05+00:00",
  "stories": [
+  {
+   "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+   "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+   "source": "CNBC Tech",
+   "category": "AI",
+   "when": "2026-12-01T23:53:46+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "Marc Pinto Says AI Investors Will Demand Proof of Returns in 2027",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-01/pinto-ai-investors-will-demand-proof-of-returns-in-2027-video",
+   "summary": "Marc Pinto, Janus Henderson’s Head of Americas Equities, expects demand for AI to remain strong into 2027, but says investors will become more selective about which companies are deploying the technology effectively.",
+   "source": "Bloomberg Tech",
+   "category": "AI",
+   "when": "2026-12-01T23:33:49+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "The architecture behind agent trust: how Monte Carlo is built",
+   "url": "https://montecarlo.ai/blog-the-architecture-behind-agent-trust-how-monte-carlo-is-built",
+   "summary": "When an agent gives a wrong answer in production or takes the wrong action, the first questions are why it happened and, more importantly, how to avoid it in the future.",
+   "source": "Monte Carlo",
+   "category": "Data Engineering",
+   "when": "2026-12-01T22:49:42+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)",
+   "url": "https://www.techmeme.com/261201/p52",
+   "summary": "Paul Sawers / The New Stack : AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs — Amazon's cloud computing subsidiary…",
+   "source": "Techmeme",
+   "category": "Data Engineering",
+   "when": "2026-12-01T22:20:00+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline",
+   "url": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
+   "summary": "A 24-day calendar for AI engineers covering parsing, retrieval, validated generation, and controlled agents, starting with the case for keyword search.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-01T18:54:46+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "Frameworks That Will Define Agentic AI Development in 2027",
+   "url": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
+   "summary": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-01T15:00:00+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "Republican Sen. John Kennedy says Howard Lutnick is \"no longer willing to appear\" before the Senate Banking Committee next week to discuss US chip exports (Joey Garrison/USA Today)",
+   "url": "https://www.techmeme.com/261201/p56",
+   "summary": "Joey Garrison / USA Today : Republican Sen. John Kennedy says Howard Lutnick is “no longer willing to appear” before the Senate Banking Committee next week to discuss US chip exports — What is Alice Huang's connection to Jensen…",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-01T23:50:01+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "FizzBuzz at the Frontier: Humans Need Not Apply",
+   "url": "https://kirancodes.me/posts/log-fizzbuzz-frontier.html",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-01T23:44:11+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-01T23:45:58+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+   "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+   "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-01T23:00:00+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "iPhone 18 and iPhone 18e RAM details surface in new leak",
+   "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
+   "summary": "Apple is expected to unveil the iPhone 18 and iPhone 18e in Spring 2027. A recent leak suggested that the two models could share a similar design and use Apple's A20 chip.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-01T23:31:02+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
+  {
+   "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
+   "url": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
+   "summary": "GPT-6 Astra and GPT-6.2 Astra passed the hardest security challenge to date, highlighting the speed of progress.",
+   "source": "Financial Times Tech",
+   "category": "Security",
+   "when": "2026-12-01T22:13:28+00:00",
+   "batch": "2026-12-02T00:03:05+00:00"
+  },
   {
    "title": "Nothing Essential app teased ahead of 8 December launch: What to expect from its new AI-powered features",
    "url": "https://www.livemint.com/technology/tech-news/nothing-essential-app-teased-ahead-of-8-december-launch-what-to-expect-from-its-new-ai-powered-features-11796097967307.html",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-11-24T18:59:08+00:00",
    "batch": "2026-11-24T23:33:07+00:00"
-  },
-  {
-   "title": "How to Run Inkling 2 Mini Locally on an RTX 3090 Using Unsloth Studio",
-   "url": "https://www.kdnuggets.com/how-to-run-inkling-2-mini-locally-on-an-rtx-3090-using-unsloth-studio",
-   "summary": "American open-source AI is making a comeback, and this powerful local LLM is proving that fast inference, AI coding agents, and impressive results don't require expensive APIs.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-11-24T17:00:00+00:00",
-   "batch": "2026-11-24T23:33:07+00:00"
-  },
-  {
-   "title": "From Messy to Clean: Taming Real-World CSV Files with pandas read csv()",
-   "url": "https://www.kdnuggets.com/from-messy-to-clean-taming-real-world-csv-files-with-pandas-read_csv",
-   "summary": "The process of building a bulletproof Python loader based on Pandas' read csv() function to turn messy data into pristine data.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-11-24T15:00:00+00:00",
-   "batch": "2026-11-24T23:33:07+00:00"
-  },
-  {
-   "title": "Paginated reports in Power BI support outbound access protection (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Paginated-reports-in-Power-BI-support-outbound-access-protection/ba-p/5435045",
-   "summary": "Paginated reports can combine data from Power BI semantic models and other data sources with external resources such as maps and images.",
-   "source": "Power BI Blog",
-   "category": "BI & Analytics",
-   "when": "2026-11-24T18:00:00+00:00",
-   "batch": "2026-11-24T23:33:07+00:00"
-  },
-  {
-   "title": "45 Agent Skills Turn Claude Into a Data Analyst That Writes SQL, Runs Stats and Builds Charts",
-   "url": "https://hackernoon.com/45-agent-skills-turn-claude-into-a-data-analyst-that-writes-sql-runs-stats-and-builds-charts?source=rss",
-   "summary": "45 agent skills that teach Claude to load data with Polars, write fast SQL, pick the right statistical test and chart results stakeholders understand.",
-   "source": "Hacker Noon",
-   "category": "BI & Analytics",
-   "when": "2026-11-24T15:02:26+00:00",
-   "batch": "2026-11-24T23:33:07+00:00"
-  },
-  {
-   "title": "Blanche Downplays Questions Over Nvidia as Investigators Examine Company’s Customers",
-   "url": "https://www.nytimes.com/2026/11/24/us/politics/nvidia-justice-department-todd-blanche.html",
-   "summary": "Justice Department investigators have gathered evidence of Nvidia’s high-powered computer chips being illegally diverted by other firms to China, according to people familiar with the inquiries.",
-   "source": "New York Times Tech",
-   "category": "Tech",
-   "when": "2026-11-24T23:27:36+00:00",
-   "batch": "2026-11-24T23:33:07+00:00"
-  },
-  {
-   "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-   "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-   "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-11-24T22:27:52+00:00",
-   "batch": "2026-11-24T23:33:07+00:00"
-  },
-  {
-   "title": "I tried gaming on Nvidia’s new RTX Spark, and those 180fps hide half the story",
-   "url": "https://www.digitaltrends.com/computing/i-tried-gaming-on-nvidias-new-rtx-spark-and-those-180fps-hide-half-the-story/",
-   "summary": "It’s fascinating to see how RTX Spark is catering to three core pillars: As someone who has sunk more than 150 hours into Marvel Rivals, my curiosity was piqued when Nvidia announced native compatibility with NetEase Game…",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-24T23:29:35+00:00",
-   "batch": "2026-11-24T23:33:07+00:00"
-  },
-  {
-   "title": "WiseTech says Australian police took no action against founder Richard White after probing allegations he exploited a woman's immigration status for sex (Angus Whitley/Bloomberg)",
-   "url": "https://www.techmeme.com/261124/p43",
-   "summary": "Angus Whitley / Bloomberg : WiseTech says Australian police took no action against founder Richard White after probing allegations he exploited a woman's immigration status for sex — WiseTech Global Ltd.",
-   "source": "Techmeme",
-   "category": "Security",
-   "when": "2026-11-24T23:25:08+00:00",
-   "batch": "2026-11-24T23:33:07+00:00"
-  },
-  {
-   "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-   "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-   "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-   "source": "Ars AI",
-   "category": "AI",
-   "when": "2026-11-24T12:30:05+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "Franklin Templeton Urges Investors to Look Beyond AI",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-24/franklin-templeton-urges-investors-to-look-beyond-ai-video",
-   "summary": "Franklin Templeton Chief Market Strategist, Stephen Dover, sees Nvidia’s rebound as a near-term positive, with the “Bank of Nvidia” back in play, but warns that circular AI funding and corporate-governance risks remain.",
-   "source": "Bloomberg Tech",
-   "category": "AI",
-   "when": "2026-11-24T12:23:45+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "PostgreSQL 19 on ClickHouse Managed Postgres, from day one",
-   "url": "https://clickhouse.com/blog/postgresql-19-on-clickhouse-managed-postgres-from-day-one",
-   "summary": "PostgreSQL 19 is available on ClickHouse Managed Postgres from day one, with new replication, maintenance, observability, and performance features.",
-   "source": "ClickHouse",
-   "category": "Data Engineering",
-   "when": "2026-11-24T11:54:58+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
-  },
-  {
-   "title": "Your agents don't care that you're a batch shop",
-   "url": "https://clickhouse.com/blog/your-agents-dont-care-that-youre-a-batch-shop",
-   "summary": "Once agents start querying your data at scale, you need a real-time engine. Even if your data arrives in nightly batches. Even if you only query old data.",
-   "source": "ClickHouse",
-   "category": "Data Engineering",
-   "when": "2026-11-24T08:22:07+00:00",
-   "batch": "2026-11-24T12:41:54+00:00"
   }
  ]
 }
