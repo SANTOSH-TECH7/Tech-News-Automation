@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-04T14:02:10+00:00",
+ "updated": "2026-12-04T22:04:06+00:00",
  "stories": [
+  {
+   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+   "source": "CNBC Tech",
+   "category": "AI",
+   "when": "2026-12-04T22:02:20+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "Nvidia stock tumbles as new AI concerns spook investors",
+   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "summary": "Two-year Treasuries rally following weak US payrolls data.",
+   "source": "Financial Times Tech",
+   "category": "AI",
+   "when": "2026-12-04T21:51:25+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "Fair and adaptive admission control for multi-tenant systems",
+   "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+   "summary": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-04T21:20:00+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "How to read Unity Catalog Iceberg tables on GCP",
+   "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
+   "summary": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-04T18:10:00+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+   "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+   "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-04T15:00:00+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts",
+   "url": "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/",
+   "summary": "How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-04T12:00:00+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion.",
+   "source": "CNBC Tech",
+   "category": "Tech",
+   "when": "2026-12-04T22:03:36+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "Cheesesteak Implicated in Missouri Man’s Death From Tickborne ‘Red Meat’ Allergy",
+   "url": "https://gizmodo.com/cheesesteak-implicated-in-missouri-mans-death-from-tickborne-red-meat-allergy-2000849346",
+   "summary": "A Missouri man found dead in his bathroom is now the second known fatality from the tickborne ‘alpha-gal’ allergy.",
+   "source": "Gizmodo",
+   "category": "Tech",
+   "when": "2026-12-04T22:00:15+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-04T20:51:06+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-04T18:52:15+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
+   "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
+   "summary": "Tim Cook attended the groundbreaking ceremony for TSMC’s latest expansion in Arizona today and highlighted Apple’s growing use of US-made chips as part of the company’s American Manufacturing Program . Here are the details. more.",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-04T21:50:32+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
+  {
+   "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+   "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "source": "Schneier on Security",
+   "category": "Security",
+   "when": "2026-12-04T22:03:25+00:00",
+   "batch": "2026-12-04T22:04:06+00:00"
+  },
   {
    "title": "King Charles’s AI summit produces 10 principles for human-centred AI",
    "url": "https://thenextweb.com/news/dumfries-house-principles-king-charles-ai",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-11-26T16:00:00+00:00",
    "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work",
-   "url": "https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work",
-   "summary": "The skills that keep you irreplaceable when AI handles the boilerplate.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-11-26T15:00:00+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "The need for a formally verifiable mainstream programming language",
-   "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-11-26T20:06:50+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "Australia Passes Tough Legislation Requiring Big Tech to Preempt Foreseeable Harms",
-   "url": "https://yro.slashdot.org/story/26/11/25/2326240/australia-passes-tough-legislation-requiring-big-tech-to-preempt-foreseeable-harms",
-   "summary": "Australia's Parliament has passed the Digital Duty of Care Act, requiring online platforms to proactively identify and mitigate foreseeable harms or face potentially billions of dollars in fines.",
-   "source": "Slashdot",
-   "category": "Tech",
-   "when": "2026-11-26T20:00:00+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-11-26T20:03:54+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "Is Alice Huang a spy or not?",
-   "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-   "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-11-26T20:00:00+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "X’s photo editor gains new tools, now at par with basic photo editors",
-   "url": "https://www.digitaltrends.com/social-media/xs-photo-editor-gains-new-tools-at-par-with-basic-photo-editors/",
-   "summary": "X for Android is highlighting a more capable built-in image editor, showcasing color and lighting controls, fresh filters, eyedropper text styling, pinch-to-zoom, and detail blurring.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-26T20:12:01+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "Google’s new Play Store rule could put developers’ home addresses on display for everyone",
-   "url": "https://www.digitaltrends.com/phones/googles-new-play-store-rule-could-put-developers-home-addresses-on-display-for-everyone/",
-   "summary": "Google's upcoming Play Store rules could expose the home addresses and phone numbers of independent Android developers worldwide, even though the European regulations behind the change don't require global disclosure.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-26T19:59:59+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "1Password says it was hacked but users' vaults are safe",
-   "url": "https://www.engadget.com/2329013/1password-hacked-but-users-vaults-are-safe/",
-   "summary": "1Password assures customers that their logins and other sensitive information were not compromised in a recent data breach.",
-   "source": "Engadget",
-   "category": "Security",
-   "when": "2026-11-26T20:00:00+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "Global stocks climb after volatile US trading over AI risks",
-   "url": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
-   "summary": "Tech shares hit this month by fears over whether boom can be sustained.",
-   "source": "Financial Times Tech",
-   "category": "AI",
-   "when": "2026-11-26T11:09:00+00:00",
-   "batch": "2026-11-26T11:09:27+00:00"
-  },
-  {
-   "title": "Model chaining slowed AI down. Unified intelligence is how it accelerates",
-   "url": "https://www.techradar.com/pro/model-chaining-slowed-ai-down-unified-intelligence-is-how-it-accelerates",
-   "summary": "Unified intelligence is reshaping AI, breaking down barriers to faster workflows, lower costs and greater creative possibilities.",
-   "source": "TechRadar",
-   "category": "AI",
-   "when": "2026-11-26T11:03:45+00:00",
-   "batch": "2026-11-26T11:09:27+00:00"
-  },
-  {
-   "title": "I Don’t Want a Lesson in Computer Science!",
-   "url": "https://duckdb.org/2026/11/25/star-trek-queries-duckdb.html",
-   "summary": "For seven seasons, the crew of the Enterprise talked to the ship’s computer and solved hard data problems. We gave Claude a DuckDB database and the crew’s actual lines to see whether we have the Enterprise computer now.",
-   "source": "DuckDB",
-   "category": "Data Engineering",
-   "when": "2026-11-25T00:00:00+00:00",
-   "batch": "2026-11-26T11:09:27+00:00"
-  },
-  {
-   "title": "Why Data Job Candidates Freeze on Questions They Already Know",
-   "url": "https://www.kdnuggets.com/why-data-job-candidates-freeze-on-questions-they-already-know",
-   "summary": "Pressure disrupts recall in interviews. Timed mock interviews let you rehearse it.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-11-25T15:00:00+00:00",
-   "batch": "2026-11-26T11:09:27+00:00"
   }
  ]
 }
