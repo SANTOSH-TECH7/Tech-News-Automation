@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-03T00:44:51+00:00",
+ "updated": "2026-12-04T03:22:02+00:00",
  "stories": [
+  {
+   "title": "Palantir signs another major government defense deal — Poland picks controversial AI firm for military decision-making",
+   "url": "https://www.techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making",
+   "summary": "Poland awards Palantir a $300 million contract for military AI software, diverging from European efforts to develop independent defense technology.",
+   "source": "TechRadar",
+   "category": "AI",
+   "when": "2026-12-04T02:35:00+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
+   "url": "https://www.techmeme.com/261203/p67",
+   "summary": "Lu Wang / Bloomberg : Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May — Anthropic PBC is poised to join the Nasdaq 100…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-04T02:25:02+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "In the era of vibe coding, what's the point of software?",
+   "url": "https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software",
+   "summary": "Vibe coding makes software easier to build, but production experience still matters. Mike Shi explores why some software remains worth buying.",
+   "source": "ClickHouse",
+   "category": "Data Engineering",
+   "when": "2026-12-04T00:00:00+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
+   "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+   "summary": "Every data collaboration conversation gets to clean rooms sooner or later, in executive.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-03T23:47:00+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "Threshold Effects in Restaurant Inspections",
+   "url": "https://www.r-bloggers.com/2026/12/threshold-effects-in-restaurant-inspections/",
+   "summary": "Restaurants in New York City get inspected by the Department of Health and Mental Hygiene (DOHMH) at least once a year. An inspection checks for and cites any health code violations.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-03T15:22:07+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+   "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+   "summary": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-03T15:00:00+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "SQLBI in-person courses 2027: pre-order now and save 20%",
+   "url": "https://www.sqlbi.com/blog/marco/2026/12/03/sqlbi-in-person-courses-2027-pre-order-now-and-save-20/",
+   "summary": "A few weeks ago, we asked our customers which topics matter most now that AI is quickly changing how we work with data. We included topics with and without AI, and the feedback we received is that we should serve.",
+   "source": "SQLBI",
+   "category": "BI & Analytics",
+   "when": "2026-12-03T10:30:16+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "Apple HomeView Review: The first piece of an Apple smart home ecosystem",
+   "url": "https://www.thehindu.com/sci-tech/technology/apple-homeview-review-the-first-piece-of-an-apple-smart-home-ecosystem/article71775736.ece",
+   "summary": "HomeView makes the most sense as the first step into a larger Apple smart home.",
+   "source": "The Hindu Tech",
+   "category": "Tech",
+   "when": "2026-12-04T03:07:33+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "Chinese open-weight models now about six months behind the leaders",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
+   "summary": "Frontier labs' lead over open alternatives is shrinking.",
+   "source": "The Register",
+   "category": "Tech",
+   "when": "2026-12-04T02:33:01+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "Sarvam In 2026, Change Of Guard At Flipkart & More",
+   "url": "https://inc42.com/buzz/sarvam-in-2026-change-of-guard-at-flipkart-more/",
+   "summary": "Sarvam’s 2026 Report Card Sarvam spent much of 2026 turning sovereign AI from a talking point into a full-stack business.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-04T02:30:52+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "Omdia: wearable market rebounded in Q3, screen-less bands became the next big thing",
+   "url": "https://www.gsmarena.com/omdia_wearable_market_rebounded_in_q3_screenless_bands_became_the_next_big_thing-news-75756.php",
+   "summary": "The global wearable market has rebounded, reports Omdia. It had a rough start to the year with flat performance in the first quarter, then a 2% drop in the next quarter.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-04T03:04:02+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
+  {
+   "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
+   "url": "https://www.techmeme.com/261203/p69",
+   "summary": "Natalie Lung / Bloomberg : DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed — DoorDash Inc.",
+   "source": "Techmeme",
+   "category": "Security",
+   "when": "2026-12-04T03:10:01+00:00",
+   "batch": "2026-12-04T03:22:02+00:00"
+  },
   {
    "title": "FarMart Nets $35 Mn To Scale AI Stack",
    "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-11-25T17:13:02+00:00",
    "batch": "2026-11-25T23:10:42+00:00"
-  },
-  {
-   "title": "Vibe Coding for Business Analytics: Custom CRM Dashboards, Reporting Apps, and AI Agents",
-   "url": "https://www.kdnuggets.com/2026/11/vibe-coding-for-business-analytics-custom-crm-dashboards-reporting-apps-and-ai-agents",
-   "summary": "Discover how Alaio Vibecode, an AI app builder for Bitrix24, helps teams create custom CRM analytics dashboards, reporting tools, lead scoring apps, and AI agents.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-11-25T18:00:33+00:00",
-   "batch": "2026-11-25T23:10:42+00:00"
-  },
-  {
-   "title": "Survivor Stats DB: the companion site to {survivoR}",
-   "url": "https://www.r-bloggers.com/2026/11/survivor-stats-db-the-companion-site-to-survivor/",
-   "summary": "The {survivoR} package has been the go-to home for Survivor data in R. It has 5 versions, 76 seasons, 1,198.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-11-25T16:54:23+00:00",
-   "batch": "2026-11-25T23:10:42+00:00"
-  },
-  {
-   "title": "Today I learned why Tim Berners-Lee chose not to patent the World Wide Web",
-   "url": "https://www.techradar.com/pro/today-i-learned-why-tim-berners-lee-chose-not-to-patent-the-world-wide-web",
-   "summary": "Giving the web away was the whole plan.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-11-25T23:00:00+00:00",
-   "batch": "2026-11-25T23:10:42+00:00"
-  },
-  {
-   "title": "Suspected Chinese Agents Are Trying to Dupe Americans with Fake Listings on Job Platforms",
-   "url": "https://tech.slashdot.org/story/26/11/25/069227/suspected-chinese-agents-are-trying-to-dupe-americans-with-fake-listings-on-job-platforms",
-   "summary": "\"LinkedIn is probably the greatest intelligence tool that's ever been created,\" CNN heard from Holden Triplett, director of counterintelligence at the National Security Council in the first Trump administration.",
-   "source": "Slashdot",
-   "category": "Tech",
-   "when": "2026-11-25T23:00:00+00:00",
-   "batch": "2026-11-25T23:10:42+00:00"
-  },
-  {
-   "title": "Delhi Police Arrests Four Suspects In Crypto Fraud Case",
-   "url": "https://inc42.com/buzz/delhi-police-arrests-four-suspects-in-crypto-fraud-case/",
-   "summary": "A Delhi Police cyber team has busted an alleged organised cryptocurrency fraud syndicate. In a statement, additional deputy commissioner of.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-11-25T21:42:05+00:00",
-   "batch": "2026-11-25T23:10:42+00:00"
-  },
-  {
-   "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-   "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-   "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-11-25T19:54:57+00:00",
-   "batch": "2026-11-25T23:10:42+00:00"
-  },
-  {
-   "title": "Amazon might reopen its doors to Meta’s Muse, but it wants a few things sorted first",
-   "url": "https://www.digitaltrends.com/computing/amazon-meta-muse-ai-shopping-deal/",
-   "summary": "Back in September, Amazon blocked Meta’s Muse AI shopping agent from accessing its online store. Walmart and Shopify, meanwhile, went in the opposite direction and partnered with Meta.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-25T22:59:11+00:00",
-   "batch": "2026-11-25T23:10:42+00:00"
-  },
-  {
-   "title": "US Treasury financial crime watchdog hit by suspected cyber attack",
-   "url": "https://www.ft.com/content/43aa7321-2a95-463c-8cb9-77fcc7e39291?syn-25a6b1a6=1",
-   "summary": "FinCen takes systems offline after detecting unauthorised access amid growing fears over vulnerability of technology systems.",
-   "source": "Financial Times Tech",
-   "category": "Security",
-   "when": "2026-11-25T22:24:37+00:00",
-   "batch": "2026-11-25T23:10:42+00:00"
-  },
-  {
-   "title": "Dell’s revenue doubles to $54.9bn as its AI server backlog hits $132.3bn",
-   "url": "https://thenextweb.com/news/dell-q3-fy27-earnings-ai-server-backlog-202bn-forecast",
-   "summary": "Dell Technologies raised its revenue forecast for the year to $202bn on Tuesday, up from the $192bn it expected before. The new forecast covers the fiscal year that ends in January.",
-   "source": "The Next Web",
-   "category": "AI",
-   "when": "2026-11-25T11:20:55+00:00",
-   "batch": "2026-11-25T11:29:28+00:00"
-  },
-  {
-   "title": "Our ‘Paris manifesto’ proposes how to deal with extreme wealth in the AI age | Open letter",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/25/paris-manifesto-open-letter-ai-oligarchy",
-   "summary": "It is possible for democracy to reverse the dynamic of oligarchy. But we must act now The explosion of extreme wealth in the world is the defining social fact of our times.",
-   "source": "Guardian Tech",
-   "category": "AI",
-   "when": "2026-11-25T11:00:47+00:00",
-   "batch": "2026-11-25T11:29:28+00:00"
-  },
-  {
-   "title": "Sharing catalog metadata across data platforms, engines, and agents",
-   "url": "https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents",
-   "summary": "We’re excited to announce support for catalog labels – a new capability in the Apache.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-11-24T01:30:00+00:00",
-   "batch": "2026-11-25T11:29:28+00:00"
-  },
-  {
-   "title": "How SproutMe Cut Integration Test Time by 92.9% with DuckDB",
-   "url": "https://duckdb.org/2026/11/24/sproutme-faster-pipeline-testing.html",
-   "summary": "At [SproutMe](https://sproutme.ai/), a fast-moving, early-stage AI marketing startup, data engineer [Archit Dukhande](https://www.linkedin.com/in/archit-dukhande/) added DuckDB to their local development and CI workflow for a…",
-   "source": "DuckDB",
-   "category": "Data Engineering",
-   "when": "2026-11-24T00:00:00+00:00",
-   "batch": "2026-11-25T11:29:28+00:00"
   }
  ]
 }
