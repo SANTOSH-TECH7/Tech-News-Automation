@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-05T10:56:51+00:00",
+ "updated": "2026-12-05T19:25:18+00:00",
  "stories": [
+  {
+   "title": "OpenAI and Anthropic Are Vagueposting About Cryptography Again",
+   "url": "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
+   "summary": "The NSA and Big Tech say cryptography needs to be upgraded sooner than soonish.",
+   "source": "Gizmodo",
+   "category": "AI",
+   "when": "2026-12-05T19:19:16+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "source": "TechCrunch AI",
+   "category": "AI",
+   "when": "2026-12-05T18:51:03+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
+   "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/",
+   "summary": "An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-05T15:00:00+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "12 Python Libraries You Need to Try by Year End",
+   "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
+   "summary": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, AI agents, and developer tooling.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-05T13:00:00+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "China May Have Tested a New Space Weapon in Orbit, Continuing Militarization of Space",
+   "url": "https://tech.slashdot.org/story/26/12/05/0515239/china-may-have-tested-a-new-space-weapon-in-orbit-continuing-militarization-of-space",
+   "summary": "\"China in recent weeks tested a space weapon in Earth's orbit that alarmed US officials,\" reports Reuters, citing four people familiar with the matter.",
+   "source": "Slashdot",
+   "category": "Tech",
+   "when": "2026-12-05T19:00:00+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "Hottest November Follows Hottest October, with Two Weeks 2C Above Preindustrial Levels",
+   "url": "https://news.slashdot.org/story/26/12/05/0429221/hottest-november-follows-hottest-october-with-two-weeks-2c-above-preindustrial-levels",
+   "summary": "The world experienced six consecutive days of temperatures 2C warmer than preindustrial levels last week. But it was much worse than that, reports Scientific American: \"November 2026 didn't just break the record; it shattered…",
+   "source": "Slashdot",
+   "category": "Tech",
+   "when": "2026-12-05T18:00:00+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+   "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+   "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-05T17:00:00+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-05T16:45:11+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "What you should look for when buying workout headphones",
+   "url": "https://www.engadget.com/2331684/workout-headphones-buying-guide/",
+   "summary": "AirPods may not be the most secure choice for your daily run.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-05T19:00:00+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
+   "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
+   "summary": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros , HomeView, MacBook Neo , and so much more, it was an exciting time to be an Apple enthusiast.",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-05T18:53:27+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+   "summary": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet…",
+   "source": "Bloomberg Tech",
+   "category": "Security",
+   "when": "2026-12-05T17:38:22+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2026-12-05T17:28:53+00:00",
+   "batch": "2026-12-05T19:25:18+00:00"
+  },
   {
    "title": "Why an MIT professor wants AI toys to stop saying 'I love you'",
    "url": "https://www.techradar.com/ai-platforms-assistants/this-use-of-the-first-person-in-chatbots-has-got-to-go-mit-professor-wants-ai-toys-to-stop-saying-i-love-you-because-it-could-have-disastrous-effects-on-children",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-11-27T14:00:00+00:00",
    "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "Why optimistic updates are corrosive",
-   "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-11-27T20:01:50+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "12 winter warmers under £40 this Black Friday — fan heaters, thermals and more",
-   "url": "https://www.techradar.com/home/air-quality/from-fan-heaters-to-thermal-socks-12-winter-warmers-under-gbp40-to-keep-you-cosy-this-black-friday-recommended-by-a-chilly-person",
-   "summary": "Whether you're feeling the cold yourself, or looking for a Christmas gift for someone who's perpetually chilly, I've got you covered.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-11-27T20:01:45+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "Delhivery initiates arbitration against Ecom Express investors over Rs 52 Cr claims",
-   "url": "https://entrackr.com/news/delhivery-initiates-arbitration-against-ecom-express-investors-over-rs-52-cr-claims-12846794",
-   "summary": "Logistics major Delhivery has initiated arbitration proceedings against the former shareholders of Ecom Express, seeking Rs 51.88 crore in compensation for losses identified after its acquisition of the logistics company in July…",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-11-27T15:56:30+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "Rapido’s Ownly To Charge Customers For Deliveries Soon",
-   "url": "https://inc42.com/buzz/rapidos-ownly-to-charge-customers-for-deliveries-soon/",
-   "summary": "Rapido’s food delivery platform Ownly is set to introduce distance-based delivery charges for customers in Bengaluru from November 30, marking.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-11-27T15:26:19+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "9to5Mac Daily: November 27, 2026 – MacBook Air overhaul rumors, more",
-   "url": "https://9to5mac.com/2026/11/27/daily-november-27-2026/",
-   "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast…",
-   "source": "9to5Mac",
-   "category": "Gadgets",
-   "when": "2026-11-27T20:01:59+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "Get a Sony WH-1000 MX5 headset with ANC for only $169.99 — aural bliss for your games and movies",
-   "url": "https://www.tomshardware.com/pc-components/get-a-sony-wh-1000-mx5-headset-with-anc-for-only-usd169-99-aural-bliss-for-your-games-and-movies",
-   "summary": "",
-   "source": "Tom's Hardware",
-   "category": "Gadgets",
-   "when": "2026-11-27T19:49:01+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "pCloud confirms password manager hack after suspicious login alerts",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-11-27T19:26:04+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "American uranium plant forced offline following cyberattack — Peninsula Energy shuts down mining operation to investigate incident",
-   "url": "https://www.techradar.com/pro/security/american-uranium-plant-forced-offline-following-cyberattack-peninsula-energy-shuts-down-mining-operation-to-investigate-incident",
-   "summary": "Shutdown at its Strata Energy subsidiary hoped to be temporary, as Peninsula investigates the incident further.",
-   "source": "TechRadar",
-   "category": "Security",
-   "when": "2026-11-27T19:05:00+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "Our 2027 Innovators Under 35 competition is now open",
-   "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-   "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35.",
-   "source": "MIT Tech Review",
-   "category": "AI",
-   "when": "2026-11-27T10:48:47+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "AI boom leaves network operators waiting up to 18 months for kit",
-   "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
-   "summary": "Optical equipment prices up around 50% this year as telcos compete with datacenters for components, says RETN.",
-   "source": "The Register",
-   "category": "AI",
-   "when": "2026-11-27T10:45:00+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "mvgam 2.0 on CRAN: State-Space models built on brms",
-   "url": "https://www.r-bloggers.com/2026/11/mvgam-2-0-on-cran-state-space-models-built-on-brms/",
-   "summary": "Welcoming mvgam 2.0 to CRAN Version 2.0 of mvgam has now been published on CRAN. When I announced the first CRAN release, I finished with a list of features I wanted to add. Two of those were zero-inflated observation model.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-11-27T00:00:00+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "Shuffle the Questions to Catch an LLM That Memorized Its Benchmark",
-   "url": "https://towardsdatascience.com/shuffle-the-questions-to-catch-an-llm-that-memorized-its-benchmark/",
-   "summary": "Two short Python functions and a free Colab GPU score a model in about half an hour; a z above 3 merits a look, while a near-zero score is more of a shrug.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-26T14:00:00+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
   }
  ]
 }
