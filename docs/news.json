@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-04T22:04:06+00:00",
+ "updated": "2026-12-05T10:56:51+00:00",
  "stories": [
+  {
+   "title": "Why an MIT professor wants AI toys to stop saying 'I love you'",
+   "url": "https://www.techradar.com/ai-platforms-assistants/this-use-of-the-first-person-in-chatbots-has-got-to-go-mit-professor-wants-ai-toys-to-stop-saying-i-love-you-because-it-could-have-disastrous-effects-on-children",
+   "summary": "AI toys are simulating affection, and experts say it creates real issues for children growing up.",
+   "source": "TechRadar",
+   "category": "AI",
+   "when": "2026-12-05T10:00:00+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "MPs probe the price of Britain's AI infrastructure ambitions",
+   "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
+   "summary": "Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities.",
+   "source": "The Register",
+   "category": "AI",
+   "when": "2026-12-05T09:24:00+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "No Room for Error: How GE HealthCare Deploys Trusted AI When the Stakes Are High",
+   "url": "https://montecarlo.ai/no-room-for-error",
+   "summary": "Recap of the AWS re:Invent 2026 session with Brenda Remy, Vice President of Enterprise AI at GE HealthCare, and Barr Moses, Co-Founder and CEO of Monte Carlo Plenty of enterprises are experimenting with AI agents, but far fewer…",
+   "source": "Monte Carlo",
+   "category": "Data Engineering",
+   "when": "2026-12-04T22:09:05+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "How partners use Lakebase Postgres branching on Azure Databricks",
+   "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+   "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-04T18:00:00+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "Claudy crans mcsm’hood",
+   "url": "https://www.r-bloggers.com/2026/12/claudy-crans-mcsmhood/",
+   "summary": "Our R package mcsm (containing functions and example for the book Introducing Monte Carlo Methods with R I wrote with George Casella in 2009) was archived on CRAN on March 6, 2022.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-03T23:26:52+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "Never trust a map",
+   "url": "https://www.r-bloggers.com/2026/12/never-trust-a-map/",
+   "summary": "Some maps lie more than others. Fortunately, we have a lie detector: Tissot's indicatrices.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-03T23:00:00+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "Google Health’s December update lets you search for stats and customize your dashboard",
+   "url": "https://www.digitaltrends.com/phones/google-health-5-14-metric-search-today-tab/",
+   "summary": "The Google Health app is getting another update, and this one focuses on making it easier to organize and find your health data.",
+   "source": "Digital Trends",
+   "category": "BI & Analytics",
+   "when": "2026-12-05T00:02:27+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
+   "url": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
+   "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
+   "source": "Wired",
+   "category": "Tech",
+   "when": "2026-12-05T10:30:00+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+   "summary": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger.",
+   "source": "Guardian Tech",
+   "category": "Tech",
+   "when": "2026-12-05T10:00:24+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "Burn, Bust & Broken Bets: India’s Startup Shutdowns In 2026",
+   "url": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/",
+   "summary": "2026 proved to be a sobering year for the Indian startup ecosystem. Even as Dalal Street welcomed a steady stream.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-05T07:24:00+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "I connected multiple Gmail accounts to ChatGPT — here’s how you can too",
+   "url": "https://www.androidauthority.com/chatgpt-multiple-gmail-accounts-3742712/",
+   "summary": "ChatGPT lets me manage four Gmail accounts in one place, something Gemini still can't do.",
+   "source": "Android Authority",
+   "category": "Gadgets",
+   "when": "2026-12-05T10:00:28+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
+  {
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group…",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2026-12-05T05:55:22+00:00",
+   "batch": "2026-12-05T10:56:51+00:00"
+  },
   {
    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-11-26T14:00:00+00:00",
    "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-27/why-next-fed-meeting-may-mark-turning-point-for-markets-video",
-   "summary": "Mohit Kumar, chief European economist and strategist at Jefferies, discusses the outlook for the Federal Reserve's December policy meeting and its potential impact on markets.",
-   "source": "Bloomberg Tech",
-   "category": "Tech",
-   "when": "2026-11-27T10:36:01+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "The HEDD Heddphone DX are designed to be the bassiest headphones around",
-   "url": "https://www.techradar.com/audio/headphones/we-gave-these-headphones-a-glowing-5-star-review-and-their-pricier-successors-are-designed-to-be-the-best-bass-cans-youve-ever-heard-of",
-   "summary": "Hedd has launched Heddphone DX, a follow up set of cans to the excellent Heddphone D1 — and we can't wait to hear them.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-11-27T10:30:40+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "Can Europe’s neolabs live up to the hype?",
-   "url": "https://sifted.eu/articles/europe-neolab-live-up-to-hype/",
-   "summary": "",
-   "source": "Sifted",
-   "category": "Startups",
-   "when": "2026-11-27T10:50:20+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "indē wild Slips Into Red In FY26 Despite 2.4X YoY Surge In Operating Revenue",
-   "url": "https://inc42.com/buzz/inde-wild-slips-into-red-in-fy26-despite-2-4x-yoy-surge-in-operating-revenue/",
-   "summary": "Nikhil Kamath-backed beauty and personal care (BPC) startup indē wild slipped back into the red in the financial year ended.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-11-27T10:24:44+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival",
-   "summary": "After pausing the approval of new data center building permits in August, Texas has now reversed the decision and has once again begun approving applications as builders rush to get the go-ahead before Democratic governor Gina…",
-   "source": "Tom's Hardware",
-   "category": "Gadgets",
-   "when": "2026-11-27T11:00:00+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "The US is pretty close to a law banning Chinese cars, and automakers are on board",
-   "url": "https://www.digitaltrends.com/cars/the-us-is-pretty-close-to-a-law-banning-chinese-cars-and-automakers-are-on-board/",
-   "summary": "Interestingly, the report mentions that the discussions are at the \"one yard line,\" which means the chances are high that the bill could pass before the current Congress ends.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-27T10:10:56+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "Switzerland confirms first AI agent cyberattacks on critical infrastructure",
-   "url": "https://thenextweb.com/news/switzerland-ai-agent-cyberattacks-critical-infrastructure",
-   "summary": "Attackers are now using AI agents against companies and critical infrastructure operators in Switzerland. The country’s National Cyber Security Centre (NCSC) confirmed its first such cyberattacks in an advisory on Tuesday.",
-   "source": "The Next Web",
-   "category": "Security",
-   "when": "2026-11-27T10:48:11+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "Drupal warns of new site takeover flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-   "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-11-27T10:10:15+00:00",
-   "batch": "2026-11-27T11:01:59+00:00"
-  },
-  {
-   "title": "Scott Aaronson says AI labs are sitting on cryptography ‘bombshells’",
-   "url": "https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours",
-   "summary": "Computer scientist Scott Aaronson says he is “virtually certain” that leading AI labs are holding back results that would break some of today’s cryptography.",
-   "source": "The Next Web",
-   "category": "AI",
-   "when": "2026-11-26T20:15:34+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "Signal’s Moxie Marlinspike says AI safety is building mass surveillance",
-   "url": "https://thenextweb.com/news/moxie-marlinspike-ai-surveillance-confer-encryption",
-   "summary": "Moxie Marlinspike, who built Signal, says the way AI companies police misuse is turning into the biggest mass surveillance system ever built.",
-   "source": "The Next Web",
-   "category": "AI",
-   "when": "2026-11-26T19:42:36+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "Rethinking read replicas for the lakebase architecture",
-   "url": "https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture",
-   "summary": "The idea behind read replicas makes sense: when your app gets busy, you add a couple.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-11-26T13:45:08+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
-  },
-  {
-   "title": "ChatGPT Boosted Consultants' Scores, Not Their Knowledge",
-   "url": "https://towardsdatascience.com/chatgpt-boosted-consultants-scores-not-their-knowledge/",
-   "summary": "Consultants gained 49 points on coding with AI, while apprentices also gained comprehension — which is why assisted work and expertise need separate names.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-26T16:00:00+00:00",
-   "batch": "2026-11-26T20:19:30+00:00"
   }
  ]
 }
