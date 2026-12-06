@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-05T19:25:18+00:00",
+ "updated": "2026-12-06T10:36:46+00:00",
  "stories": [
+  {
+   "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
+   "summary": "Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, its largest batch delivery for such a project.",
+   "source": "Bloomberg Tech",
+   "category": "AI",
+   "when": "2026-12-06T09:41:25+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+   "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
+   "summary": "Blaise Metreweli, told a conference in Doha the peril from AI was real and, set against a backdrop of global tensions, might confront the world with “unprecedented danger”.",
+   "source": "The Hindu Tech",
+   "category": "AI",
+   "when": "2026-12-06T07:44:51+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI",
+   "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-06-t-sql-math-monte-carlo-estimation-of-pi/",
+   "summary": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL…",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-06T09:30:18+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "Maps in the Style of Passonneau and Wurman",
+   "url": "https://www.r-bloggers.com/2026/12/maps-in-the-style-of-passonneau-and-wurman/",
+   "summary": "Joseph Passonneau and Richard Saul Wurman’s Urban Atlas: 20 American Cities (MIT Press, 1966) is a small classic of data visualization and urban geography. The book presents thematic maps of twenty U.S.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-06T01:15:59+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+   "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+   "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+   "source": "Wired",
+   "category": "Tech",
+   "when": "2026-12-06T10:30:00+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "How we sped up Forester by 10x",
+   "url": "https://www.forester-notes.org/K9UX/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-06T10:25:27+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "Design, music, sustainability: Arteries of Life festival kicks off in Bengaluru",
+   "url": "https://yourstory.com/2026/12/design-music-sustainability-arteries-life-echoes-earth-festival-photography",
+   "summary": "In this photo essay, we feature highlights from the current edition of the Echoes of Earth music festival series, along with founder insights.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-06T09:00:35+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
+   "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
+   "summary": "Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69 crore from the proposed Rs 800 crore after the issue received 66 per…",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-06T08:39:43+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
+   "url": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
+   "summary": "Bellroy's leather cases are among the best I've used, and they're ideal for the Pixel 11 series.",
+   "source": "Android Authority",
+   "category": "Gadgets",
+   "when": "2026-12-06T10:00:22+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices",
+   "url": "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
+   "summary": "Here is something that might simplify your holiday shopping – Samsung UK is offering up to £350 cashback for select Galaxy devices. The money will go into your Samsung Wallet.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-06T09:06:02+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+   "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+   "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+   "source": "CNBC Tech",
+   "category": "Security",
+   "when": "2026-12-06T06:00:01+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
+  {
+   "title": "AI-Powered Cyberattacks Are Exposing the Limits of Enterprise Identity Security",
+   "url": "https://hackernoon.com/ai-powered-cyberattacks-are-exposing-the-limits-of-enterprise-identity-security?source=rss",
+   "summary": "Explore how autonomous AI-powered cyberattacks expose the limitations of periodic access reviews and traditional enterprise identity governance.",
+   "source": "Hacker Noon",
+   "category": "Security",
+   "when": "2026-12-05T20:43:42+00:00",
+   "batch": "2026-12-06T10:36:46+00:00"
+  },
   {
    "title": "OpenAI and Anthropic Are Vagueposting About Cryptography Again",
    "url": "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-11-27T13:00:00+00:00",
    "batch": "2026-11-28T10:39:38+00:00"
-  },
-  {
-   "title": "Dark Matter Might Have Its Own Periodic Table of Invisible Particles",
-   "url": "https://www.wired.com/story/dark-matter-might-have-its-own-periodic-table-of-invisible-particles/",
-   "summary": "Although it remains within the realm of theoretical physics, a new study hints at a parallel chemistry that would force us to rethink how we organize the fundamental components of the universe.",
-   "source": "Wired",
-   "category": "Tech",
-   "when": "2026-11-28T10:00:00+00:00",
-   "batch": "2026-11-28T10:39:38+00:00"
-  },
-  {
-   "title": "Let me Give You Worms",
-   "url": "https://untested.sonnet.io/notes/let-me-give-you-worms/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-11-28T09:41:52+00:00",
-   "batch": "2026-11-28T10:39:38+00:00"
-  },
-  {
-   "title": "Fintech Startups To Watch: Startups That Caught Our Eye In November",
-   "url": "https://inc42.com/startups/fintech-startups-to-watch-startups-that-caught-our-eye-in-november/",
-   "summary": "It was a stormy November for the Indian fintech sector. Even as the Diwali season brought a surge in digital.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-11-28T09:37:11+00:00",
-   "batch": "2026-11-28T10:39:38+00:00"
-  },
-  {
-   "title": "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
-   "url": "https://inc42.com/features/fy26-financial-tracker-tracking-the-financial-performance-of-indian-startups/",
-   "summary": "The Indian startup ecosystem continued to mature in FY26, with 22 new-age tech companies making their public market debut as.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-11-28T07:45:38+00:00",
-   "batch": "2026-11-28T10:39:38+00:00"
-  },
-  {
-   "title": "HUAWEI MatePad Pro 12 review: Gorgeous screen, stunning build, and one big asterisk",
-   "url": "https://www.digitaltrends.com/tablets/huawei-matepad-pro-12-review/",
-   "summary": "The HUAWEI MatePad Pro 12 pairs a feather-light design with a crisp PaperMatte OLED display, excellent speakers, and a capable keyboard. But at that price, its Google app limitations and premium price deserve a closer look.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-28T10:37:43+00:00",
-   "batch": "2026-11-28T10:39:38+00:00"
-  },
-  {
-   "title": "Reading brain signals requires bulky gear. This dye turns your hair into electrodes and gets the job done",
-   "url": "https://www.digitaltrends.com/cool-tech/reading-brain-signals-requires-bulky-gear-this-dye-turns-your-hair-into-electrodes-and-gets-the-job-done/",
-   "summary": "A new bioelectronic approach called eHAIR uses mixed ionic-electronic conductive polymer dyes to turn hair strands themselves into scalable electrodes for recording brain activity without conductive gels.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-28T08:26:33+00:00",
-   "batch": "2026-11-28T10:39:38+00:00"
-  },
-  {
-   "title": "Pensions and benefits services still down after 'cyber incident'",
-   "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-   "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-   "source": "BBC Technology",
-   "category": "Security",
-   "when": "2026-11-28T09:10:32+00:00",
-   "batch": "2026-11-28T10:39:38+00:00"
-  },
-  {
-   "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-   "summary": "Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have…",
-   "source": "Guardian Tech",
-   "category": "Security",
-   "when": "2026-11-28T05:00:30+00:00",
-   "batch": "2026-11-28T10:39:38+00:00"
-  },
-  {
-   "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-   "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-   "summary": "The suit suggests that the iPhone maker is trying to \"compete unfairly by any means available.\".",
-   "source": "Engadget",
-   "category": "AI",
-   "when": "2026-11-27T19:44:38+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
-   "summary": "The trade-secrets fight between OpenAI and Apple Inc. is widening, with the artificial intelligence company accusing the iPhone maker of undermining its supplier relationships and using unfair employment agreements to prevent…",
-   "source": "Bloomberg Tech",
-   "category": "AI",
-   "when": "2026-11-27T19:02:10+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
-   "url": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
-   "summary": "A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-11-27T15:00:00+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
-  },
-  {
-   "title": "Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache",
-   "url": "https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/",
-   "summary": "Benchmarks with Qwen3 and Llama on llama.cpp show a draft model sped up code, JSON, and tool calls up to 1.7x, while uncached agent loops ran 6% slower.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-27T14:00:00+00:00",
-   "batch": "2026-11-27T20:04:12+00:00"
   }
  ]
 }
