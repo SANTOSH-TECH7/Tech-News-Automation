@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-06T19:25:10+00:00",
+ "updated": "2026-12-07T11:48:19+00:00",
  "stories": [
+  {
+   "title": "Vibe Coding Startup Anything Shuts AI App Builder, To Take Hosted Apps Offline on January 4",
+   "url": "https://analyticsindiamag.com/ai-news/vibe-coding-startup-anything-shuts-ai-app-builder-takes-hosted-apps-offline-on-january-4",
+   "summary": "Founders Dhruv Amin and Marcus Lowe, along with investors including Footwork and Bessemer Venture Partners, raised $11 million at a $100 million valuation in.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-07T11:44:42+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "Anthropic’s Amodei Sees Global Slowdown in AI Development Coming",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/anthropic-s-amodei-sees-global-slowdown-in-ai-development-coming",
+   "summary": "Regulation and tighter export controls can buy more time to safely develop AI, Amodei says.",
+   "source": "Bloomberg Tech",
+   "category": "AI",
+   "when": "2026-12-07T11:31:50+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "Data Engineering Weekly #299",
+   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
+   "summary": "The Weekly Data Engineering Newsletter.",
+   "source": "Data Engineering Weekly",
+   "category": "Data Engineering",
+   "when": "2026-12-07T04:31:01+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "Governance, not models, will be the AI moat as agents scale: Snowflake CEO Sridhar Ramaswamy",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/governance-not-models-will-be-the-ai-moat-as-agents-scale-snowflake-ceo-sridhar-ramaswamy/articleshow/136513230.cms",
+   "summary": "With model capabilities commoditising and the gap between open source and frontier systems narrowing, companies betting their AI strategy on proprietary model access are building on an eroding advantage, he said.",
+   "source": "ET Tech",
+   "category": "Data Engineering",
+   "when": "2026-12-07T03:00:10+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "A prediction-domain adaptive approach to spatial machine learning model evaluation",
+   "url": "https://www.r-bloggers.com/2026/12/a-prediction-domain-adaptive-approach-to-spatial-machine-learning-model-evaluation/",
+   "summary": "Spatial machine learning is used to predict phenomena at locations where we do not have observations. It uses information about the phenomenon at observed locations (the outcome variable) and relationships between the outcome and…",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-06T00:00:00+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "First Thoughts On Best Practices For Combining Fabric Semantic Views",
+   "url": "https://blog.crossjoin.co.uk/2026/12/06/first-thoughts-on-best-practices-for-combining-fabric-semantic-views/",
+   "summary": "My post from two weeks ago on combining semantic views generated a lot of interest and made me start thinking about what the best practices for this are.",
+   "source": "Chris Webb BI",
+   "category": "BI & Analytics",
+   "when": "2026-12-06T21:22:05+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
+   "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
+   "summary": "But, hey, it's never too early to start moving to better encryption.",
+   "source": "The Register",
+   "category": "Tech",
+   "when": "2026-12-07T11:45:00+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "Choosing an infrastructure partner is a risk decision, not a location one",
+   "url": "https://www.techradar.com/pro/choosing-an-infrastructure-partner-is-a-risk-decision-not-a-location-one",
+   "summary": "Location is only one variable when choosing data center infrastructure in the age of AI.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-07T11:40:31+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "Telangana unveils 13 new policies, 51 industrial parks at Invest Telangana Global Summit 2026",
+   "url": "https://yourstory.com/2026/12/telangana-unveils-sector-policies-industrial-parks-invest-telangana-global-summit",
+   "summary": "The three-day summit will focus on attracting global investors, accelerating industrial development and tracking the implementation of investment proposals.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-07T11:04:25+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "Relief For Ola: Consumer Body Stays CCPA’s Order Against Advance Tipping",
+   "url": "https://inc42.com/buzz/relief-for-ola-consumer-body-stays-ccpas-order-against-advance-tipping/",
+   "summary": "The National Consumer Disputes Redressal Commission (NCDRC) has reportedly halted a CCPA’s order directing ANI Technologies, parent company of ride-hailing.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-07T10:51:53+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "Here’s what happens to your Google account when you die",
+   "url": "https://www.androidauthority.com/google-account-after-death-3743216/",
+   "summary": "Google has a plan. Do you?",
+   "source": "Android Authority",
+   "category": "Gadgets",
+   "when": "2026-12-07T11:46:09+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
+  {
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-07T11:18:27+00:00",
+   "batch": "2026-12-07T11:48:19+00:00"
+  },
   {
    "title": "Apple could build an App Store for AI agents",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
@@ -1332,114 +1440,6 @@
    "category": "Tech",
    "when": "2026-11-29T10:30:50+00:00",
    "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
-   "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
-   "summary": "For two months I have been trying, with the help of Apple, to set up and test the new kid controls in iOS 27. It’s been an ordeal.",
-   "source": "Wired",
-   "category": "Tech",
-   "when": "2026-11-29T10:30:00+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
-   "url": "https://minimaxir.com/2026/11/opus-fable/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-11-29T10:26:16+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
-   "url": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
-   "summary": "Battery-swapping startup Battery Smart is preparing for a potential initial public offering (IPO) as it moves to convert itself from a private limited company into a public limited company.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-11-29T08:10:57+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
-   "url": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
-   "summary": "Earlier this month, Kalyan Krishnamurthy flew from Bengaluru to Walmart’s headquarters in Bentonville in Arkansas for what should have been.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-11-29T05:30:38+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Grab this RTX 5070 for just $799",
-   "url": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
-   "summary": "MSI's Ventus 2X RTX 5070 is just $799 at Best Buy right now, making it the cheapest such card we've seen this week.",
-   "source": "Tom's Hardware",
-   "category": "Gadgets",
-   "when": "2026-11-29T10:18:32+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground",
-   "url": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
-   "summary": "Last week, we asked you what you think of the Xiaomi 18 Pro and the 18 Pro Max. That was the second time we had asked you about these two phones – the first time was after their launch in China, the second time came after the…",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-11-29T09:04:02+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Cybercrime takes a darker turn: Deepfakes, revenge and stalking fuel surge in online abuse",
-   "url": "https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
-   "summary": "Investigators report more than double the number of cases over the past year, as perpetrators weaponise intimate images, morphed content and AI-generated material to threaten, shame and control victims.",
-   "source": "The Hindu Tech",
-   "category": "Security",
-   "when": "2026-11-29T10:30:15+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Worried about misuse of your WhatsApp? Here’s a list of precautions to keep your account safe from cybercriminals",
-   "url": "https://www.livemint.com/technology/tech-news/worried-about-misuse-of-your-whatsapp-here-s-a-list-of-precautions-to-keep-your-account-safe-from-cybercriminals-11795937686242.html",
-   "summary": "The Centre has warned WhatsApp users about the potential misuse of active WhatsApp Web sessions by cybercriminals. From avoiding public computers and unknown QR codes to enabling two-step verification, here are nine precautions…",
-   "source": "Livemint Tech",
-   "category": "Security",
-   "when": "2026-11-29T07:44:12+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-   "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and…",
-   "source": "Guardian Tech",
-   "category": "AI",
-   "when": "2026-11-28T18:37:22+00:00",
-   "batch": "2026-11-28T19:00:26+00:00"
-  },
-  {
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
-   "source": "Simon Willison",
-   "category": "AI",
-   "when": "2026-11-28T17:45:40+00:00",
-   "batch": "2026-11-28T19:00:26+00:00"
-  },
-  {
-   "title": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
-   "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
-   "summary": "Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the last line.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-28T13:00:00+00:00",
-   "batch": "2026-11-28T19:00:26+00:00"
-  },
-  {
-   "title": "On the Thélyson Orélien ‘scandal’ and the use of AI for writing",
-   "url": "https://www.r-bloggers.com/2026/11/on-the-thelyson-orelien-scandal-and-the-use-of-ai-for-writing/",
-   "summary": "Since the Thélyson Orélien 'scandal', I've been thinking about whether a classifier can actually detect a writing style. No, I'm not a Natural Language Processing expert (yet).",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-11-28T00:00:00+00:00",
-   "batch": "2026-11-28T19:00:26+00:00"
   }
  ]
 }
