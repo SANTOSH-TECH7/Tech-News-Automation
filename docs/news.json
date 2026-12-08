@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-08T03:40:12+00:00",
+ "updated": "2026-12-08T16:56:32+00:00",
  "stories": [
+  {
+   "title": "Ceres, which is building silicon photonic chips that can deliver up to 100x greater energy efficiency than conventional chips for AI inference, raised $65M (Mike Wheatley/SiliconANGLE)",
+   "url": "https://www.techmeme.com/261208/p30",
+   "summary": "Mike Wheatley / SiliconANGLE : Ceres, which is building silicon photonic chips that can deliver up to 100x greater energy efficiency than conventional chips for AI inference, raised $65M — Computing artificial intelligence…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-08T16:55:06+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+   "source": "BBC Technology",
+   "category": "AI",
+   "when": "2026-12-08T16:51:37+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "Migrating From Apache Kafka to KubeMQ With AI Assistance",
+   "url": "https://hackernoon.com/migrating-from-apache-kafka-to-kubemq-with-ai-assistance?source=rss",
+   "summary": "Let’s explore how AI-assisted migration can help organizations pursue infrastructure improvements they have long postponed - using Kafka migration as an example.",
+   "source": "Hacker Noon",
+   "category": "Data Engineering",
+   "when": "2026-12-08T04:48:38+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "Third-Party Extension Repositories for DuckDB",
+   "url": "https://duckdb.org/2026/12/08/create-extension-repository.html",
+   "summary": "DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using CREATE EXTENSION REPOSITORY to install the extensions they provide.",
+   "source": "DuckDB",
+   "category": "Data Engineering",
+   "when": "2026-12-08T00:00:00+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+   "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+   "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-08T15:00:50+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "Federated Learning for Generative AI, Explained",
+   "url": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
+   "summary": "How LoRA adapters, secure aggregation, and differential privacy let hospitals and banks fine-tune GenAI on data that never leaves their servers.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-08T14:00:00+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "Meta brings Muse to Apple CarPlay, joining ChatGPT and Gemini in the battle for your dashboard",
+   "url": "https://www.digitaltrends.com/cars/meta-muse-apple-carplay-ai-assistant/",
+   "summary": "Meta's Muse has arrived on Apple CarPlay, joining ChatGPT and Gemini as AI companies compete for drivers' attention. However, Apple's restrictions still give Siri a practical advantage over its conversational rivals.",
+   "source": "Digital Trends",
+   "category": "BI & Analytics",
+   "when": "2026-12-08T10:12:43+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+   "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+   "summary": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.",
+   "source": "New York Times Tech",
+   "category": "Tech",
+   "when": "2026-12-08T16:49:49+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "Nothing launches $199 Ear (note) earbuds whose case doubles as a meeting recorder, with 300 free transcription minutes/month and paid tiers at $70 and $150/year (Igor Bonifacic/Engadget)",
+   "url": "https://www.techmeme.com/261208/p29",
+   "summary": "Igor Bonifacic / Engadget : Nothing launches $199 Ear (note) earbuds whose case doubles as a meeting recorder, with 300 free transcription minutes/month and paid tiers at $70 and $150/year — Nothing will also offer subscription…",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-08T16:45:01+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO",
+   "url": "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/",
+   "summary": "Ahead of opening its IPO, fintech unicorn InCred Holdings has raised ₹445.2 Cr from anchor investors by allotting 3.43 Cr.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-08T15:49:28+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "Why your AirPods sometimes charge unevenly",
+   "url": "https://www.engadget.com/2335573/why-airpods-charge-unevenly/",
+   "summary": "If your left and right AirPods never seem to show the same battery level, here's what usually causes the uneven charge and what you can do about it.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-08T16:45:00+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
+  {
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-08T16:41:24+00:00",
+   "batch": "2026-12-08T16:56:32+00:00"
+  },
   {
    "title": "Suno says it agrees \"with the spirit\" of YouTube's move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity (Ivan Mehta/TechCrunch)",
    "url": "https://www.techmeme.com/261207/p67",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-11-29T00:00:00+00:00",
    "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "You probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway",
-   "url": "https://www.r-bloggers.com/2026/11/you-probably-dont-care-about-unix-file-mode-octmode-bitwise-comparison-but-lets-talk-about-it-anyway/",
-   "summary": "For some reason during the summer holidays I was browsing the R source code and stumbled upon this piece of code in check permissions. ## Phase A. Directories at least 700, files at least 400. if (length(allfiles)) { mode.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-11-29T00:00:00+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "Handling Errors Action Sequences In Dataflows Gen2",
-   "url": "https://blog.crossjoin.co.uk/2026/11/29/handling-errors-action-sequences-in-dataflows-gen2/",
-   "summary": "Following on from my post two weeks ago about report bursting in Dataflows Gen2, I’ve learned something new about action sequences in M (thanks to Curt Hagenlocher for this, although it is mentioned in Ben Gribaudo’s post on…",
-   "source": "Chris Webb BI",
-   "category": "BI & Analytics",
-   "when": "2026-11-29T20:41:47+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "Samsung plans to unveil its first humanoid robot at CES in January",
-   "url": "https://thenextweb.com/news/samsung-humanoid-robot-ces-2027-board-demo",
-   "summary": "Samsung Electronics plans to unveil its first humanoid robot at CES in Las Vegas in January. It showed a prototype to its board last week, Reuters reported, citing a person familiar with the matter. Samsung declined to comment.",
-   "source": "The Next Web",
-   "category": "Tech",
-   "when": "2026-11-30T11:46:48+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "Jackery Explorer 2000 Plus v2 review with Battery Pack 2000",
-   "url": "https://www.techradar.com/pro/jackery-explorer-2000-plus-v2-review-with-battery-pack-2000",
-   "summary": "A solid power upgrade but has issues with the handles.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-11-30T11:42:58+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "Peak XV’s Mohit Bhatnagar, Rohit Bhagat exit Meesho’s board",
-   "url": "https://entrackr.com/snippets/peak-xvs-mohit-bhatnagar-rohit-bhagat-exit-meeshos-board-12853731",
-   "summary": "Ecommerce marketplace Meesho has seen two board-level exits, with Peak XV Partners managing director Mohit Bhatnagar and independent director Rohit Bhagat stepping down, effective November 30, 2026.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-11-30T11:19:11+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "Two independent directors resign from Meesho board",
-   "url": "https://yourstory.com/2026/11/two-independent-directors-resign-from-meesho-board",
-   "summary": "The reasons for the resignation of two independent directors, Rohit Bhagat and Mohit Bhatnagar, are personal in nature and to avoid any conflict of interest.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-11-30T11:15:47+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "A Tesla–SpaceX merger could simplify Musk’s empire, but the customer payoff is less clear",
-   "url": "https://www.digitaltrends.com/cars/a-tesla-spacex-merger-could-simplify-musks-empire-but-the-customer-payoff-is-less-clear/",
-   "summary": "Tesla and SpaceX already share technology and pursue joint projects. A merger could simplify decisions, but the companies still need to show what that would deliver for customers beyond their existing partnerships.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-30T11:55:37+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "Grab this CyberPowerPC 9800X3D gaming rig at a nearly pre-AI shortage price",
-   "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-this-cyberpowerpc-9800x3d-gaming-rig-at-a-nearly-pre-ai-shortage-price-radeon-rx-9070-gre-powered-gaming-pc-is-just-usd1599",
-   "summary": "With 32GB of fast DDR5, a 2TB SSD, and one of the fastest gaming CPUs on the planet, this machine is an absolute steal at $1,599.",
-   "source": "Tom's Hardware",
-   "category": "Security",
-   "when": "2026-11-30T11:51:51+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "Insanely dangerous flaw in electric trailer braking system found after Claude reverse-engineers software",
-   "url": "https://www.techradar.com/pro/security/insanely-dangerous-flaw-in-electric-trailer-braking-system-found-after-claude-reverse-engineers-software",
-   "summary": "Using Claude, cybersecurity researchers discovered how nearby attackers could remotely activate trailer brakes, exposing weaknesses in connected vehicle safety equipment.",
-   "source": "TechRadar",
-   "category": "AI",
-   "when": "2026-11-29T19:05:00+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "Internal OpenAI doc: 15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users' emotions (Kashmir Hill/New York Times)",
-   "url": "https://www.techmeme.com/261129/p12",
-   "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: 15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users' emotions — Kyle wanted to meet the woman he…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-11-29T18:50:01+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
-   "url": "https://www.techmeme.com/261129/p10",
-   "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more — Leopold Aschenbrenner's Q3…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-11-29T17:35:01+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "The TechBeat: 45 Agent Skills Turn Claude Into a Data Analyst That Writes SQL, Runs Stats and Builds Charts (11/29/2026)",
-   "url": "https://hackernoon.com/11-29-2026-techbeat?source=rss",
-   "summary": "11/29/2026: Trending stories on Hackernoon today!",
-   "source": "Hacker Noon",
-   "category": "BI & Analytics",
-   "when": "2026-11-29T15:01:00+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
   }
  ]
 }
