@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-07T11:48:19+00:00",
+ "updated": "2026-12-08T03:40:12+00:00",
  "stories": [
+  {
+   "title": "Suno says it agrees \"with the spirit\" of YouTube's move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity (Ivan Mehta/TechCrunch)",
+   "url": "https://www.techmeme.com/261207/p67",
+   "summary": "Ivan Mehta / TechCrunch : Suno says it agrees “with the spirit” of YouTube's move to demonetize AI tracks and plans a “human-authored” badge for songs with “verifiable” human creativity — As music-streaming platforms take a hard…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-08T03:31:40+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "YourNest Ventures Backs Deeptech With New ₹1,500 Cr Fund IV",
+   "url": "https://analyticsindiamag.com/ai-news/yournest-ventures-backs-deep-tech-focus-with-new-1500-crore-fund-iv",
+   "summary": "The venture capital firm has named GroKalp H2CNT and Hylan Power One as its first investments, targeting companies at the seed to Pre-Series A stage.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-08T03:26:28+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "Simplify single sign-on to Amazon Redshift with trusted identity propagation for IAM federation",
+   "url": "https://aws.amazon.com/blogs/big-data/simplify-single-sign-on-to-amazon-redshift-with-trusted-identity-propagation-for-iam-federation/",
+   "summary": "Amazon Redshift now supports single sign-on through your existing IAM federation (Okta, Microsoft Entra ID, Ping) using trusted identity propagation.",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-07T23:52:44+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "Kafka Beyond the Basics: Surviving Hot Partitions, Rebalance Storms, and Consumer Lag",
+   "url": "https://hackernoon.com/kafka-beyond-the-basics-surviving-hot-partitions-rebalance-storms-and-consumer-lag?source=rss",
+   "summary": "Over the past decade of operating distributed streaming systems, I have seen the same five production traps show up repeatedly.",
+   "source": "Hacker Noon",
+   "category": "Data Engineering",
+   "when": "2026-12-07T22:45:27+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+   "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+   "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026.",
+   "source": "Netflix Tech",
+   "category": "Data Science",
+   "when": "2026-12-07T17:01:02+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+   "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+   "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-07T17:00:00+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+   "summary": "We're retiring standalone Power BI Copilot on January 15 , 2027 , in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview) .",
+   "source": "Power BI Blog",
+   "category": "BI & Analytics",
+   "when": "2026-12-07T17:00:00+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "UK social media ban for under-16s set for May 2027",
+   "url": "https://www.thehindu.com/sci-tech/technology/uk-social-media-ban-for-under-16s-set-for-may-2027/article71789879.ece",
+   "summary": "Social media services have the opportunity to escape the restrictions if they alter features to fall outside the criteria, such as having a view-only feed.",
+   "source": "The Hindu Tech",
+   "category": "Tech",
+   "when": "2026-12-08T03:30:58+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "Inside Nvidia's 'Secret Agreement' With Beijing, Hidden From the US Until Last Week",
+   "url": "https://news.slashdot.org/story/26/12/08/0120218/inside-nvidias-secret-agreement-with-beijing-hidden-from-the-us-until-last-week",
+   "summary": "An anonymous reader quotes a report from CBS News: Nvidia made a \"secret agreement\" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S.",
+   "source": "Slashdot",
+   "category": "Tech",
+   "when": "2026-12-08T03:30:00+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "Groww adds nearly 96K active clients in November; Sahi clocks 12% monthly growth",
+   "url": "https://entrackr.com/news/groww-adds-nearly-96k-active-clients-in-november-sahi-clocks-12-monthly-growth-12875028",
+   "summary": "Groww retained its lead among stockbrokers in November, adding nearly 96,000 active clients. Angel One held on to the second position, while Sahi continued to record strong growth, with its active client base growing nearly 12%…",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-08T03:26:02+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "WhatsApp testing new analytics tools for channel admins",
+   "url": "https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/",
+   "summary": "WhatsApp is working on expanding its channel analytics tools to give admins more detailed insights into how individual posts are performing. Here are the details. more.",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-08T02:16:30+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
+  {
+   "title": "Will AI Break Cryptography This Week?",
+   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+   "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems.",
+   "source": "Schneier on Security",
+   "category": "Security",
+   "when": "2026-12-08T02:44:33+00:00",
+   "batch": "2026-12-08T03:40:12+00:00"
+  },
   {
    "title": "Vibe Coding Startup Anything Shuts AI App Builder, To Take Hosted Apps Offline on January 4",
    "url": "https://analyticsindiamag.com/ai-news/vibe-coding-startup-anything-shuts-ai-app-builder-takes-hosted-apps-offline-on-january-4",
@@ -1332,114 +1440,6 @@
    "category": "BI & Analytics",
    "when": "2026-11-29T15:01:00+00:00",
    "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "If this app were around when I visited New Zealand, India, and Eastern Europe, I'd have a lot more memories captured",
-   "url": "https://www.techradar.com/computing/websites-apps/if-this-app-were-around-when-i-visited-new-zealand-india-and-eastern-europe-id-have-a-lot-more-memories-captured",
-   "summary": "Homescreen Heroes: Polarsteps is the ultimate travel journal app, and best of all, it’s ad-free.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-11-29T19:00:00+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "If you want failover to work, use it often",
-   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-11-29T18:55:41+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "Trump-backed crypto token takes another dive",
-   "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-   "summary": "The WLFI token has fallen more than 90% from its all-time high.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-11-29T18:38:49+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-   "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-   "summary": "At over $300, the QuietOn are a pricey purchase.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-11-29T18:00:00+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "Starlink was reportedly used in Iran's drone attacks against the US",
-   "url": "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/",
-   "summary": "A report reveals two new instances of unauthorized Starlink usage for wartime purposes.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-11-29T19:24:12+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "Lenovo made a portable monitor that doesn’t need a power outlet, and I’m all for it",
-   "url": "https://www.digitaltrends.com/home-theater/lenovo-portable-monitor-built-in-battery/",
-   "summary": "There is no shortage of portable monitors out there, including some that are slim enough to slip right into your laptop bag. But there’s one issue that has always bothered me.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-11-29T19:17:00+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
-   "url": "https://arxiv.org/html/2605.10754",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Security",
-   "when": "2026-11-29T18:42:55+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-   "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-   "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years.",
-   "source": "The Verge",
-   "category": "Security",
-   "when": "2026-11-29T18:00:21+00:00",
-   "batch": "2026-11-29T19:27:37+00:00"
-  },
-  {
-   "title": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
-   "url": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
-   "summary": "",
-   "source": "YourStory",
-   "category": "AI",
-   "when": "2026-11-29T09:26:04+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
-   "url": "https://www.techmeme.com/261129/p7",
-   "summary": "Ivan Nechepurenko / New York Times : At Russia's AI Journey conference, Putin pushed for AI in “all spheres of the economy and people's lives”, but labor shortages and war undercut Russia's AI aims — Russian officials see…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-11-29T07:00:01+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
-   "url": "https://www.techmeme.com/261129/p6",
-   "summary": "Financial Times : Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices — Investors seek assurance that firms will adapt to…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-11-29T06:35:00+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
-  },
-  {
-   "title": "Smartphone prices surged around 17% in last 12 months, laptops and tablets rose 13.5% and 13.3%",
-   "url": "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
-   "summary": "With chipmaker SK hynix projecting memory demand to exceed supply through 2030, Techarc expects cost pressures on memory-intensive electronics to persist through 2027.",
-   "source": "The Hindu Tech",
-   "category": "Tech",
-   "when": "2026-11-29T10:30:50+00:00",
-   "batch": "2026-11-29T10:41:39+00:00"
   }
  ]
 }
