@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-08T16:56:32+00:00",
+ "updated": "2026-12-09T02:48:25+00:00",
  "stories": [
+  {
+   "title": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap (Ellie Zolfagharifard/BBC)",
+   "url": "https://www.techmeme.com/261208/p67",
+   "summary": "Ellie Zolfagharifard / BBC : How security analysts are using AI to detect the “shadow fleet” of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap — Since Russia's 2022 invasion of Ukraine…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-09T02:20:00+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "Nobel laureates urge AI lab employees to define limits of AI development",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nobel-laureates-urge-ai-lab-employees-to-define-limits-of-ai-development/articleshow/136577833.cms",
+   "summary": "Nobel Peace Prize laureate Dmitry Muratov and the leaders of four Nobel Peace Prize-winning anti-nuclear groups are urging employees of AI labs to define their \"red lines\" for AI development.",
+   "source": "ET Tech",
+   "category": "AI",
+   "when": "2026-12-09T02:19:24+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "Spark is now the best engine for batch and real-time processing",
+   "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+   "summary": "If you run Apache Spark™ and need millisecond latency, the answer had previously.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-09T00:00:00+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "Databricks Expands Middle East Presence with New Office in the UAE",
+   "url": "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
+   "summary": "Databricks is opening an office in Abu Dhabi Global Market (ADGM), with a branch.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-08T22:00:00+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+   "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+   "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-08T13:00:00+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "Build a 7-Grade Shadow Rating Model With Ordinal Logistic Regression",
+   "url": "https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/",
+   "summary": "When large corporates rarely default, model the S&P grade: Python code for out-of-time splits, LASSO, and Somers' D, with R equivalents.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-08T12:00:00+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "Apple MacBook ProLED XDR Review: It’s not about the Touch",
+   "url": "https://www.thehindu.com/sci-tech/technology/apple-macbook-proled-xdr-review-its-not-about-the-touch/article71780271.ece",
+   "summary": "With this laptop, Apple is courting colour-critical professionals, and possibly new-generation creators who largely edit videos at their fingertips, quite literally.",
+   "source": "The Hindu Tech",
+   "category": "Tech",
+   "when": "2026-12-09T02:34:01+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "Funny tech gifts for Christmas 2026 — weird and wacky tech on Amazon Australia to tickle your funny bone",
+   "url": "https://www.techradar.com/collection/seasonal-sales/funny-tech-gifts-for-christmas-2026-weird-and-wacky-tech-on-amazon-australia-to-tickle-your-funny-bone",
+   "summary": "Shopping for gifts can be a challenge, especially if you're looking for something specific like a tech-related gag/prank gift — I've managed to find these 15 gift ideas for the techie in your life that also loves a bit of a laugh.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-09T02:29:21+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "Will SpiceJet get a €3 billion lifeline? Women founders making digital spaces safer for women",
+   "url": "https://yourstory.com/2026/12/spicejet-to-get-3-billion-lifeline-women-founders-making-digital-spaces-safer",
+   "summary": "US-based Cow Group is eyeing a stake in SpiceJet with a €3 billion turnaround plan. Meanwhile, women founders are working to make the internet a safer and more inclusive space for women.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-09T02:00:00+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
+   "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
+   "summary": "D2C houseware and lunchbox brand Basil has raised ₹60 Cr ($6.5 Mn) in a Series A funding round led by.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-09T00:30:54+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "iOS 27 makes a great change to Apple Pay on iPhone",
+   "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/",
+   "summary": "Apple has redesigned the Apple Pay checkout flow in iOS 27 for apps and websites. The changes make it easier to switch between different payment cards and see key details about the order you’re placing.",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-09T01:21:21+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
+  {
+   "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+   "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+   "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+   "source": "BBC Technology",
+   "category": "Security",
+   "when": "2026-12-09T02:45:21+00:00",
+   "batch": "2026-12-09T02:48:25+00:00"
+  },
   {
    "title": "Ceres, which is building silicon photonic chips that can deliver up to 100x greater energy efficiency than conventional chips for AI inference, raised $65M (Mike Wheatley/SiliconANGLE)",
    "url": "https://www.techmeme.com/261208/p30",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-11-30T18:06:36+00:00",
    "batch": "2026-12-01T04:49:04+00:00"
-  },
-  {
-   "title": "Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model",
-   "url": "https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/",
-   "summary": "Across three synthetic worlds, the same 40-neuron absolute-value network grouped related features below chance, at chance, or at 2.2 times chance.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-30T18:30:00+00:00",
-   "batch": "2026-12-01T04:49:04+00:00"
-  },
-  {
-   "title": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic",
-   "url": "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/",
-   "summary": "After SARIMAX systematically overpredicted traffic and LightGBM corrections offered little improvement, TimesFM 2.5 and Chronos-2 outperformed the weekday baseline.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-11-30T17:17:44+00:00",
-   "batch": "2026-12-01T04:49:04+00:00"
-  },
-  {
-   "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-   "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-   "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
-   "source": "TechCrunch",
-   "category": "BI & Analytics",
-   "when": "2026-11-30T15:30:00+00:00",
-   "batch": "2026-12-01T04:49:04+00:00"
-  },
-  {
-   "title": "Filing: SpaceX plans to use Bloom Energy's natural gas-powered fuel cells to deploy 4.3GW of capacity to power a super-compute facility at Starbase, Texas (Bloomberg)",
-   "url": "https://www.techmeme.com/261130/p59",
-   "summary": "Bloomberg : Filing: SpaceX plans to use Bloom Energy's natural gas-powered fuel cells to deploy 4.3GW of capacity to power a super-compute facility at Starbase, Texas — SpaceX plans to use Bloom Energy Corp.",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-01T04:25:00+00:00",
-   "batch": "2026-12-01T04:49:04+00:00"
-  },
-  {
-   "title": "Malaysia Asks US for Nvidia Chip Buyer List to Aid Enforcement",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
-   "summary": "Malaysia has asked the US to identify companies in the Southeast Asian nation importing Nvidia Corp. artificial-intelligence chips, saying it needs the information to enforce Washington’s restrictions on the movement of advanced…",
-   "source": "Bloomberg Tech",
-   "category": "Tech",
-   "when": "2026-12-01T04:08:39+00:00",
-   "batch": "2026-12-01T04:49:04+00:00"
-  },
-  {
-   "title": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
-   "url": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
-   "summary": "Gurugram-based home loan distribution startup Ambak has raised $15 million in a funding round co-led by Z47 and Quona Capital, with participation from existing backers Peak XV Partners, AdvantEdge VC, and DeVC.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-01T04:33:30+00:00",
-   "batch": "2026-12-01T04:49:04+00:00"
-  },
-  {
-   "title": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces’",
-   "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
-   "summary": "Following a viral case where a user’s account was banned, Google has updated the terms of service for Antigravity to explicitly decouple account bans and allow more flexibility in how Antigravity can be used. more.",
-   "source": "9to5Google",
-   "category": "Gadgets",
-   "when": "2026-12-01T04:30:00+00:00",
-   "batch": "2026-12-01T04:49:04+00:00"
-  },
-  {
-   "title": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools (Thomas Seal/Bloomberg)",
-   "url": "https://www.techmeme.com/261130/p57",
-   "summary": "Thomas Seal / Bloomberg : Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools — Canada took down a government web service…",
-   "source": "Techmeme",
-   "category": "Security",
-   "when": "2026-12-01T04:05:02+00:00",
-   "batch": "2026-12-01T04:49:04+00:00"
-  },
-  {
-   "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
-   "url": "https://www.techmeme.com/261130/p13",
-   "summary": "Andy Greenberg / Wired : Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second — Bel-0, the first large language model to…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-11-30T11:40:01+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "AI Debt Boom Has Upended Credit’s Playbook for Market Stress",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/ai-debt-boom-has-upended-credit-s-playbook-for-market-stress",
-   "summary": "This year’s flood of AI-related debt issuance is ripping up one of the oldest rules in the credit investor playbook: in volatile markets, move money to safer bonds.",
-   "source": "Bloomberg Tech",
-   "category": "AI",
-   "when": "2026-11-30T11:39:07+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "Data Engineering Weekly #298",
-   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
-   "summary": "The Weekly Data Engineering Newsletter.",
-   "source": "Data Engineering Weekly",
-   "category": "Data Engineering",
-   "when": "2026-11-30T04:30:06+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
-  },
-  {
-   "title": "October 2026 Top 40 New CRAN Packages",
-   "url": "https://www.r-bloggers.com/2026/11/october-2026-top-40-new-cran-packages/",
-   "summary": "Agriculture fieldopt v0.1.0: Facilitates the design of agricultural and other area-frame and dual-frame (area plus list) sample surveys that go to the field, with the real cost of field work including travel between sampling…",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-11-29T00:00:00+00:00",
-   "batch": "2026-11-30T11:55:54+00:00"
   }
  ]
 }
