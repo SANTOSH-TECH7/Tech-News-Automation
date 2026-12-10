@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-09T19:09:58+00:00",
+ "updated": "2026-12-10T17:00:04+00:00",
  "stories": [
+  {
+   "title": "Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage (Aisha Malik/TechCrunch)",
+   "url": "https://www.techmeme.com/261210/p34",
+   "summary": "Aisha Malik / TechCrunch : Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage — Meta is launching a paid subscription…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-10T16:50:02+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "Stocks Fall on AI Financing Jitters, Threat of More Fed Rate Hikes",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
+   "summary": "Peter Tchir of Academy Securities joins Bloomberg Surveillance to discuss renewed AI financing concerns and the Federal Reserve outlook for 2027. (Source: Bloomberg).",
+   "source": "Bloomberg Tech",
+   "category": "AI",
+   "when": "2026-12-10T16:47:24+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "A decade of Amazon Redshift at Flutter UKI",
+   "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
+   "summary": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against…",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-10T16:53:43+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "Fractal Design Torrent 2 mid-tower case review: Larger fans, rear-connect support, and high airflow for air cooling",
+   "url": "https://www.tomshardware.com/pc-components/pc-cases/fractal-design-torrent-2-mid-tower-case-review",
+   "summary": "The Fractal Torrent 2 mid-tower builds on its air-cooling strengths, with larger pre-installed 200mm front fans and integrated airflow guides, making it an excellent option for air-cooled builds.",
+   "source": "Tom's Hardware",
+   "category": "Data Engineering",
+   "when": "2026-12-10T16:30:13+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+   "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+   "summary": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-10T15:00:00+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More",
+   "url": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+   "summary": "Using Sentinel-2, four Landsat satellites, and MNDWI, a 36-year count finds about 150 hectares built on water, more than half of it the Coastal Road.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-10T14:00:00+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "After 25 Years and 100,000 Orbits, NASA’s Mars Odyssey Has Finally Gone Quiet",
+   "url": "https://gizmodo.com/after-25-years-and-100000-orbits-nasas-mars-odyssey-has-finally-gone-quiet-2000851359",
+   "summary": "The spacecraft set the record for the longest active mission in orbit around a planet other than Earth.",
+   "source": "Gizmodo",
+   "category": "Tech",
+   "when": "2026-12-10T16:55:20+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "Post-quantum MLS",
+   "url": "https://blog.phoenixrd.com/post-quantum-mls/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-10T16:48:06+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO",
+   "url": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916",
+   "summary": "Consumer appliances maker Atomberg Technologies has raised Rs 596.41 crore from anchor investors ahead of its initial public offering (IPO), according to an exchange filing.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-10T16:45:02+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "LIC, GIC and Khazanah lead OYO parent PRISM’s Rs 1,507 Cr IPO anchor book",
+   "url": "https://entrackr.com/news/lic-gic-and-khazanah-lead-oyo-parent-prisms-rs-1507-cr-ipo-anchor-book-12896881",
+   "summary": "OYO parent PRISM (formerly Oravel Stays) has raised Rs 1,507 crore from anchor investors ahead of its initial public offering (IPO), with Singapore’s GIC, Malaysia’s Khazanah and India’s Life Insurance Corporation (LIC) as the…",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-10T16:28:34+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "CarPlay gets better in iOS 27.3 with convenient new upgrade",
+   "url": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade/",
+   "summary": "CarPlay in iOS 27.3 benefits from a big expansion of Siri’s capabilities for popular Apple apps, here’s what’s new. more.",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-10T16:56:31+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
+  {
+   "title": "NemesIIS exploitation surges as attackers target vulnerable IIS systems",
+   "url": "https://www.techradar.com/pro/security/nemesiis-exploitation-surges-as-attackers-target-vulnerable-iis-systems",
+   "summary": "NemesIIS exploitation surges as hackers target more than 2,200 servers running Microsoft's IIS software, stealing credentials and deploying malicious software.",
+   "source": "TechRadar",
+   "category": "Security",
+   "when": "2026-12-10T16:45:45+00:00",
+   "batch": "2026-12-10T17:00:04+00:00"
+  },
   {
    "title": "ECB reviews banks readiness for AI, quantum-era encryption risks",
    "url": "https://www.livemint.com/technology/ecb-reviews-banks-readiness-for-ai-quantum-era-encryption-risks-11796842870906.html",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-02T21:40:00+00:00",
    "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "L’Ontologie à l’ère de l’IA Agentique",
-   "url": "https://www.r-bloggers.com/2026/12/lontologie-a-lere-de-lia-agentique/",
-   "summary": "À l'ère agentique, une ontologie ne sert plus seulement à comprendre l'entreprise : elle cadre ce qu'un agent a le droit de faire.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-02T16:30:05+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
-   "url": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
-   "summary": "A practical, distribution-free way to make any model report its own uncertainty.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-02T15:00:00+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "Handling blank dates in DAX",
-   "url": "https://www.sqlbi.com/tv/handling-blank-dates-in-dax/",
-   "summary": "Learn how to manage blank dates with the new calendar-based time intelligence. Blank dates in a semantic model force the creation of a blank row in the Date table.",
-   "source": "SQLBI",
-   "category": "BI & Analytics",
-   "when": "2026-12-02T11:00:00+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "DataConnect 2026 recap: what data leaders said about trust and AI",
-   "url": "https://www.metabase.com/blog/dataconnect-2026-recap",
-   "summary": "What I learned at DataConnect 2026: data leaders from Nationwide, Stellar, OpenAI, Safelite and more on measuring trust, writing down context, and giving AI more responsibility one step at a time.",
-   "source": "Metabase",
-   "category": "BI & Analytics",
-   "when": "2026-12-02T00:00:00+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "Tim Teter, Nvidia’s Top Lawyer, Testifies to Congress Behind Closed Doors",
-   "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-   "summary": "Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.",
-   "source": "New York Times Tech",
-   "category": "Tech",
-   "when": "2026-12-03T00:44:02+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "Agrifood services platform FarMart raises $35 Mn in Series C round",
-   "url": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927",
-   "summary": "Gurugram-based agrifood services platform FarMart has raised $35 million (approx. Rs 326 crore) in Series C funding round co-led by Impact Fund Denmark (IFDK), Orios Capital and Belgian Investment Company for Developing Countries…",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-03T00:30:37+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "Pixel 11 Pro's HiLight gets support for priority notifications in Android 17 beta",
-   "url": "https://www.gsmarena.com/pixel_11_pros_hilight_gets_support_for_priority_notifications_in_android_17_beta-news-75738.php",
-   "summary": "Google's latest Pixel 11 Pro phones feature a rear LED notification light called HiLight. However, at launch, its functionality was limited to lighting up for calls from favorite contacts and Gemini responses.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-02T23:31:02+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-02T22:32:39+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-   "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
-   "source": "CNBC Tech",
-   "category": "AI",
-   "when": "2026-12-01T23:53:46+00:00",
-   "batch": "2026-12-02T00:03:05+00:00"
-  },
-  {
-   "title": "Marc Pinto Says AI Investors Will Demand Proof of Returns in 2027",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-01/pinto-ai-investors-will-demand-proof-of-returns-in-2027-video",
-   "summary": "Marc Pinto, Janus Henderson’s Head of Americas Equities, expects demand for AI to remain strong into 2027, but says investors will become more selective about which companies are deploying the technology effectively.",
-   "source": "Bloomberg Tech",
-   "category": "AI",
-   "when": "2026-12-01T23:33:49+00:00",
-   "batch": "2026-12-02T00:03:05+00:00"
-  },
-  {
-   "title": "The architecture behind agent trust: how Monte Carlo is built",
-   "url": "https://montecarlo.ai/blog-the-architecture-behind-agent-trust-how-monte-carlo-is-built",
-   "summary": "When an agent gives a wrong answer in production or takes the wrong action, the first questions are why it happened and, more importantly, how to avoid it in the future.",
-   "source": "Monte Carlo",
-   "category": "Data Engineering",
-   "when": "2026-12-01T22:49:42+00:00",
-   "batch": "2026-12-02T00:03:05+00:00"
-  },
-  {
-   "title": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)",
-   "url": "https://www.techmeme.com/261201/p52",
-   "summary": "Paul Sawers / The New Stack : AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs — Amazon's cloud computing subsidiary…",
-   "source": "Techmeme",
-   "category": "Data Engineering",
-   "when": "2026-12-01T22:20:00+00:00",
-   "batch": "2026-12-02T00:03:05+00:00"
   }
  ]
 }
