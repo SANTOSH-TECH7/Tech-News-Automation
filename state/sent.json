@@ -2739,6 +2739,66 @@
 "u": "https://www.techradar.com/pro/security/nemesiis-exploitation-surges-as-attackers-target-vulnerable-iis-systems",
 "t": "NemesIIS exploitation surges as attackers target vulnerable IIS systems",
 "ts": "2026-12-10T17:00:04.377440+00:00"
+},
+{
+"u": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+"t": "Unpatched critical vulnerabilities in orjson",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/",
+"t": "Claude Duet is out of research preview and open to anyone on a paid plan in 150+ countries",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
+"t": "Time travel for Apache Iceberg tables in Amazon Redshift",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+"t": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
+"t": "7 Real-Time AI Models for Natural Voice Conversations",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
+"t": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
+"t": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://www.theregister.com/personal-tech/2026/12/11/at-stupid-idiot-university-an-academic-turned-a-mouse-upside-down-and-then-complained/5315786",
+"t": "At ‘Stupid Idiot University,’ an academic turned a mouse upside down and then complained",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/videos/2026-12-11/blackrock-s-li-says-bonds-are-super-exciting-video",
+"t": "BlackRock's Li Says Bonds Are 'Super Exciting'",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://yourstory.com/2026/12/panchayat-maker-tvfs-consolidated-profit-rises-40-fy26",
+"t": "Panchayat maker TVF’s consolidated profit rises 40% in FY26",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/gaming/legolas-is-finally-getting-his-own-solo-video-game-and-the-tomb-raider-devs-are-behind-it/",
+"t": "Legolas is finally getting his own solo video game, and the Tomb Raider devs are behind it",
+"ts": "2026-12-11T08:36:13.059105+00:00"
+},
+{
+"u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+"t": "Microsoft confirms Windows Hello issues after December updates",
+"ts": "2026-12-11T08:36:13.059105+00:00"
 }
 ]
 }

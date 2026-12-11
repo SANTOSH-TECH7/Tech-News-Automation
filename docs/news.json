@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-10T17:00:04+00:00",
+ "updated": "2026-12-11T08:36:13+00:00",
  "stories": [
+  {
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.",
+   "source": "Simon Willison",
+   "category": "AI",
+   "when": "2026-12-11T08:30:19+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "Claude Duet is out of research preview and open to anyone on a paid plan in 150+ countries",
+   "url": "https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/",
+   "summary": "Claude Duet no longer has a waitlist, and after weeks of waiting, I finally have Anthropic's work agent on my iPhone.",
+   "source": "Digital Trends",
+   "category": "AI",
+   "when": "2026-12-11T08:22:51+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "Time travel for Apache Iceberg tables in Amazon Redshift",
+   "url": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
+   "summary": "Amazon Redshift now supports querying historical data in Apache Iceberg tables with the AS OF TIMESTAMP clause. This post explains how Iceberg time travel works in Amazon Redshift and walks through use cases including…",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-11T00:21:09+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
+   "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+   "summary": "From signal to story in Genie OneGenie One gives business teams plain-language answers from their governed data.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-10T23:00:00+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "7 Real-Time AI Models for Natural Voice Conversations",
+   "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
+   "summary": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-10T13:00:00+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+   "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
+   "summary": "Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-10T12:00:00+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
+   "summary": "In August, we introduced VS Code integration for Power BI Desktop . Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop.",
+   "source": "Power BI Blog",
+   "category": "BI & Analytics",
+   "when": "2026-12-10T22:00:00+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "At ‘Stupid Idiot University,’ an academic turned a mouse upside down and then complained",
+   "url": "https://www.theregister.com/personal-tech/2026/12/11/at-stupid-idiot-university-an-academic-turned-a-mouse-upside-down-and-then-complained/5315786",
+   "summary": "They ran CD-ROMs backwards, too.",
+   "source": "The Register",
+   "category": "Tech",
+   "when": "2026-12-11T08:30:00+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "BlackRock's Li Says Bonds Are 'Super Exciting'",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/blackrock-s-li-says-bonds-are-super-exciting-video",
+   "summary": "Wei Li, global chief investment strategist at BlackRock, says bonds offer \"attractive income\" at the moment. \"In this environment where growth can be impacted by slower buildout pace, actually, bonds can be a bit of a hedge in…",
+   "source": "Bloomberg Tech",
+   "category": "Tech",
+   "when": "2026-12-11T08:29:28+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "Panchayat maker TVF’s consolidated profit rises 40% in FY26",
+   "url": "https://yourstory.com/2026/12/panchayat-maker-tvfs-consolidated-profit-rises-40-fy26",
+   "summary": "Production services revenue jumped to Rs 38.17 crore, helping lift group profit to Rs 18.28 crore. At the parent company, weaker licensing and brand integration revenue weighed on earnings.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-11T08:19:51+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "Legolas is finally getting his own solo video game, and the Tomb Raider devs are behind it",
+   "url": "https://www.digitaltrends.com/gaming/legolas-is-finally-getting-his-own-solo-video-game-and-the-tomb-raider-devs-are-behind-it/",
+   "summary": "A solo action game for The Lord of the Rings’ deadliest heroes was long overdue, and the wait came to an end with the new announcement from Crystal Dynamics and Middle-earth Enterprises at The Game Awards 2026.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-11T08:35:23+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
+  {
+   "title": "Microsoft confirms Windows Hello issues after December updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-11T08:23:15+00:00",
+   "batch": "2026-12-11T08:36:13+00:00"
+  },
   {
    "title": "Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage (Aisha Malik/TechCrunch)",
    "url": "https://www.techmeme.com/261210/p34",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-03T23:47:00+00:00",
    "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "Threshold Effects in Restaurant Inspections",
-   "url": "https://www.r-bloggers.com/2026/12/threshold-effects-in-restaurant-inspections/",
-   "summary": "Restaurants in New York City get inspected by the Department of Health and Mental Hygiene (DOHMH) at least once a year. An inspection checks for and cites any health code violations.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-03T15:22:07+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
-   "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
-   "summary": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-03T15:00:00+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "SQLBI in-person courses 2027: pre-order now and save 20%",
-   "url": "https://www.sqlbi.com/blog/marco/2026/12/03/sqlbi-in-person-courses-2027-pre-order-now-and-save-20/",
-   "summary": "A few weeks ago, we asked our customers which topics matter most now that AI is quickly changing how we work with data. We included topics with and without AI, and the feedback we received is that we should serve.",
-   "source": "SQLBI",
-   "category": "BI & Analytics",
-   "when": "2026-12-03T10:30:16+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "Apple HomeView Review: The first piece of an Apple smart home ecosystem",
-   "url": "https://www.thehindu.com/sci-tech/technology/apple-homeview-review-the-first-piece-of-an-apple-smart-home-ecosystem/article71775736.ece",
-   "summary": "HomeView makes the most sense as the first step into a larger Apple smart home.",
-   "source": "The Hindu Tech",
-   "category": "Tech",
-   "when": "2026-12-04T03:07:33+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "Chinese open-weight models now about six months behind the leaders",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
-   "summary": "Frontier labs' lead over open alternatives is shrinking.",
-   "source": "The Register",
-   "category": "Tech",
-   "when": "2026-12-04T02:33:01+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "Sarvam In 2026, Change Of Guard At Flipkart & More",
-   "url": "https://inc42.com/buzz/sarvam-in-2026-change-of-guard-at-flipkart-more/",
-   "summary": "Sarvam’s 2026 Report Card Sarvam spent much of 2026 turning sovereign AI from a talking point into a full-stack business.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-04T02:30:52+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "Omdia: wearable market rebounded in Q3, screen-less bands became the next big thing",
-   "url": "https://www.gsmarena.com/omdia_wearable_market_rebounded_in_q3_screenless_bands_became_the_next_big_thing-news-75756.php",
-   "summary": "The global wearable market has rebounded, reports Omdia. It had a rough start to the year with flat performance in the first quarter, then a 2% drop in the next quarter.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-04T03:04:02+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
-   "url": "https://www.techmeme.com/261203/p69",
-   "summary": "Natalie Lung / Bloomberg : DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed — DoorDash Inc.",
-   "source": "Techmeme",
-   "category": "Security",
-   "when": "2026-12-04T03:10:01+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "FarMart Nets $35 Mn To Scale AI Stack",
-   "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
-   "summary": "Agritech startup FarMart has raised $35 Mn (₹325.3 Cr) in a Series C funding round led by Impact Fund Denmark.",
-   "source": "Inc42",
-   "category": "AI",
-   "when": "2026-12-03T00:30:52+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor (Carlos Méndez/Reuters)",
-   "url": "https://www.techmeme.com/261202/p44",
-   "summary": "Carlos Méndez / Reuters : OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor — OpenAI and SpaceX (SPCX.O) on Wednesday…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-03T00:25:00+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "Snowflake reports Q3 revenue up 43% YoY to $1.74B, vs. $1.65B est., raises FY 2027 guidance, and expands its Azure partnership; SNOW jumps 7%+ after hours (Harshita Mary Varghese/Reuters)",
-   "url": "https://www.techmeme.com/261202/p41",
-   "summary": "Harshita Mary Varghese / Reuters : Snowflake reports Q3 revenue up 43% YoY to $1.74B, vs. $1.65B est., raises FY 2027 guidance, and expands its Azure partnership; SNOW jumps 7%+ after hours — Snowflake (SNOW.N) raised its…",
-   "source": "Techmeme",
-   "category": "Data Engineering",
-   "when": "2026-12-02T23:10:01+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
-  },
-  {
-   "title": "Incremental rewind with Spark Declarative Pipelines",
-   "url": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
-   "summary": "In data engineering, as in life, mistakes are inevitable. They can come from a variety.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-02T21:40:00+00:00",
-   "batch": "2026-12-03T00:44:51+00:00"
   }
  ]
 }
