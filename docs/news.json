@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-11T08:36:13+00:00",
+ "updated": "2026-12-12T04:22:23+00:00",
  "stories": [
+  {
+   "title": "OpenAI will not reveal hardware device in 2026 as planned: Fortune",
+   "url": "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms",
+   "summary": "OpenAI will not reveal what its consumer hardware device is until 2027, rather than provide a first look in 2026 as initially planned, Fortune reported on Friday. OpenAI did not immediately respond to a Reuters request for comment.",
+   "source": "ET Tech",
+   "category": "AI",
+   "when": "2026-12-12T02:33:14+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "TCS Unveils Agentic AI Tool for US Health Insurers",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+   "summary": "The AWS-based demonstrator draws on government health plan data and market signals to help insurers assess rival products and prepare bids.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-12T02:16:30+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "How Traackr built AI-native creator marketing on Databricks",
+   "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+   "summary": "Creator marketing has become one of the most data-intensive channels a brand runs.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-11T21:00:00+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
+   "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
+   "summary": "Amazon OpenSearch Service now stores and searches trillion-scale vectors in a single domain, with p90 latency under 25 ms and recall above 90%.",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-11T20:51:21+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+   "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+   "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call.",
+   "source": "Netflix Tech",
+   "category": "Data Science",
+   "when": "2026-12-11T17:01:03+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
+   "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+   "summary": "We tested how AI handles clear questions and ambiguous business requests.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-11T15:00:00+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "Tomb Raider: Legacy of Atlantis experience director confirms the reimagining won't have 'moral choices' and consequences 'based on how you play' — 'The entire story experience is a designed experience'",
+   "url": "https://www.techradar.com/gaming/tomb-raider-legacy-of-atlantis-experience-director-confirms-the-reimagining-wont-have-moral-choices-and-consequences-based-on-how-you-play-the-entire-story-experience-is-a-designed-experience",
+   "summary": "Tomb Raider: Legacy of Atlantis won't offer any branching paths or consequences based on the player's gameplay decisions, Flying Wild Hog has confirmed.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-12T04:00:00+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "Mosquitoes More Attracted To 'Less Responsible' People At Festivals",
+   "url": "https://science.slashdot.org/story/26/12/12/0157228/mosquitoes-more-attracted-to-less-responsible-people-at-festivals",
+   "summary": "An anonymous reader quotes a report from The Guardian: It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests.",
+   "source": "Slashdot",
+   "category": "Tech",
+   "when": "2026-12-12T03:30:00+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
+   "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
+   "summary": "Indian startup funding rebounded back sharply this week. Homegrown new-age tech ventures cumulatively raised $410.2 Mn between December 7 and.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-12T03:30:14+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "Nature, art, stories: the journey of studio Alaya Artistry",
+   "url": "https://yourstory.com/2026/12/nature-art-stories-studio-alaya-artistry-creativity-photography",
+   "summary": "In this photo essay, we feature the unique artworks of this Mumbai-based studio, the founder journey, and entrepreneurship tips.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-12T02:45:00+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "YouTube Music lyrics finally stop hogging your whole screen while a song plays",
+   "url": "https://www.digitaltrends.com/social-media/youtube-music-lyrics-may-finally-stop-hogging-your-whole-screen-while-a-song-plays/",
+   "summary": "YouTube Music now shows lyrics in a split-screen view on Android, keeping cover art and playback controls in sight. Here's how it works and who gets it.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-12T03:38:58+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
+  {
+   "title": "Woolworths Shelves Empty as Stores Feel Cyberattack Impact",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
+   "summary": "Woolworths Group Ltd. is facing shortfalls in its grocery supplies in some stores around Australia less than two weeks before Christmas, after cyberattacks over the last week disrupted operations.",
+   "source": "Bloomberg Tech",
+   "category": "Security",
+   "when": "2026-12-12T02:44:38+00:00",
+   "batch": "2026-12-12T04:22:23+00:00"
+  },
   {
    "title": "Unpatched critical vulnerabilities in orjson",
    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-04T10:14:54+00:00",
    "batch": "2026-12-04T14:02:10+00:00"
-  },
-  {
-   "title": "Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU",
-   "url": "https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/",
-   "summary": "Retrieval-augmented generation with MiniLM embeddings and no vector database answers visitor questions about hours and services from a business PDF.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-04T14:00:00+00:00",
-   "batch": "2026-12-04T14:02:10+00:00"
-  },
-  {
-   "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
-   "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-   "summary": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-04T13:00:00+00:00",
-   "batch": "2026-12-04T14:02:10+00:00"
-  },
-  {
-   "title": "This 29-Year-Old Designer Is Taking the Boredom Out of Consumer Tech",
-   "url": "https://gizmodo.com/this-29-year-old-designer-is-taking-the-boredom-out-of-consumer-tech-2000848768",
-   "summary": "From flash drives that double as jewelry to cameras embedded in stone, Noware co-founder Harry Isaac wants to bring wonder back to everyday electronics.",
-   "source": "Gizmodo",
-   "category": "Tech",
-   "when": "2026-12-04T14:00:35+00:00",
-   "batch": "2026-12-04T14:02:10+00:00"
-  },
-  {
-   "title": "Defense Tech Startup Covenant Valued at $4 Billion",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/defense-tech-startup-covenant-valued-at-4-billion",
-   "summary": "Defense tech startup Covenant raised $500 million in a funding round, just three months after emerging from stealth.",
-   "source": "Bloomberg Tech",
-   "category": "Tech",
-   "when": "2026-12-04T14:00:16+00:00",
-   "batch": "2026-12-04T14:02:10+00:00"
-  },
-  {
-   "title": "Weekly funding roundup Nov 28 - Dec 4] VC inflows into Indian startups see modest rise",
-   "url": "https://yourstory.com/2026/12/weekly-funding-roundup-nov-28-dec-4-vc-inflows-indian-startups-modest-rise",
-   "summary": "The month of December has begun on a modest note, with venture capital funding into Indian startups remaining relatively subdued despite a slight uptick in inflows.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-04T13:41:08+00:00",
-   "batch": "2026-12-04T14:02:10+00:00"
-  },
-  {
-   "title": "InCred Holdings sets IPO price band at Rs 123-130; targets $1B valuation",
-   "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation",
-   "summary": "InCred Holdings has fixed its IPO price band at Rs 123-130 per share, seeking to raise Rs 1,494 crore at a valuation of around $1 billion.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-04T12:21:20+00:00",
-   "batch": "2026-12-04T14:02:10+00:00"
-  },
-  {
-   "title": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor",
-   "url": "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/",
-   "summary": "This version of the Odyssey G8 is the first 6K gaming monitor, but far from the best one today.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-04T13:30:00+00:00",
-   "batch": "2026-12-04T14:02:10+00:00"
-  },
-  {
-   "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-   "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration.",
-   "source": "CNBC Tech",
-   "category": "Security",
-   "when": "2026-12-04T13:58:13+00:00",
-   "batch": "2026-12-04T14:02:10+00:00"
-  },
-  {
-   "title": "Palantir signs another major government defense deal — Poland picks controversial AI firm for military decision-making",
-   "url": "https://www.techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making",
-   "summary": "Poland awards Palantir a $300 million contract for military AI software, diverging from European efforts to develop independent defense technology.",
-   "source": "TechRadar",
-   "category": "AI",
-   "when": "2026-12-04T02:35:00+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
-   "url": "https://www.techmeme.com/261203/p67",
-   "summary": "Lu Wang / Bloomberg : Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May — Anthropic PBC is poised to join the Nasdaq 100…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-04T02:25:02+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "In the era of vibe coding, what's the point of software?",
-   "url": "https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software",
-   "summary": "Vibe coding makes software easier to build, but production experience still matters. Mike Shi explores why some software remains worth buying.",
-   "source": "ClickHouse",
-   "category": "Data Engineering",
-   "when": "2026-12-04T00:00:00+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
-  },
-  {
-   "title": "Reaching for the right tool: A practitioner's guide to ad-tech data collaboration",
-   "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
-   "summary": "Every data collaboration conversation gets to clean rooms sooner or later, in executive.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-03T23:47:00+00:00",
-   "batch": "2026-12-04T03:22:02+00:00"
   }
  ]
 }
