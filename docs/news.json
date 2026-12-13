@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-12T20:55:11+00:00",
+ "updated": "2026-12-13T16:15:50+00:00",
  "stories": [
+  {
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "source": "TechCrunch",
+   "category": "AI",
+   "when": "2026-12-13T16:00:00+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+   "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+   "source": "CNBC Tech",
+   "category": "AI",
+   "when": "2026-12-13T15:46:31+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales",
+   "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/",
+   "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect.",
+   "source": "InfoQ",
+   "category": "Data Engineering",
+   "when": "2026-12-13T15:59:00+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "Placer.ai goes real-time with Databricks",
+   "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+   "summary": "Placer.ai helps retailers, commercial real estate firms and local governments understand.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-13T05:19:24+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+   "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
+   "summary": "Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-13T15:00:00+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "Bipartite matching by @ellis2013nz",
+   "url": "https://www.r-bloggers.com/2026/12/bipartite-matching-by-ellis2013nz/",
+   "summary": "My partner was working on a project for her family that would involve each of 10 people being assigned a colour out of 30 possible colours.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-12T13:00:00+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "Boox’s Picco takes the tiny e-reader crown",
+   "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+   "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper.",
+   "source": "The Verge",
+   "category": "Tech",
+   "when": "2026-12-13T16:08:41+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "Samsung Music Studio 7 review: a spacious Dolby Atmos wireless speaker with incredible connectivity",
+   "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/samsung-music-studio-7-review",
+   "summary": "The Music Studio 7 is Samsung’s most uncompromising wireless speaker yet — and we can’t get enough of it. Literally.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-13T16:00:00+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "PRISM’s Ritesh Agarwal On Building A Global Brand, IPO Timing & More",
+   "url": "https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/",
+   "summary": "After two attempts, OYO parent PRISM is finally on its way to Dalal Street. Its ₹3,350 Cr IPO, which opened.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-13T13:30:31+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025",
+   "url": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/",
+   "summary": "India’s startup IPO market was poised to gather significant momentum this year, building on the pace set in 2025, when.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-13T13:21:18+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "Apple is eyeing a record number of new products for launch next year",
+   "url": "https://www.digitaltrends.com/computing/apple-is-eyeing-a-record-number-of-new-products-for-launch-next-year/",
+   "summary": "If you think 2026 was a busy year for Apple, you might have to revisit that notion. It seems that 2027 is going to be a record year for the company in terms of new product launches.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-13T16:01:34+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
+  {
+   "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
+   "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
+   "summary": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
+   "source": "Tom's Hardware",
+   "category": "Security",
+   "when": "2026-12-13T15:53:09+00:00",
+   "batch": "2026-12-13T16:15:50+00:00"
+  },
   {
    "title": "Google may have paused its work with data labeling startup Mercor",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-04T18:00:00+00:00",
    "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "Claudy crans mcsm’hood",
-   "url": "https://www.r-bloggers.com/2026/12/claudy-crans-mcsmhood/",
-   "summary": "Our R package mcsm (containing functions and example for the book Introducing Monte Carlo Methods with R I wrote with George Casella in 2009) was archived on CRAN on March 6, 2022.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-03T23:26:52+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "Never trust a map",
-   "url": "https://www.r-bloggers.com/2026/12/never-trust-a-map/",
-   "summary": "Some maps lie more than others. Fortunately, we have a lie detector: Tissot's indicatrices.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-03T23:00:00+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "Google Health’s December update lets you search for stats and customize your dashboard",
-   "url": "https://www.digitaltrends.com/phones/google-health-5-14-metric-search-today-tab/",
-   "summary": "The Google Health app is getting another update, and this one focuses on making it easier to organize and find your health data.",
-   "source": "Digital Trends",
-   "category": "BI & Analytics",
-   "when": "2026-12-05T00:02:27+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack",
-   "url": "https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
-   "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
-   "source": "Wired",
-   "category": "Tech",
-   "when": "2026-12-05T10:30:00+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-   "summary": "Men have long exploited women in Silicon Valley – but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger.",
-   "source": "Guardian Tech",
-   "category": "Tech",
-   "when": "2026-12-05T10:00:24+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "Burn, Bust & Broken Bets: India’s Startup Shutdowns In 2026",
-   "url": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/",
-   "summary": "2026 proved to be a sobering year for the Indian startup ecosystem. Even as Dalal Street welcomed a steady stream.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-05T07:24:00+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "I connected multiple Gmail accounts to ChatGPT — here’s how you can too",
-   "url": "https://www.androidauthority.com/chatgpt-multiple-gmail-accounts-3742712/",
-   "summary": "ChatGPT lets me manage four Gmail accounts in one place, something Gemini still can't do.",
-   "source": "Android Authority",
-   "category": "Gadgets",
-   "when": "2026-12-05T10:00:28+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group…",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-12-05T05:55:22+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-   "source": "CNBC Tech",
-   "category": "AI",
-   "when": "2026-12-04T22:02:20+00:00",
-   "batch": "2026-12-04T22:04:06+00:00"
-  },
-  {
-   "title": "Nvidia stock tumbles as new AI concerns spook investors",
-   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "summary": "Two-year Treasuries rally following weak US payrolls data.",
-   "source": "Financial Times Tech",
-   "category": "AI",
-   "when": "2026-12-04T21:51:25+00:00",
-   "batch": "2026-12-04T22:04:06+00:00"
-  },
-  {
-   "title": "Fair and adaptive admission control for multi-tenant systems",
-   "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
-   "summary": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-04T21:20:00+00:00",
-   "batch": "2026-12-04T22:04:06+00:00"
-  },
-  {
-   "title": "How to read Unity Catalog Iceberg tables on GCP",
-   "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp",
-   "summary": "Unity Catalog managed Iceberg tables are standard Apache Iceberg metadata and Parquet.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-04T18:10:00+00:00",
-   "batch": "2026-12-04T22:04:06+00:00"
   }
  ]
 }
