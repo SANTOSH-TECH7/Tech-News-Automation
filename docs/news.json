@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-13T16:15:50+00:00",
+ "updated": "2026-12-14T07:06:20+00:00",
  "stories": [
+  {
+   "title": "China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom (Keith Bradsher/New York Times)",
+   "url": "https://www.techmeme.com/261214/p7",
+   "summary": "Keith Bradsher / New York Times : China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom — Prices for some metals have…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-14T06:40:00+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "Black Box Bags $500 Million Data Centre Order from Global Hyperscaler in US",
+   "url": "https://analyticsindiamag.com/ai-news/black-box-bags-500-million-data-centre-order-from-global-hyperscaler-in-us",
+   "summary": "Black Box has a presence across the US, Europe, India, Asia Pacific, the Middle East and Latin America, with a workforce of around 4,000 professionals.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-14T06:38:47+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "Data Engineering Weekly #300",
+   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
+   "summary": "The Weekly Data Engineering Newsletter.",
+   "source": "Data Engineering Weekly",
+   "category": "Data Engineering",
+   "when": "2026-12-14T05:48:43+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+   "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+   "source": "TechCrunch",
+   "category": "Data Engineering",
+   "when": "2026-12-13T18:46:34+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "How to Calculate Expected Threat (xT) in R",
+   "url": "https://www.r-bloggers.com/2026/12/how-to-calculate-expected-threat-xt-in-r/",
+   "summary": "FOOTBALL ANALYTICS · R PROGRAMMING · STATISTICAL MODELING How to Calculate Expected Threat (xT) in R: A Complete Football Analytics Guide Learn how to quantify the attacking value of football actions using spatial event data…",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-13T20:04:23+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "Survival stacking (turns right-censored data into a binary classification problem) with caretS3 classifiers vs Cox",
+   "url": "https://www.r-bloggers.com/2026/12/survival-stacking-turns-right-censored-data-into-a-binary-classification-problem-with-carets3-classifiers-vs-cox/",
+   "summary": "Survival stacking (Craig, Zhong & Tibshirani, 2021) turns right-censored data into a binary classification problem. This notebook loops over untuned caretS3 classifiers on five datasets from survival, and compares their test-set…",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-13T00:00:00+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "The Impact Of Value Filter Behavior On Performance In Power BI DirectQuery Semantic Models",
+   "url": "https://blog.crossjoin.co.uk/2026/12/13/the-impact-of-value-filter-behavior-on-performance-in-power-bi-directquery-semantic-models/",
+   "summary": "The Value Filter Behavior property was introduced in Power BI semantic models a year ago. You can find the docs here and as you would expect, Marco and Alberto have an excellent article on it here explaining its impact on the…",
+   "source": "Chris Webb BI",
+   "category": "BI & Analytics",
+   "when": "2026-12-13T17:43:07+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "What a big scientific breakthrough may mean for the future of solar panels",
+   "url": "https://www.techradar.com/home/energy-saving/solar-panel-breakthrough-oxford-scientists-discover-a-clever-new-material-that-cuts-wasted-electrical-charge-by-75-percent-heres-why-it-matters",
+   "summary": "'A new principle for designing semiconductors that could help us harvest solar energy more efficiently': this could revolutionize solar panels — eventually.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-14T07:00:00+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
+   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
+   "summary": "The Microsoft Azure outage that halted IndiGo’s operations led to passengers being stranded in airports across India.",
+   "source": "The Hindu Tech",
+   "category": "Tech",
+   "when": "2026-12-14T06:56:48+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "Meta platforms face disruption reports in India",
+   "url": "https://yourstory.com/2026/12/meta-platforms-face-disruption-reports-in-india",
+   "summary": "Reported issues included messaging and app access on WhatsApp, app and feed problems on Instagram, and app, feed and publishing issues on Facebook.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-14T06:05:39+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "Leaked patent hints that Samsung is experimenting with motor-assisted hinges again",
+   "url": "https://www.gsmarena.com/leaked_patent_hints_that_samsung_is_experimenting_with_motorassisted_hinges_again-news-75896.php",
+   "summary": "This one is pretty interesting but very much falls into the \"soft news\" category. Prominent industry figure Ice Universe has shared an animation that allegedly comes from a recent Samsung patent dealing with motor-assisted hinge…",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-14T07:00:02+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
+  {
+   "title": "Rising cyber threats pose earnings risks, post-quantum encryption seen as key growth driver: Jefferies",
+   "url": "https://www.livemint.com/technology/rising-cyber-threats-pose-earnings-risks-post-quantum-encryption-seen-as-key-growth-driver-jefferies-11797231001823.html",
+   "summary": "Rising cyberattacks and fresh weaknesses in encryption systems are becoming a major business risk for companies, potentially affecting earnings and valuations, while the shift to Post-Quantum Cryptography (PQC) could create a new…",
+   "source": "Livemint Tech",
+   "category": "Security",
+   "when": "2026-12-14T06:50:01+00:00",
+   "batch": "2026-12-14T07:06:20+00:00"
+  },
   {
    "title": "There’s more to the AI viking slop that’s circulating the internet",
    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-05T13:00:00+00:00",
    "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "China May Have Tested a New Space Weapon in Orbit, Continuing Militarization of Space",
-   "url": "https://tech.slashdot.org/story/26/12/05/0515239/china-may-have-tested-a-new-space-weapon-in-orbit-continuing-militarization-of-space",
-   "summary": "\"China in recent weeks tested a space weapon in Earth's orbit that alarmed US officials,\" reports Reuters, citing four people familiar with the matter.",
-   "source": "Slashdot",
-   "category": "Tech",
-   "when": "2026-12-05T19:00:00+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "Hottest November Follows Hottest October, with Two Weeks 2C Above Preindustrial Levels",
-   "url": "https://news.slashdot.org/story/26/12/05/0429221/hottest-november-follows-hottest-october-with-two-weeks-2c-above-preindustrial-levels",
-   "summary": "The world experienced six consecutive days of temperatures 2C warmer than preindustrial levels last week. But it was much worse than that, reports Scientific American: \"November 2026 didn't just break the record; it shattered…",
-   "source": "Slashdot",
-   "category": "Tech",
-   "when": "2026-12-05T18:00:00+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-   "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-   "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-05T17:00:00+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "Jensen Huang does not recall",
-   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-05T16:45:11+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "What you should look for when buying workout headphones",
-   "url": "https://www.engadget.com/2331684/workout-headphones-buying-guide/",
-   "summary": "AirPods may not be the most secure choice for your daily run.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-05T19:00:00+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
-   "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
-   "summary": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros , HomeView, MacBook Neo , and so much more, it was an exciting time to be an Apple enthusiast.",
-   "source": "9to5Mac",
-   "category": "Gadgets",
-   "when": "2026-12-05T18:53:27+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
-   "summary": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet…",
-   "source": "Bloomberg Tech",
-   "category": "Security",
-   "when": "2026-12-05T17:38:22+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-12-05T17:28:53+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "Why an MIT professor wants AI toys to stop saying 'I love you'",
-   "url": "https://www.techradar.com/ai-platforms-assistants/this-use-of-the-first-person-in-chatbots-has-got-to-go-mit-professor-wants-ai-toys-to-stop-saying-i-love-you-because-it-could-have-disastrous-effects-on-children",
-   "summary": "AI toys are simulating affection, and experts say it creates real issues for children growing up.",
-   "source": "TechRadar",
-   "category": "AI",
-   "when": "2026-12-05T10:00:00+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "MPs probe the price of Britain's AI infrastructure ambitions",
-   "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647",
-   "summary": "Parliamentary committee wants to know what supersized bit barns will mean for energy bills and communities.",
-   "source": "The Register",
-   "category": "AI",
-   "when": "2026-12-05T09:24:00+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "No Room for Error: How GE HealthCare Deploys Trusted AI When the Stakes Are High",
-   "url": "https://montecarlo.ai/no-room-for-error",
-   "summary": "Recap of the AWS re:Invent 2026 session with Brenda Remy, Vice President of Enterprise AI at GE HealthCare, and Barr Moses, Co-Founder and CEO of Monte Carlo Plenty of enterprises are experimenting with AI agents, but far fewer…",
-   "source": "Monte Carlo",
-   "category": "Data Engineering",
-   "when": "2026-12-04T22:09:05+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
-  },
-  {
-   "title": "How partners use Lakebase Postgres branching on Azure Databricks",
-   "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
-   "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-04T18:00:00+00:00",
-   "batch": "2026-12-05T10:56:51+00:00"
   }
  ]
 }
