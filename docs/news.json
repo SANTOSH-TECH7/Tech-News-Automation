@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-14T07:06:20+00:00",
+ "updated": "2026-12-15T05:23:40+00:00",
  "stories": [
+  {
+   "title": "Gemini Can Now Call Businesses, Book Services and Buy Things for You",
+   "url": "https://analyticsindiamag.com/ai-news/gemini-can-now-call-businesses-book-services-and-buy-things-for-you",
+   "summary": "The new agent can use Google Password Manager to sign in to websites with user permission, without exposing passwords in the process.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-15T05:19:25+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "OpenAI won’t show off its Jony Ive AI gadget in 2026 after all, and Sam Altman is already bracing for leaks",
+   "url": "https://www.digitaltrends.com/home/jony-ive-designed-openais-ai-hardware-device-wont-launch-until-2027/",
+   "summary": "Ever since the news of OpenAI teaming up with Jony Ive came out, the whole tech and design world has been on its toes to see what the next generation of gadgets would look like—especially designed by the same guy who crafted so…",
+   "source": "Digital Trends",
+   "category": "AI",
+   "when": "2026-12-15T05:02:32+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "How to implement data retention policies with Auto-TTL",
+   "url": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
+   "summary": "Every table eventually needs a retention rule. Regulations such as the EU’s General.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-14T21:45:00+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "Your Data Strategy Is Not a Single Person",
+   "url": "https://seattledataguy.substack.com/p/your-data-strategy-is-not-a-single",
+   "summary": "Why companies still lean on hero engineers in 2027, and how to keep their work running after they leave.",
+   "source": "Seattle Data Guy",
+   "category": "Data Engineering",
+   "when": "2026-12-14T21:17:53+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "Creating a Christmas advent calendar in Shiny",
+   "url": "https://www.r-bloggers.com/2026/12/creating-a-christmas-advent-calendar-in-shiny/",
+   "summary": "Getting an AI demo working takes an afternoon. Getting it to work for hundreds of people, every day, without a surprise bill takes a lot longer, and most of what you need to know only shows up once the app is in production.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-14T23:59:00+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
+   "url": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
+   "summary": "Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on XOR-like.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-14T19:00:13+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "Tech VCs Create Lobby Firm to Bolster Startups’ Influence in EU",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/tech-vcs-create-lobby-firm-to-bolster-startups-influence-in-eu",
+   "summary": "Venture capital firms, including Atomico and EQT have teamed up with entrepreneurs to form a lobbying group to influence startup policy in Europe, an effort to help young companies navigate a mishmash of rules.",
+   "source": "Bloomberg Tech",
+   "category": "Tech",
+   "when": "2026-12-15T05:00:23+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "Honor’s new smartwatch can read your blood pressure for a crazy low price",
+   "url": "https://www.techradar.com/health-fitness/smartwatches/honors-new-smartwatch-can-read-your-blood-pressure-for-an-eye-openingly-low-price",
+   "summary": "Honor’s new Life Watch H3 device can read your blood pressure without breaking the bank.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-15T04:45:00+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "Nexus Ventures sells Delhivery shares worth Rs 254 Cr in bulk deal",
+   "url": "https://entrackr.com/news/nexus-ventures-sells-delhivery-shares-worth-rs-254-cr-in-bulk-deal-12910175",
+   "summary": "Nexus Venture Partners has continued to pare its stake in logistics major Delhivery, selling 53.44 lakh shares worth Rs 253.87 crore through a bulk deal on December 14.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-15T05:19:20+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "D2C appliances brand Solara raises $27 Mn from Faering Capital",
+   "url": "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157",
+   "summary": "Hyderabad-based home and kitchen appliances brand SOLARA has raised Rs 250 crore (around $27 million) in its first institutional funding round from private equity firm Faering Capital.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-15T05:17:34+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "vivo S70 and S70 Flagship Edition debut with 8,000mAh batteries",
+   "url": "https://www.gsmarena.com/vivo_s70_and_s70_flagship_edition_debut_with_8000mah_batteries-news-75911.php",
+   "summary": "As promised, vivo has unveiled its latest S70 series in China consisting of the base vivo S70 and the vivo S70 Flagship Edition. Both smartphones come with a 6.59-inch display and pack 8,000mAh batteries.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-15T05:00:03+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
+  {
+   "title": "Australia Hit by Wave of Cyberattacks",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-15/australia-hit-by-wave-of-cyberattacks-video",
+   "summary": "Australia is grappling with a series of cyberattacks, crippling operations everywhere from banks to supermarkets during a key holiday season.",
+   "source": "Bloomberg Tech",
+   "category": "Security",
+   "when": "2026-12-15T03:51:34+00:00",
+   "batch": "2026-12-15T05:23:40+00:00"
+  },
   {
    "title": "China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom (Keith Bradsher/New York Times)",
    "url": "https://www.techmeme.com/261214/p7",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-06T01:15:59+00:00",
    "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
-   "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
-   "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
-   "source": "Wired",
-   "category": "Tech",
-   "when": "2026-12-06T10:30:00+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "How we sped up Forester by 10x",
-   "url": "https://www.forester-notes.org/K9UX/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-06T10:25:27+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "Design, music, sustainability: Arteries of Life festival kicks off in Bengaluru",
-   "url": "https://yourstory.com/2026/12/design-music-sustainability-arteries-life-echoes-earth-festival-photography",
-   "summary": "In this photo essay, we feature highlights from the current edition of the Echoes of Earth music festival series, along with founder insights.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-06T09:00:35+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
-   "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size",
-   "summary": "Brainbees Solutions Ltd, the parent company of FirstCry, has reduced the initial public offering (IPO) size of its subsidiary Swara Baby Products to Rs 631.69 crore from the proposed Rs 800 crore after the issue received 66 per…",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-06T08:39:43+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
-   "url": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
-   "summary": "Bellroy's leather cases are among the best I've used, and they're ideal for the Pixel 11 series.",
-   "source": "Android Authority",
-   "category": "Gadgets",
-   "when": "2026-12-06T10:00:22+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices",
-   "url": "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
-   "summary": "Here is something that might simplify your holiday shopping – Samsung UK is offering up to £350 cashback for select Galaxy devices. The money will go into your Samsung Wallet.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-06T09:06:02+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-   "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-   "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
-   "source": "CNBC Tech",
-   "category": "Security",
-   "when": "2026-12-06T06:00:01+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "AI-Powered Cyberattacks Are Exposing the Limits of Enterprise Identity Security",
-   "url": "https://hackernoon.com/ai-powered-cyberattacks-are-exposing-the-limits-of-enterprise-identity-security?source=rss",
-   "summary": "Explore how autonomous AI-powered cyberattacks expose the limitations of periodic access reviews and traditional enterprise identity governance.",
-   "source": "Hacker Noon",
-   "category": "Security",
-   "when": "2026-12-05T20:43:42+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "OpenAI and Anthropic Are Vagueposting About Cryptography Again",
-   "url": "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
-   "summary": "The NSA and Big Tech say cryptography needs to be upgraded sooner than soonish.",
-   "source": "Gizmodo",
-   "category": "AI",
-   "when": "2026-12-05T19:19:16+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-   "source": "TechCrunch AI",
-   "category": "AI",
-   "when": "2026-12-05T18:51:03+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
-   "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/",
-   "summary": "An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-05T15:00:00+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
-  },
-  {
-   "title": "12 Python Libraries You Need to Try by Year End",
-   "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
-   "summary": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, AI agents, and developer tooling.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-05T13:00:00+00:00",
-   "batch": "2026-12-05T19:25:18+00:00"
   }
  ]
 }

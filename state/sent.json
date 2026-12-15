@@ -1,86 +1,6 @@
 {
 "sent": [
 {
-"u": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-"t": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-"ts": "2026-11-14T21:43:09.589503+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-"t": "The AI graveyard: a running list of projects and startups that didn’t make it",
-"ts": "2026-11-14T21:43:09.589503+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/spark-vs-flink",
-"t": "Apache Spark vs Apache Flink: which should you use?",
-"ts": "2026-11-14T21:43:09.589503+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/understanding-span-queries-in-amazon-opensearch-service/",
-"t": "Understanding span queries in Amazon OpenSearch Service",
-"ts": "2026-11-14T21:43:09.589503+00:00"
-},
-{
-"u": "https://towardsdatascience.com/how-to-build-a-markov-chain-in-python-with-numpy/",
-"t": "How to Build a Markov Chain in Python With NumPy",
-"ts": "2026-11-14T21:43:09.589503+00:00"
-},
-{
-"u": "https://www.theverge.com/transportation/1033898/faa-ground-stop-sean-duffy-faa-copper-wire",
-"t": "Work to replace old copper wire led to the FAA’s ground stop",
-"ts": "2026-11-14T21:43:09.589503+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/",
-"t": "Tesla opens Cybercab pre-orders ‘for personal use,’ with geo restrictions and a $299 monthly fee",
-"ts": "2026-11-14T21:43:09.589503+00:00"
-},
-{
-"u": "https://www.engadget.com/2312648/reasons-why-tv-soundbar-audio-delay/",
-"t": "The reasons why your TV soundbar has an audio delay",
-"ts": "2026-11-14T21:43:09.589503+00:00"
-},
-{
-"u": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-"t": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs",
-"ts": "2026-11-14T21:47:40.328879+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-"t": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-"ts": "2026-11-14T21:47:40.328879+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/optimizing-pyspark-udfs-on-aws-glue-6-0-with-native-arrow-udfs/",
-"t": "Optimizing PySpark UDFs on AWS Glue 6.0 with native Arrow UDFs",
-"ts": "2026-11-14T21:47:40.328879+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/multi-statement-transactions-for-apache-iceberg-tables-in-amazon-redshift/",
-"t": "Multi-statement transactions for Apache Iceberg tables in Amazon Redshift",
-"ts": "2026-11-14T21:47:40.328879+00:00"
-},
-{
-"u": "https://towardsdatascience.com/data-from-100-ai-agents-shows-they-fail-by-silent-drift-not-errors/",
-"t": "Data From 100+ AI Agents Shows They Fail by Silent Drift, Not Errors",
-"ts": "2026-11-14T21:47:40.328879+00:00"
-},
-{
-"u": "https://www.theverge.com/entertainment/1033909/magic-the-gathering-netflix-series",
-"t": "Magic: The Gathering is getting a Netflix animated series. For real this time",
-"ts": "2026-11-14T21:47:40.328879+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/14/got-an-iphone-duo-these-9-settings-make-it-easier-to-use/",
-"t": "Got an iPhone Duo? These 9 settings make it easier to use",
-"ts": "2026-11-14T21:47:40.328879+00:00"
-},
-{
-"u": "https://www.engadget.com/2312688/when-dedicated-graphics-card-worth-it/",
-"t": "Here's when a dedicated graphics card is worth it",
-"ts": "2026-11-14T21:47:40.328879+00:00"
-},
-{
 "u": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
 "t": "Where was Nvidia’s security team?",
 "ts": "2026-11-15T08:54:02.793024+00:00"
@@ -3039,6 +2959,66 @@
 "u": "https://www.livemint.com/technology/rising-cyber-threats-pose-earnings-risks-post-quantum-encryption-seen-as-key-growth-driver-jefferies-11797231001823.html",
 "t": "Rising cyber threats pose earnings risks, post-quantum encryption seen as key growth driver: Jefferies",
 "ts": "2026-12-14T07:06:20.164138+00:00"
+},
+{
+"u": "https://analyticsindiamag.com/ai-news/gemini-can-now-call-businesses-book-services-and-buy-things-for-you",
+"t": "Gemini Can Now Call Businesses, Book Services and Buy Things for You",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/home/jony-ive-designed-openais-ai-hardware-device-wont-launch-until-2027/",
+"t": "OpenAI won’t show off its Jony Ive AI gadget in 2026 after all, and Sam Altman is already bracing for leaks",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
+"t": "How to implement data retention policies with Auto-TTL",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://seattledataguy.substack.com/p/your-data-strategy-is-not-a-single",
+"t": "Your Data Strategy Is Not a Single Person",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://www.r-bloggers.com/2026/12/creating-a-christmas-advent-calendar-in-shiny/",
+"t": "Creating a Christmas advent calendar in Shiny",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
+"t": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/articles/2026-12-15/tech-vcs-create-lobby-firm-to-bolster-startups-influence-in-eu",
+"t": "Tech VCs Create Lobby Firm to Bolster Startups’ Influence in EU",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://www.techradar.com/health-fitness/smartwatches/honors-new-smartwatch-can-read-your-blood-pressure-for-an-eye-openingly-low-price",
+"t": "Honor’s new smartwatch can read your blood pressure for a crazy low price",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://entrackr.com/news/nexus-ventures-sells-delhivery-shares-worth-rs-254-cr-in-bulk-deal-12910175",
+"t": "Nexus Ventures sells Delhivery shares worth Rs 254 Cr in bulk deal",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157",
+"t": "D2C appliances brand Solara raises $27 Mn from Faering Capital",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://www.gsmarena.com/vivo_s70_and_s70_flagship_edition_debut_with_8000mah_batteries-news-75911.php",
+"t": "vivo S70 and S70 Flagship Edition debut with 8,000mAh batteries",
+"ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/videos/2026-12-15/australia-hit-by-wave-of-cyberattacks-video",
+"t": "Australia Hit by Wave of Cyberattacks",
+"ts": "2026-12-15T05:23:40.379901+00:00"
 }
 ]
 }
