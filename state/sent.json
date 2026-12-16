@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-"t": "California sues OpenAI over rogue AI hacking incidents",
-"ts": "2026-11-16T20:51:05.552990+00:00"
-},
-{
-"u": "https://www.engadget.com/2318186/google-maps-chatbot-can-find-appointments-and-call-to-book-them-for-you/",
-"t": "Google Maps' chatbot can find appointments and call to book them for you",
-"ts": "2026-11-16T20:51:05.552990+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/deliver-petabytes-of-apache-kafka-data-to-amazon-s3-at-up-to-60-lower-cost-with-amazon-msk-express-brokers/",
-"t": "Deliver petabytes of Apache Kafka data to Amazon S3 at up to 60% lower cost with Amazon MSK Express brokers",
-"ts": "2026-11-16T20:51:05.552990+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/analyze-anthropic-usage-spend-and-access-with-aws-glue-amazon-s3-tables-and-aws-quick/",
-"t": "Analyze Anthropic usage, spend, and access with AWS Glue, Amazon S3 Tables, and AWS Quick",
-"ts": "2026-11-16T20:51:05.552990+00:00"
-},
-{
-"u": "https://towardsdatascience.com/after-10-heads-in-a-row-small-llms-bet-up-to-82-on-an-11th/",
-"t": "After 10 Heads in a Row, Small LLMs Bet Up to 82% on an 11th",
-"ts": "2026-11-16T20:51:05.552990+00:00"
-},
-{
-"u": "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
-"t": "Sam Altman says he wants everyone ‘to have a lot of RAM’",
-"ts": "2026-11-16T20:51:05.552990+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/16/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/",
-"t": "Uber says hackers stole information on close to 150,000 driver’s licenses during data breach",
-"ts": "2026-11-16T20:51:05.552990+00:00"
-},
-{
-"u": "https://www.engadget.com/2314824/google-pixel-phone-most-similar-to-galaxy-s26-plus/",
-"t": "Which Google Pixel phone is most similar to the Galaxy S26+?",
-"ts": "2026-11-16T20:51:05.552990+00:00"
-},
-{
 "u": "https://www.engadget.com/2318790/apple-adds-new-disk-controls-to-prevent-ai-agents-from-running-amok/",
 "t": "Apple adds new disk controls to prevent AI agents from running amok",
 "ts": "2026-11-17T10:19:03.620405+00:00"
@@ -3019,6 +2979,66 @@
 "u": "https://www.bloomberg.com/news/articles/2026-12-16/brunello-cucinelli-s-investor-website-hit-by-cyberattack",
 "t": "Brunello Cucinelli’s Investor Website Hit by Cyberattack",
 "ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395/",
+"t": "Google backs down and lets schools turn AI off after $1 billion settlement",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+"t": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
+"t": "Why semantic model AI readiness comes first in conversational analytics",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://wf.fivetran.com/blog/spreadsheets-are-dead",
+"t": "Spreadsheets are dead | Blog | Fivetran",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
+"t": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://www.r-bloggers.com/2026/12/football-passing-network-analysis-with-r/",
+"t": "Football Passing Network Analysis with R",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
+"t": "Power Query Corner: Understand how your Power Query query runs",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Amazon-Redshift-V2-Connector-for-Microsoft-Data-Factory/ba-p/5365631",
+"t": "Amazon Redshift V2 Connector for Microsoft Data Factory",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://gizmodo.com/hirokazu-kore-edas-look-back-is-a-charming-but-subdued-live-action-adaptation-2000853457",
+"t": "Hirokazu Kore-eda’s ‘Look Back’ Is a Charming but Subdued Live-Action Adaptation",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+"t": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://www.androidauthority.com/android-17-qpr3-beta-6-3747422/",
+"t": "Google releases Android 17 QPR3 Beta 6 with fixes for replying in notifications and more",
+"ts": "2026-12-16T22:14:58.741141+00:00"
+},
+{
+"u": "https://www.techradar.com/pro/security/woolworths-says-hacked-websites-will-be-down-until-2027-following-cyberattack",
+"t": "Woolworths says hacked websites will be down until 2027 following cyberattack",
+"ts": "2026-12-16T22:14:58.741141+00:00"
 }
 ]
 }
