@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.engadget.com/2317303/apple-new-research-app-designed-to-make-ai-health-tools-user-friendly/",
-"t": "Apple's new research app is designed to make AI health tools more user-friendly",
-"ts": "2026-11-16T09:06:45.897914+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-"t": "Apple launches new app to study how people use AI for health",
-"ts": "2026-11-16T09:06:45.897914+00:00"
-},
-{
-"u": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-296",
-"t": "Data Engineering Weekly #296",
-"ts": "2026-11-16T09:06:45.897914+00:00"
-},
-{
-"u": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Influencers-Spotlight-October-2026/ba-p/5420043",
-"t": "Fabric Influencers Spotlight: October 2026",
-"ts": "2026-11-16T09:06:45.897914+00:00"
-},
-{
-"u": "https://pub.cba.mit.edu/863.26/site/",
-"t": "How to make almost anything",
-"ts": "2026-11-16T09:06:45.897914+00:00"
-},
-{
-"u": "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
-"t": "Jensen Huang might be plotting a return and more of the latest Nvidia drama",
-"ts": "2026-11-16T09:06:45.897914+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
-"t": "Helsing backer Plural raises $1.1B to fund Europe’s next moonshots",
-"ts": "2026-11-16T09:06:45.897914+00:00"
-},
-{
-"u": "https://www.engadget.com/2317283/ula-vulcan-rocket-failure-destroys-40-amazon-leo-satellites/",
-"t": "ULA Vulcan rocket failure destroys 40 Amazon Leo satellites",
-"ts": "2026-11-16T09:06:45.897914+00:00"
-},
-{
 "u": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
 "t": "California sues OpenAI over rogue AI hacking incidents",
 "ts": "2026-11-16T20:51:05.552990+00:00"
@@ -2999,6 +2959,66 @@
 "u": "https://www.techmeme.com/261215/p51",
 "t": "Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes)",
 "ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+"t": "Siri AI makes the HomePod Mini 2 smarter but slower",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+"t": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+"t": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.techmeme.com/261216/p29",
+"t": "Databricks is raising $4B led by TPG, Clearlake, JPMorgan, and T. Rowe Price at a $236B valuation and says it crossed an $8B annual revenue run rate in Q3 (Belle Lin/Wall Street Journal)",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
+"t": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
+"t": "Data Science Has Split in Two: 3 Questions to Pick Your Side",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.sqlbi.com/tv/blank-rows-and-missing-keys-in-direct-lake/",
+"t": "Blank rows and missing keys in Direct Lake",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.techmeme.com/261216/p32",
+"t": "Skydive hands-on: an impressive and weird experience with its own independent cursor; a few hours of spreadsheet tasks consumed 75% of the $100 Pro allowance (Allison Johnson/The Verge)",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+"t": "Meta launches changes for teens in US following $18bn settlement",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://entrackr.com/snippets/coindcx-appoints-mridul-gupta-as-ceo-co-founder-sumit-gupta-moves-away-from-daily-operations-12915856",
+"t": "CoinDCX appoints Mridul Gupta as CEO, Sumit Gupta steps back from daily operations",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/phones/a-retailer-just-spilled-the-motorola-razr-flex-27s-full-spec-sheet/",
+"t": "A retailer just spilled the Motorola Razr Flex 27’s full spec sheet",
+"ts": "2026-12-16T13:36:29.958155+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/articles/2026-12-16/brunello-cucinelli-s-investor-website-hit-by-cyberattack",
+"t": "Brunello Cucinelli’s Investor Website Hit by Cyberattack",
+"ts": "2026-12-16T13:36:29.958155+00:00"
 }
 ]
 }
