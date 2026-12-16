@@ -1,86 +1,6 @@
 {
 "sent": [
 {
-"u": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-"t": "Where was Nvidia’s security team?",
-"ts": "2026-11-15T08:54:02.793024+00:00"
-},
-{
-"u": "https://www.engadget.com/2312834/how-to-get-better-results-google-gemini/",
-"t": "How to get better results from Google Gemini",
-"ts": "2026-11-15T08:54:02.793024+00:00"
-},
-{
-"u": "https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/",
-"t": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
-"ts": "2026-11-15T08:54:02.793024+00:00"
-},
-{
-"u": "https://www.eff.org/deeplinks/2026/11/were-asking-appeals-court-require-warrant-alpr-searches",
-"t": "We're Asking an Appeals Court to Require a Warrant for ALPR Searches",
-"ts": "2026-11-15T08:54:02.793024+00:00"
-},
-{
-"u": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
-"t": "SpaceX returned its Starship rocket on Saturday—but there's a catch",
-"ts": "2026-11-15T08:54:02.793024+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/14/transportation-secretary-blames-routine-equipment-upgrade-for-grounding-flights-nationwide/",
-"t": "Transportation secretary blames ‘routine’ equipment upgrade for grounding flights nationwide",
-"ts": "2026-11-15T08:54:02.793024+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/13/amazons-new-kindle-colorsoft-is-a-premium-e-reader-with-a-premium-price/",
-"t": "Amazon’s new Kindle Colorsoft is a premium e-reader with a premium price",
-"ts": "2026-11-15T08:54:02.793024+00:00"
-},
-{
-"u": "https://www.engadget.com/2313644/nvidia-gpu-ps5-closest-match-answer-not-simple/",
-"t": "Which NVIDIA GPU is closest to the PS5? The answer isn't so simple",
-"ts": "2026-11-15T08:54:02.793024+00:00"
-},
-{
-"u": "https://www.engadget.com/2313707/ai-glasses-banned-places-list-keeps-growing/",
-"t": "Some places have already banned AI glasses, and the list just keeps growing",
-"ts": "2026-11-15T17:36:02.739119+00:00"
-},
-{
-"u": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-"t": "All AI-generated code should be Open Source",
-"ts": "2026-11-15T17:36:02.739119+00:00"
-},
-{
-"u": "https://towardsdatascience.com/a-practitioners-guide-to-6-agentic-graphrag-patterns/",
-"t": "A Practitioner's Guide to 6 Agentic GraphRAG Patterns",
-"ts": "2026-11-15T17:36:02.739119+00:00"
-},
-{
-"u": "https://towardsdatascience.com/computing-effective-dimension-for-quantum-ml-models-in-pytorch/",
-"t": "Computing Effective Dimension for Quantum ML Models in PyTorch",
-"ts": "2026-11-15T17:36:02.739119+00:00"
-},
-{
-"u": "https://www.theverge.com/tech/1033968/apples-first-smart-glasses-are-coming-together",
-"t": "Apple’s first smart glasses are coming together",
-"ts": "2026-11-15T17:36:02.739119+00:00"
-},
-{
-"u": "https://www.theverge.com/podcast/1033948/sony-aibo-robot-dog-version-history",
-"t": "The Sony Aibo was a robot revolution dressed like a dog",
-"ts": "2026-11-15T17:36:02.739119+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/15/techcrunch-mobility-the-nvidia-backup-plan-for-chinas-self-driving-industry/",
-"t": "TechCrunch Mobility: The Nvidia backup plan for China’s self-driving industry",
-"ts": "2026-11-15T17:36:02.739119+00:00"
-},
-{
-"u": "https://www.engadget.com/2313757/should-smart-devices-use-separate-wifi/",
-"t": "Should you keep your smart home gadgets on a separate home network?",
-"ts": "2026-11-15T17:36:02.739119+00:00"
-},
-{
 "u": "https://www.engadget.com/2317303/apple-new-research-app-designed-to-make-ai-health-tools-user-friendly/",
 "t": "Apple's new research app is designed to make AI health tools more user-friendly",
 "ts": "2026-11-16T09:06:45.897914+00:00"
@@ -3019,6 +2939,66 @@
 "u": "https://www.bloomberg.com/news/videos/2026-12-15/australia-hit-by-wave-of-cyberattacks-video",
 "t": "Australia Hit by Wave of Cyberattacks",
 "ts": "2026-12-15T05:23:40.379901+00:00"
+},
+{
+"u": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+"t": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups",
+"t": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
+"t": "Agentic observability with Amazon OpenSearch Service optimized engine",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://aws.amazon.com/blogs/big-data/tpc-h-workloads-run-3-4-times-faster-on-amazon-emr-8-2-than-apache-spark/",
+"t": "TPC-H workloads run 3.4 times faster on Amazon EMR 8.2 than Apache Spark",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+"t": "Isolating, observing and controlling AI agents",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+"t": "How Netflix Sees Inside GenAI Requests",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
+"t": "Power BI September 2026 Feature Summary",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+"t": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://www.techradar.com/pro/legitimate-spoils-around-7-000-starlink-terminals-were-secretly-sent-to-help-iranian-protesters-only-for-irans-military-to-end-up-with-the-hardware",
+"t": "China's Energy Singularity sustained plasma at 10 million degrees Celsius for 11,339 seconds",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://inc42.com/features/the-next-frontier-in-india-ev-market-electronics-software-and-components/",
+"t": "The Next Frontier In India’s EV Market: Electronics, Software And Components",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
+"t": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
+"ts": "2026-12-16T01:25:19.412142+00:00"
+},
+{
+"u": "https://www.techmeme.com/261215/p51",
+"t": "Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes)",
+"ts": "2026-12-16T01:25:19.412142+00:00"
 }
 ]
 }

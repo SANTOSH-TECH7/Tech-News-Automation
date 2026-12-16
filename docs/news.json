@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-15T05:23:40+00:00",
+ "updated": "2026-12-16T01:25:19+00:00",
  "stories": [
+  {
+   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published…",
+   "source": "MarkTechPost",
+   "category": "AI",
+   "when": "2026-12-16T01:13:58+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups",
+   "summary": "Mettle Capital, a venture capital firm founded by three former managers of Peak XV Partners, raised $335 million for its debut fund to back India’s next wave of technology startups.",
+   "source": "Bloomberg Tech",
+   "category": "AI",
+   "when": "2026-12-16T00:30:00+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
+   "url": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
+   "summary": "See what an AI agent did and why, alongside your service logs and traces. The Amazon OpenSearch Service optimized engine stores OpenTelemetry spans in columnar form and answers analytics and text-search questions with PPL or SQL.",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-15T21:39:42+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "TPC-H workloads run 3.4 times faster on Amazon EMR 8.2 than Apache Spark",
+   "url": "https://aws.amazon.com/blogs/big-data/tpc-h-workloads-run-3-4-times-faster-on-amazon-emr-8-2-than-apache-spark/",
+   "summary": "On a 3 TB benchmark derived from TPC-H, Amazon EMR 8.2.0 runs Apache Spark 4.1.3 workloads 3.4 times faster than open source Apache Spark 4.1.3, at one-fifth the cost, and 1.28 times faster than Amazon EMR 8.1.0.",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-15T20:20:48+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "Isolating, observing and controlling AI agents",
+   "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+   "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing…",
+   "source": "Netflix Tech",
+   "category": "Data Science",
+   "when": "2026-12-15T18:05:53+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "How Netflix Sees Inside GenAI Requests",
+   "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+   "summary": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code.",
+   "source": "Netflix Tech",
+   "category": "Data Science",
+   "when": "2026-12-15T18:05:43+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "Power BI September 2026 Feature Summary",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
+   "summary": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news.",
+   "source": "Power BI Blog",
+   "category": "BI & Analytics",
+   "when": "2026-12-15T21:13:54+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+   "summary": "In Power BI's next chapter , we shared a direction for creating purpose-built experiences grounded in trusted semantic models.",
+   "source": "Power BI Blog",
+   "category": "BI & Analytics",
+   "when": "2026-12-15T18:00:00+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "China's Energy Singularity sustained plasma at 10 million degrees Celsius for 11,339 seconds",
+   "url": "https://www.techradar.com/pro/legitimate-spoils-around-7-000-starlink-terminals-were-secretly-sent-to-help-iranian-protesters-only-for-irans-military-to-end-up-with-the-hardware",
+   "summary": "An image shows a Starlink Mini inside an Iranian military vehicle, raising questions about how Iran got access to it.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-16T01:20:00+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "The Next Frontier In India’s EV Market: Electronics, Software And Components",
+   "url": "https://inc42.com/features/the-next-frontier-in-india-ev-market-electronics-software-and-components/",
+   "summary": "Rising fuel prices, an ever-escalating conflict in West Asia, the ethanol-petrol blending controversy — these may have dented the automobile.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-16T00:30:55+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
+   "url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
+   "summary": "SSDs are massively faster than HDDs - but not always by the same amount. Almost all SSDs will slow down partway through a large file transfer; here's why.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-16T01:00:00+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
+  {
+   "title": "Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes)",
+   "url": "https://www.techmeme.com/261215/p51",
+   "summary": "Forbes : Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup — The cyberattack drove Google to suspend its work with Mercor.",
+   "source": "Techmeme",
+   "category": "Security",
+   "when": "2026-12-16T01:10:01+00:00",
+   "batch": "2026-12-16T01:25:19+00:00"
+  },
   {
    "title": "Gemini Can Now Call Businesses, Book Services and Buy Things for You",
    "url": "https://analyticsindiamag.com/ai-news/gemini-can-now-call-businesses-book-services-and-buy-things-for-you",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-06T15:00:00+00:00",
    "batch": "2026-12-06T19:25:10+00:00"
-  },
-  {
-   "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
-   "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
-   "summary": "Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-06T13:00:00+00:00",
-   "batch": "2026-12-06T19:25:10+00:00"
-  },
-  {
-   "title": "Mouse jiggling, email scheduling and unnecessary meetings: These are the tricks remote workers (allegedly) use to look busy at work",
-   "url": "https://www.techradar.com/pro/mouse-jiggling-email-scheduling-and-unnecessary-meetings-these-are-the-tricks-remote-workers-allegedly-use-to-look-busy-at-work",
-   "summary": "A majority of remote workers have admitted to using various tactics to seem busy online, and mouse jiggler apps are just the beginning.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-06T19:05:00+00:00",
-   "batch": "2026-12-06T19:25:10+00:00"
-  },
-  {
-   "title": "What are the filter / map / reduce of error handling?",
-   "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-06T18:51:47+00:00",
-   "batch": "2026-12-06T19:25:10+00:00"
-  },
-  {
-   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-   "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-   "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-06T16:00:00+00:00",
-   "batch": "2026-12-06T19:25:10+00:00"
-  },
-  {
-   "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
-   "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10/",
-   "summary": "Lending tech startup Fibe, formerly known as EarlySalary, will open its IPO on Thursday (December 10), adding to a busy.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-06T13:58:59+00:00",
-   "batch": "2026-12-06T19:25:10+00:00"
-  },
-  {
-   "title": "Five fitness tracker alternatives for those looking to ditch their Fitbit",
-   "url": "https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit/",
-   "summary": "Fitbit is hardly the only good option on the market now.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-06T19:15:00+00:00",
-   "batch": "2026-12-06T19:25:10+00:00"
-  },
-  {
-   "title": "6 old tech habits you can finally let go of",
-   "url": "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/",
-   "summary": "Some of these common device-related habits can actually make it more difficult for your devices to operate smoothly.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-06T19:00:00+00:00",
-   "batch": "2026-12-06T19:25:10+00:00"
-  },
-  {
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-06T18:36:49+00:00",
-   "batch": "2026-12-06T19:25:10+00:00"
-  },
-  {
-   "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
-   "summary": "Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster, its largest batch delivery for such a project.",
-   "source": "Bloomberg Tech",
-   "category": "AI",
-   "when": "2026-12-06T09:41:25+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-   "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
-   "summary": "Blaise Metreweli, told a conference in Doha the peril from AI was real and, set against a backdrop of global tensions, might confront the world with “unprecedented danger”.",
-   "source": "The Hindu Tech",
-   "category": "AI",
-   "when": "2026-12-06T07:44:51+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI",
-   "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-06-t-sql-math-monte-carlo-estimation-of-pi/",
-   "summary": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL…",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-06T09:30:18+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
-  },
-  {
-   "title": "Maps in the Style of Passonneau and Wurman",
-   "url": "https://www.r-bloggers.com/2026/12/maps-in-the-style-of-passonneau-and-wurman/",
-   "summary": "Joseph Passonneau and Richard Saul Wurman’s Urban Atlas: 20 American Cities (MIT Press, 1966) is a small classic of data visualization and urban geography. The book presents thematic maps of twenty U.S.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-06T01:15:59+00:00",
-   "batch": "2026-12-06T10:36:46+00:00"
   }
  ]
 }
