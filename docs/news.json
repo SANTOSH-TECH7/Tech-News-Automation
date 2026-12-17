@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-17T17:15:43+00:00",
+ "updated": "2026-12-17T21:23:31+00:00",
  "stories": [
+  {
+   "title": "AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/ai-bond-boom-may-hit-peak-next-year-says-morgan-stanley",
+   "summary": "The AI borrowing spree is set to reach new heights in 2027, though the frenzy may ease thereafter, according to Morgan Stanley.",
+   "source": "Bloomberg Tech",
+   "category": "AI",
+   "when": "2026-12-17T21:16:51+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative…",
+   "source": "Simon Willison",
+   "category": "AI",
+   "when": "2026-12-17T21:14:21+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "Introducing Jolt for Postgres Managed Disks",
+   "url": "https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks",
+   "summary": "Introducing Jolt for ClickHouse Managed Postgres: a local NVMe writeback cache over Managed Disks that scales storage independently of compute up to 256 TiB while delivering 94–104% of bare NVMe pgbench performance.",
+   "source": "ClickHouse",
+   "category": "Data Engineering",
+   "when": "2026-12-17T21:04:25+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+   "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+   "summary": "Much of an enterprise’s knowledge lives in unstructured documents, from financial.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-17T20:00:00+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses",
+   "url": "https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/",
+   "summary": "A December 2026 arXiv paper found Freehand cut cost per task 49.2% across 11 frontier comparisons, but on GPT-6 Sol it passed 5.7 fewer jobs per 100.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-17T14:00:00+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "This 27B AI Coding Model Is Smaller Than 6GB",
+   "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
+   "summary": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-17T13:00:00+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\".",
+   "source": "CNBC Tech",
+   "category": "Tech",
+   "when": "2026-12-17T21:23:15+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "Here’s the latest",
+   "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
+   "summary": "",
+   "source": "New York Times Tech",
+   "category": "Tech",
+   "when": "2026-12-17T21:21:07+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+   "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-17T21:03:48+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-17T20:58:38+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "Android 18 Beta 2 for Pixel rolling out",
+   "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
+   "summary": "Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices today. It comes just under two weeks after the initial release. more.",
+   "source": "9to5Google",
+   "category": "Gadgets",
+   "when": "2026-12-17T21:19:33+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
+  {
+   "title": "Shoppers complain their gift card balances are being leeched away before Christmas following cyberattack at key provider",
+   "url": "https://www.techradar.com/pro/security/shoppers-complain-their-gift-card-balances-are-being-leeched-away-before-christmas-following-cyberattack-at-key-provider",
+   "summary": "British shoppers report missing gift card balances following Runa cybersecurity incident, while additional attacks disrupt voucher services across several European countries.",
+   "source": "TechRadar",
+   "category": "Security",
+   "when": "2026-12-17T21:15:00+00:00",
+   "batch": "2026-12-17T21:23:31+00:00"
+  },
   {
    "title": "Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures and Salesforce (Will Maddox/Axios)",
    "url": "https://www.techmeme.com/261217/p43",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-09T17:35:26+00:00",
    "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "Running a Sandboxed Coding Agent: A Practical Guide",
-   "url": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
-   "summary": "How to safely execute AI-generated code using E2B’s isolated microVM environment, from setup to a working agent loop.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-09T15:00:54+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "How to Deploy a Docker Data Science App on AWS Fargate",
-   "url": "https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/",
-   "summary": "Deploying Data Science Tools, Part 2: A stock-cutting optimizer goes from local Docker image to public web app.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-09T14:00:00+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "Sources: Anduril has been selected to build autonomous \"wingman\" drones for the British Army's Apache helicopters, beating European rivals like BAE Systems (Sylvia Pfeifer/Financial Times)",
-   "url": "https://www.techmeme.com/261209/p41",
-   "summary": "Sylvia Pfeifer / Financial Times : Sources: Anduril has been selected to build autonomous “wingman” drones for the British Army's Apache helicopters, beating European rivals like BAE Systems — Selection of US start-up could…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-09T19:00:53+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "The Russos Are Once Again Begging You Not to Spoil ‘Avengers: Doomsday’",
-   "url": "https://gizmodo.com/the-russos-are-once-again-begging-you-not-to-spoil-avengers-doomsday-2000850829",
-   "summary": "The directors penned a letter to fans urging them not to reveal secrets from the Marvel film, out December 18.",
-   "source": "Gizmodo",
-   "category": "Tech",
-   "when": "2026-12-09T19:00:25+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-09T17:47:47+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "Conception X founder Riam Kanso on how VCs can win spinout deals",
-   "url": "https://sifted.eu/articles/riam-kanso-conception-x-podcast/",
-   "summary": "",
-   "source": "Sifted",
-   "category": "Startups",
-   "when": "2026-12-09T14:58:32+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "Here’s how Spotify music video downloads are going to work",
-   "url": "https://www.androidauthority.com/spotify-music-video-downloads-3744723/",
-   "summary": "Spotify’s Android app is getting closer to finishing work on this offline-friendly feature.",
-   "source": "Android Authority",
-   "category": "Gadgets",
-   "when": "2026-12-09T18:52:22+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-   "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-   "source": "BBC Technology",
-   "category": "Security",
-   "when": "2026-12-09T19:05:08+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap (Ellie Zolfagharifard/BBC)",
-   "url": "https://www.techmeme.com/261208/p67",
-   "summary": "Ellie Zolfagharifard / BBC : How security analysts are using AI to detect the “shadow fleet” of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap — Since Russia's 2022 invasion of Ukraine…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-09T02:20:00+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "Nobel laureates urge AI lab employees to define limits of AI development",
-   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nobel-laureates-urge-ai-lab-employees-to-define-limits-of-ai-development/articleshow/136577833.cms",
-   "summary": "Nobel Peace Prize laureate Dmitry Muratov and the leaders of four Nobel Peace Prize-winning anti-nuclear groups are urging employees of AI labs to define their \"red lines\" for AI development.",
-   "source": "ET Tech",
-   "category": "AI",
-   "when": "2026-12-09T02:19:24+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "Spark is now the best engine for batch and real-time processing",
-   "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
-   "summary": "If you run Apache Spark™ and need millisecond latency, the answer had previously.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-09T00:00:00+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "Databricks Expands Middle East Presence with New Office in the UAE",
-   "url": "https://www.databricks.com/blog/databricks-expands-middle-east-presence-new-office-uae",
-   "summary": "Databricks is opening an office in Abu Dhabi Global Market (ADGM), with a branch.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-08T22:00:00+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
   }
  ]
 }

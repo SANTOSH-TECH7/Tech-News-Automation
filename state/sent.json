@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-"t": "Model ML raises $250M to automate investment banking grunt work",
-"ts": "2026-11-17T19:40:23.435490+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
-"t": "Google expands access to Gemini Tasks, which can help with calls, purchases",
-"ts": "2026-11-17T19:40:23.435490+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/azure-databricks-sessions-microsoft-ignite-2026",
-"t": "Azure Databricks sessions at Microsoft Ignite 2026",
-"ts": "2026-11-17T19:40:23.435490+00:00"
-},
-{
-"u": "https://towardsdatascience.com/how-to-improve-coding-agent-efficiency-by-30-with-an-orchestrator/",
-"t": "How to Improve Coding Agent Efficiency by 30% with an Orchestrator",
-"ts": "2026-11-17T19:40:23.435490+00:00"
-},
-{
-"u": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-November-2026-Feature-Summary/ba-p/5414287",
-"t": "Power BI November 2026 Feature Summary",
-"ts": "2026-11-17T19:40:23.435490+00:00"
-},
-{
-"u": "https://www.theverge.com/tech/1035740/meta-instagram-direct-messaging-app",
-"t": "Meta is testing a new standalone messaging app called Direct",
-"ts": "2026-11-17T19:40:23.435490+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/17/apple-services-including-icloud-app-store-and-apple-music-hit-by-outage/",
-"t": "Apple services, including iCloud, App Store, and Apple Music, hit by outage",
-"ts": "2026-11-17T19:40:23.435490+00:00"
-},
-{
-"u": "https://www.engadget.com/2319673/google-wallet-is-launching-on-ios/",
-"t": "Google Wallet is launching on iOS",
-"ts": "2026-11-17T19:40:23.435490+00:00"
-},
-{
 "u": "https://nicolasbouliane.com/blog/death-by-ai",
 "t": "AI is killing All About Berlin",
 "ts": "2026-11-18T09:50:31.021642+00:00"
@@ -3119,6 +3079,66 @@
 "u": "https://www.techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it",
 "t": "Hackers hide malware in Hugging Face AI models to gain remote access to victims' computers — experts warn users to 'check every pickle file you download from a third party before loading it'",
 "ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/articles/2026-12-17/ai-bond-boom-may-hit-peak-next-year-says-morgan-stanley",
+"t": "AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+"t": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks",
+"t": "Introducing Jolt for Postgres Managed Disks",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+"t": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/",
+"t": "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
+"t": "This 27B AI Coding Model Is Smaller Than 6GB",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+"t": "NYC Council passes delivery bill that targets Amazon’s package network",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
+"t": "Here’s the latest",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+"t": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+"t": "Mercor acknowledges customers paused projects after security incident",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
+"t": "Android 18 Beta 2 for Pixel rolling out",
+"ts": "2026-12-17T21:23:31.876370+00:00"
+},
+{
+"u": "https://www.techradar.com/pro/security/shoppers-complain-their-gift-card-balances-are-being-leeched-away-before-christmas-following-cyberattack-at-key-provider",
+"t": "Shoppers complain their gift card balances are being leeched away before Christmas following cyberattack at key provider",
+"ts": "2026-12-17T21:23:31.876370+00:00"
 }
 ]
 }
