@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-17T08:38:44+00:00",
+ "updated": "2026-12-17T17:15:43+00:00",
  "stories": [
+  {
+   "title": "Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures and Salesforce (Will Maddox/Axios)",
+   "url": "https://www.techmeme.com/261217/p43",
+   "summary": "Will Maddox / Axios : Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures and Salesforce — Ellipsis Health raised a $70 million Series B to…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-17T17:11:23+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "Sketch co-founders launch Elyx, a free Mac app for designing with AI",
+   "url": "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/",
+   "summary": "Elyx for Mac is out of beta today . The free design app from Sketch co-founders Pieter Omvlee and Emanuel Sá works with the ChatGPT or Claude subscription you already have. more.",
+   "source": "9to5Mac",
+   "category": "AI",
+   "when": "2026-12-17T17:10:24+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "Plan your Fabric governance architecture with policies (Preview)",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+   "summary": "Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and workloads should be available, who can use them, and where.",
+   "source": "Microsoft Fabric",
+   "category": "Data Engineering",
+   "when": "2026-12-17T17:00:00+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "Databricks raises $4bn at a $236bn valuation as revenue passes $8bn",
+   "url": "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn",
+   "summary": "Databricks has raised $4bn at a $236bn valuation and says its revenue run rate has passed $8bn. The data and AI company announced both on Wednesday, 16 December, in a press release. TPG led the round. Clearlake, J.P.",
+   "source": "The Next Web",
+   "category": "Data Engineering",
+   "when": "2026-12-17T16:51:04+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
+   "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
+   "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-17T15:00:00+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "Football Player Similarity in R: PCA and Clustering",
+   "url": "https://www.r-bloggers.com/2026/12/football-player-similarity-in-r-pca-and-clustering/",
+   "summary": "FOOTBALL ANALYTICS · MACHINE LEARNING · PLAYER SCOUTING Football Player Similarity Using PCA and Clustering in R Build a data-driven football scouting system using principal component analysis, K-means clustering, statistical…",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-17T14:56:40+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "Stable ABI for Free-Threaded Builds",
+   "url": "https://blog.python.org/2026/12/abi3t/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-17T17:13:59+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "FERC approves the gas pipeline for Oracle’s $165B New Mexico data centre",
+   "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter",
+   "summary": "FERC voted 5-0 on Thursday to approve Energy Transfer’s 17.8-mile Green Chile pipeline, which will fuel Project Jupiter, the up-to-$165B data centre Oracle is building for OpenAI in New Mexico.",
+   "source": "The Next Web",
+   "category": "Tech",
+   "when": "2026-12-17T17:07:57+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+   "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+   "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-17T17:00:00+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-17T17:00:00+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "A Govee security bug exposed 399,000 home coordinates, and the company’s fix isn’t finished yet",
+   "url": "https://www.digitaltrends.com/home/govees-security-flaw-exposed-location-of-thousands-of-homes-and-is-yet-to-be-patched/",
+   "summary": "Govee's encryption keys just got hacked exposing precise location of thousands of US homes, and its still not completely patched.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-17T17:12:51+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
+  {
+   "title": "Hackers hide malware in Hugging Face AI models to gain remote access to victims' computers — experts warn users to 'check every pickle file you download from a third party before loading it'",
+   "url": "https://www.techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it",
+   "summary": "Pickles are bad for you, and you should probably avoid them. Go for safetensors instead, whenever it's an option.",
+   "source": "TechRadar",
+   "category": "Security",
+   "when": "2026-12-17T17:05:00+00:00",
+   "batch": "2026-12-17T17:15:43+00:00"
+  },
   {
    "title": "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive",
    "url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-08T22:00:00+00:00",
    "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
-   "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
-   "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-08T13:00:00+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "Build a 7-Grade Shadow Rating Model With Ordinal Logistic Regression",
-   "url": "https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/",
-   "summary": "When large corporates rarely default, model the S&P grade: Python code for out-of-time splits, LASSO, and Somers' D, with R equivalents.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-08T12:00:00+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "Apple MacBook ProLED XDR Review: It’s not about the Touch",
-   "url": "https://www.thehindu.com/sci-tech/technology/apple-macbook-proled-xdr-review-its-not-about-the-touch/article71780271.ece",
-   "summary": "With this laptop, Apple is courting colour-critical professionals, and possibly new-generation creators who largely edit videos at their fingertips, quite literally.",
-   "source": "The Hindu Tech",
-   "category": "Tech",
-   "when": "2026-12-09T02:34:01+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "Funny tech gifts for Christmas 2026 — weird and wacky tech on Amazon Australia to tickle your funny bone",
-   "url": "https://www.techradar.com/collection/seasonal-sales/funny-tech-gifts-for-christmas-2026-weird-and-wacky-tech-on-amazon-australia-to-tickle-your-funny-bone",
-   "summary": "Shopping for gifts can be a challenge, especially if you're looking for something specific like a tech-related gag/prank gift — I've managed to find these 15 gift ideas for the techie in your life that also loves a bit of a laugh.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-09T02:29:21+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "Will SpiceJet get a €3 billion lifeline? Women founders making digital spaces safer for women",
-   "url": "https://yourstory.com/2026/12/spicejet-to-get-3-billion-lifeline-women-founders-making-digital-spaces-safer",
-   "summary": "US-based Cow Group is eyeing a stake in SpiceJet with a €3 billion turnaround plan. Meanwhile, women founders are working to make the internet a safer and more inclusive space for women.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-09T02:00:00+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
-   "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
-   "summary": "D2C houseware and lunchbox brand Basil has raised ₹60 Cr ($6.5 Mn) in a Series A funding round led by.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-09T00:30:54+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "iOS 27 makes a great change to Apple Pay on iPhone",
-   "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/",
-   "summary": "Apple has redesigned the Apple Pay checkout flow in iOS 27 for apps and websites. The changes make it easier to switch between different payment cards and see key details about the order you’re placing.",
-   "source": "9to5Mac",
-   "category": "Gadgets",
-   "when": "2026-12-09T01:21:21+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
-   "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-   "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-   "source": "BBC Technology",
-   "category": "Security",
-   "when": "2026-12-09T02:45:21+00:00",
-   "batch": "2026-12-09T02:48:25+00:00"
-  },
-  {
-   "title": "Ceres, which is building silicon photonic chips that can deliver up to 100x greater energy efficiency than conventional chips for AI inference, raised $65M (Mike Wheatley/SiliconANGLE)",
-   "url": "https://www.techmeme.com/261208/p30",
-   "summary": "Mike Wheatley / SiliconANGLE : Ceres, which is building silicon photonic chips that can deliver up to 100x greater energy efficiency than conventional chips for AI inference, raised $65M — Computing artificial intelligence…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-08T16:55:06+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-   "source": "BBC Technology",
-   "category": "AI",
-   "when": "2026-12-08T16:51:37+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Migrating From Apache Kafka to KubeMQ With AI Assistance",
-   "url": "https://hackernoon.com/migrating-from-apache-kafka-to-kubemq-with-ai-assistance?source=rss",
-   "summary": "Let’s explore how AI-assisted migration can help organizations pursue infrastructure improvements they have long postponed - using Kafka migration as an example.",
-   "source": "Hacker Noon",
-   "category": "Data Engineering",
-   "when": "2026-12-08T04:48:38+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Third-Party Extension Repositories for DuckDB",
-   "url": "https://duckdb.org/2026/12/08/create-extension-repository.html",
-   "summary": "DuckDB 2.0 lets third parties publish custom extension repositories to provide signed extensions to DuckDB users. Users can register these repositories using CREATE EXTENSION REPOSITORY to install the extensions they provide.",
-   "source": "DuckDB",
-   "category": "Data Engineering",
-   "when": "2026-12-08T00:00:00+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
   }
  ]
 }

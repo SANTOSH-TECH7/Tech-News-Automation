@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.engadget.com/2318790/apple-adds-new-disk-controls-to-prevent-ai-agents-from-running-amok/",
-"t": "Apple adds new disk controls to prevent AI agents from running amok",
-"ts": "2026-11-17T10:19:03.620405+00:00"
-},
-{
-"u": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-"t": "Strengthening NATO and allied cyber defenses with AI",
-"ts": "2026-11-17T10:19:03.620405+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/talk-your-clinical-data-unlocking-aws-healthlake-opensharing-and-genie-one",
-"t": "Talk to your clinical data: unlocking AWS HealthLake with OpenSharing and Genie One",
-"ts": "2026-11-17T10:19:03.620405+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/introducing-enhanced-snapshots-for-amazon-managed-service-for-apache-flink/",
-"t": "Introducing enhanced snapshots for Amazon Managed Service for Apache Flink",
-"ts": "2026-11-17T10:19:03.620405+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/2026/11/collibra/5-things-that-break-when-ai-agents-start-acting-on-their-own",
-"t": "5 Things That Break When AI Agents Start Acting on Their Own",
-"ts": "2026-11-17T10:19:03.620405+00:00"
-},
-{
-"u": "https://www.theverge.com/transportation/1035025/united-airlines-outage-down-departures",
-"t": "United Airlines system outage disrupts departures just days after the big ground stop",
-"ts": "2026-11-17T10:19:03.620405+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/16/cyber-giant-infoblox-confirms-security-incident-after-hackers-access-company-information/",
-"t": "Cyber giant Infoblox confirms security incident after hackers access ‘company information’",
-"ts": "2026-11-17T10:19:03.620405+00:00"
-},
-{
-"u": "https://www.engadget.com/2318832/adam-mosseri-pretty-challenging-design-instagram-iphone-duo/",
-"t": "Adam Mosseri thinks it will be 'pretty challenging' to design Instagram for the iPhone Duo",
-"ts": "2026-11-17T10:19:03.620405+00:00"
-},
-{
 "u": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
 "t": "Model ML raises $250M to automate investment banking grunt work",
 "ts": "2026-11-17T19:40:23.435490+00:00"
@@ -3099,6 +3059,66 @@
 "u": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
 "t": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
 "ts": "2026-12-17T08:38:44.771983+00:00"
+},
+{
+"u": "https://www.techmeme.com/261217/p43",
+"t": "Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures and Salesforce (Will Maddox/Axios)",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/",
+"t": "Sketch co-founders launch Elyx, a free Mac app for designing with AI",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+"t": "Plan your Fabric governance architecture with policies (Preview)",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn",
+"t": "Databricks raises $4bn at a $236bn valuation as revenue passes $8bn",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
+"t": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://www.r-bloggers.com/2026/12/football-player-similarity-in-r-pca-and-clustering/",
+"t": "Football Player Similarity in R: PCA and Clustering",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://blog.python.org/2026/12/abi3t/",
+"t": "Stable ABI for Free-Threaded Builds",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter",
+"t": "FERC approves the gas pipeline for Oracle’s $165B New Mexico data centre",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+"t": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+"t": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/home/govees-security-flaw-exposed-location-of-thousands-of-homes-and-is-yet-to-be-patched/",
+"t": "A Govee security bug exposed 399,000 home coordinates, and the company’s fix isn’t finished yet",
+"ts": "2026-12-17T17:15:43.590200+00:00"
+},
+{
+"u": "https://www.techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it",
+"t": "Hackers hide malware in Hugging Face AI models to gain remote access to victims' computers — experts warn users to 'check every pickle file you download from a third party before loading it'",
+"ts": "2026-12-17T17:15:43.590200+00:00"
 }
 ]
 }
