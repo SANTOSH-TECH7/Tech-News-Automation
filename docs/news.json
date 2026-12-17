@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-16T22:14:58+00:00",
+ "updated": "2026-12-17T08:38:44+00:00",
  "stories": [
+  {
+   "title": "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive",
+   "url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive",
+   "summary": "GPT-6.3 Astra gives OpenAI a stronger position in coding and agentic AI, two areas where Anthropic has been competing aggressively.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-17T08:33:02+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "Google now lets you make its new Gemini agent the default experience",
+   "url": "https://www.androidauthority.com/google-gemini-agent-default-startup-setting-3747540/",
+   "summary": "Your ongoing conversation with the agent is now one tap closer.",
+   "source": "Android Authority",
+   "category": "AI",
+   "when": "2026-12-17T08:10:22+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+   "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+   "summary": "The cost of a stale audienceIn many teams, engagement data reaches the lakehouse.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-16T22:28:20+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "Data choice: Building a more open, competitive future | Blog | Fivetran",
+   "url": "https://wf.fivetran.com/blog/data-choice-building-a-more-open-competitive-future",
+   "summary": "Organizations deserve the freedom to innovate, compete, and better serve the people who depend on them.",
+   "source": "Fivetran",
+   "category": "Data Engineering",
+   "when": "2026-12-16T21:44:51+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "5 Practices to Build an AI-Native Team, From RACE Prompts to Governance",
+   "url": "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/",
+   "summary": "For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-16T14:00:00+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "Florida time zones; Florida, of course, is special",
+   "url": "https://www.r-bloggers.com/2026/12/florida-time-zones-florida-of-course-is-special/",
+   "summary": "We have time zones because the Earth rotates 360 degrees every 24 hours (about 15 degrees per hour), while sunlight illuminates only one side of the Earth at a time. To keep morning, noon, and night occurring at roughly.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-15T21:32:29+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "Mappls World beta goes live: How to access MapmyIndia's new 3D maps and navigation platform",
+   "url": "https://www.livemint.com/technology/apps/mappls-world-beta-goes-live-how-to-access-mapmyindias-new-3d-maps-and-navigation-platform-11797495698787.html",
+   "summary": "MapmyIndia has launched Mappls World, an invite-only 3D mapping and navigation platform featuring AI-powered route planning, turn-by-turn directions and customisable weather and lighting conditions.",
+   "source": "Livemint Tech",
+   "category": "Tech",
+   "when": "2026-12-17T08:27:19+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "Delft’s Quantum Logic raises €1.1M to cut the cables inside quantum fridges",
+   "url": "https://thenextweb.com/news/quantum-logic-1-1m-pre-seed-cryogenic-demultiplexer-delft",
+   "summary": "Delft startup Quantum Logic has raised €1.1M ($1.2M) in a pre-seed round to build cryogenic electronics for quantum computers.",
+   "source": "The Next Web",
+   "category": "Tech",
+   "when": "2026-12-17T08:00:51+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "Exclusive: Rio Innobev set to raise Rs 41 Cr at 2X valuation jump",
+   "url": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
+   "summary": "Rio Innobev, the company behind the RIO-branded beverages, is set to raise Rs 41.26 crore (approximately $4.5 million) from S.R. Foundation after a gap of over 1.5 years.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-17T08:19:59+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "India and EU seal historic FTA after nearly two decades",
+   "url": "https://yourstory.com/2026/12/india-and-eu-seal-historic-fta-after-nearly-two-decades",
+   "summary": "India and the EU have signed a $25 trillion trade pact after nearly 20 years of talks, opening new opportunities across exports, services, manufacturing and professional mobility.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-17T07:50:53+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "Link to Windows could get a more convenient, Bluetooth-first setup flow for Android",
+   "url": "https://www.androidauthority.com/microsoft-link-to-windows-bluetooth-first-setup-android-apk-teardown-3747555/",
+   "summary": "It could simplify things for people who dislike having to set up Bluetooth pairing separately.",
+   "source": "Android Authority",
+   "category": "Gadgets",
+   "when": "2026-12-17T08:36:25+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
+  {
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2026-12-17T08:01:26+00:00",
+   "batch": "2026-12-17T08:38:44+00:00"
+  },
   {
    "title": "Google backs down and lets schools turn AI off after $1 billion settlement",
    "url": "https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-08T00:00:00+00:00",
    "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
-   "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
-   "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-08T15:00:50+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Federated Learning for Generative AI, Explained",
-   "url": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
-   "summary": "How LoRA adapters, secure aggregation, and differential privacy let hospitals and banks fine-tune GenAI on data that never leaves their servers.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-08T14:00:00+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Meta brings Muse to Apple CarPlay, joining ChatGPT and Gemini in the battle for your dashboard",
-   "url": "https://www.digitaltrends.com/cars/meta-muse-apple-carplay-ai-assistant/",
-   "summary": "Meta's Muse has arrived on Apple CarPlay, joining ChatGPT and Gemini as AI companies compete for drivers' attention. However, Apple's restrictions still give Siri a practical advantage over its conversational rivals.",
-   "source": "Digital Trends",
-   "category": "BI & Analytics",
-   "when": "2026-12-08T10:12:43+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
-   "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
-   "summary": "In a corporate filing, the chip maker said it would miss a deadline to file a quarterly report because it had identified a series of “material weaknesses” within the company.",
-   "source": "New York Times Tech",
-   "category": "Tech",
-   "when": "2026-12-08T16:49:49+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Nothing launches $199 Ear (note) earbuds whose case doubles as a meeting recorder, with 300 free transcription minutes/month and paid tiers at $70 and $150/year (Igor Bonifacic/Engadget)",
-   "url": "https://www.techmeme.com/261208/p29",
-   "summary": "Igor Bonifacic / Engadget : Nothing launches $199 Ear (note) earbuds whose case doubles as a meeting recorder, with 300 free transcription minutes/month and paid tiers at $70 and $150/year — Nothing will also offer subscription…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-08T16:45:01+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO",
-   "url": "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/",
-   "summary": "Ahead of opening its IPO, fintech unicorn InCred Holdings has raised ₹445.2 Cr from anchor investors by allotting 3.43 Cr.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-08T15:49:28+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Why your AirPods sometimes charge unevenly",
-   "url": "https://www.engadget.com/2335573/why-airpods-charge-unevenly/",
-   "summary": "If your left and right AirPods never seem to show the same battery level, here's what usually causes the uneven charge and what you can do about it.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-08T16:45:00+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-08T16:41:24+00:00",
-   "batch": "2026-12-08T16:56:32+00:00"
-  },
-  {
-   "title": "Suno says it agrees \"with the spirit\" of YouTube's move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity (Ivan Mehta/TechCrunch)",
-   "url": "https://www.techmeme.com/261207/p67",
-   "summary": "Ivan Mehta / TechCrunch : Suno says it agrees “with the spirit” of YouTube's move to demonetize AI tracks and plans a “human-authored” badge for songs with “verifiable” human creativity — As music-streaming platforms take a hard…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-08T03:31:40+00:00",
-   "batch": "2026-12-08T03:40:12+00:00"
-  },
-  {
-   "title": "YourNest Ventures Backs Deeptech With New ₹1,500 Cr Fund IV",
-   "url": "https://analyticsindiamag.com/ai-news/yournest-ventures-backs-deep-tech-focus-with-new-1500-crore-fund-iv",
-   "summary": "The venture capital firm has named GroKalp H2CNT and Hylan Power One as its first investments, targeting companies at the seed to Pre-Series A stage.",
-   "source": "Analytics India",
-   "category": "AI",
-   "when": "2026-12-08T03:26:28+00:00",
-   "batch": "2026-12-08T03:40:12+00:00"
-  },
-  {
-   "title": "Simplify single sign-on to Amazon Redshift with trusted identity propagation for IAM federation",
-   "url": "https://aws.amazon.com/blogs/big-data/simplify-single-sign-on-to-amazon-redshift-with-trusted-identity-propagation-for-iam-federation/",
-   "summary": "Amazon Redshift now supports single sign-on through your existing IAM federation (Okta, Microsoft Entra ID, Ping) using trusted identity propagation.",
-   "source": "AWS Big Data",
-   "category": "Data Engineering",
-   "when": "2026-12-07T23:52:44+00:00",
-   "batch": "2026-12-08T03:40:12+00:00"
-  },
-  {
-   "title": "Kafka Beyond the Basics: Surviving Hot Partitions, Rebalance Storms, and Consumer Lag",
-   "url": "https://hackernoon.com/kafka-beyond-the-basics-surviving-hot-partitions-rebalance-storms-and-consumer-lag?source=rss",
-   "summary": "Over the past decade of operating distributed streaming systems, I have seen the same five production traps show up repeatedly.",
-   "source": "Hacker Noon",
-   "category": "Data Engineering",
-   "when": "2026-12-07T22:45:27+00:00",
-   "batch": "2026-12-08T03:40:12+00:00"
   }
  ]
 }
