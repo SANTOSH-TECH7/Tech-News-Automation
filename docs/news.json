@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-18T16:51:50+00:00",
+ "updated": "2026-12-18T21:14:18+00:00",
  "stories": [
+  {
+   "title": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel's Blog)",
+   "url": "https://www.techmeme.com/261218/p34",
+   "summary": "Hamel's Blog : A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 “Flawed”, and a new audit found issues in all five benchmarks it examined — Don't use somebody else's score to choose a model.",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-18T21:00:53+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "source": "TechCrunch AI",
+   "category": "AI",
+   "when": "2026-12-18T20:48:26+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+   "summary": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.",
+   "source": "Crunchbase News",
+   "category": "Data Engineering",
+   "when": "2026-12-18T20:53:14+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "Build vs. buy for AI: Choosing the right data foundation | Blog | Fivetran",
+   "url": "https://wf.fivetran.com/blog/build-vs-buy-for-ai-choosing-the-right-data-foundation",
+   "summary": "When faced with new innovations like GenAI, every company must avoid pitfalls that result in unscalable and unsustainable solutions.",
+   "source": "Fivetran",
+   "category": "Data Engineering",
+   "when": "2026-12-18T20:45:45+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "The Data Scientist Who Never Built a Model",
+   "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+   "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-18T15:00:00+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
+   "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
+   "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-18T13:00:00+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+   "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+   "source": "Ars Technica",
+   "category": "Tech",
+   "when": "2026-12-18T21:06:44+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "US stocks extend gains after one-day surge",
+   "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+   "summary": "Wall Street reverses early losses to add to Thursday’s big rally.",
+   "source": "Financial Times Tech",
+   "category": "Tech",
+   "when": "2026-12-18T21:06:15+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+   "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-18T19:29:10+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "How Will Indian Fintechs Make Money In 2027?",
+   "url": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/",
+   "summary": "For much of the past decade, India’s fintech industry was preoccupied with scale. The race was to acquire more customers,.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-18T13:55:00+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "Why you shouldn't trust every CAPTCHA you see",
+   "url": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
+   "summary": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-18T21:00:00+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
+  {
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-18T21:11:31+00:00",
+   "batch": "2026-12-18T21:14:18+00:00"
+  },
   {
    "title": "Google replaces Gemini 4 Hydrogen with Helium after five weeks",
    "url": "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-11T20:51:21+00:00",
    "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-   "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-   "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call.",
-   "source": "Netflix Tech",
-   "category": "Data Science",
-   "when": "2026-12-11T17:01:03+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
-   "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
-   "summary": "We tested how AI handles clear questions and ambiguous business requests.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-11T15:00:00+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "Tomb Raider: Legacy of Atlantis experience director confirms the reimagining won't have 'moral choices' and consequences 'based on how you play' — 'The entire story experience is a designed experience'",
-   "url": "https://www.techradar.com/gaming/tomb-raider-legacy-of-atlantis-experience-director-confirms-the-reimagining-wont-have-moral-choices-and-consequences-based-on-how-you-play-the-entire-story-experience-is-a-designed-experience",
-   "summary": "Tomb Raider: Legacy of Atlantis won't offer any branching paths or consequences based on the player's gameplay decisions, Flying Wild Hog has confirmed.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-12T04:00:00+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "Mosquitoes More Attracted To 'Less Responsible' People At Festivals",
-   "url": "https://science.slashdot.org/story/26/12/12/0157228/mosquitoes-more-attracted-to-less-responsible-people-at-festivals",
-   "summary": "An anonymous reader quotes a report from The Guardian: It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests.",
-   "source": "Slashdot",
-   "category": "Tech",
-   "when": "2026-12-12T03:30:00+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
-   "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/",
-   "summary": "Indian startup funding rebounded back sharply this week. Homegrown new-age tech ventures cumulatively raised $410.2 Mn between December 7 and.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-12T03:30:14+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "Nature, art, stories: the journey of studio Alaya Artistry",
-   "url": "https://yourstory.com/2026/12/nature-art-stories-studio-alaya-artistry-creativity-photography",
-   "summary": "In this photo essay, we feature the unique artworks of this Mumbai-based studio, the founder journey, and entrepreneurship tips.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-12T02:45:00+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "YouTube Music lyrics finally stop hogging your whole screen while a song plays",
-   "url": "https://www.digitaltrends.com/social-media/youtube-music-lyrics-may-finally-stop-hogging-your-whole-screen-while-a-song-plays/",
-   "summary": "YouTube Music now shows lyrics in a split-screen view on Android, keeping cover art and playback controls in sight. Here's how it works and who gets it.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-12T03:38:58+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "Woolworths Shelves Empty as Stores Feel Cyberattack Impact",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
-   "summary": "Woolworths Group Ltd. is facing shortfalls in its grocery supplies in some stores around Australia less than two weeks before Christmas, after cyberattacks over the last week disrupted operations.",
-   "source": "Bloomberg Tech",
-   "category": "Security",
-   "when": "2026-12-12T02:44:38+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "Unpatched critical vulnerabilities in orjson",
-   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-   "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.",
-   "source": "Simon Willison",
-   "category": "AI",
-   "when": "2026-12-11T08:30:19+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "Claude Duet is out of research preview and open to anyone on a paid plan in 150+ countries",
-   "url": "https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/",
-   "summary": "Claude Duet no longer has a waitlist, and after weeks of waiting, I finally have Anthropic's work agent on my iPhone.",
-   "source": "Digital Trends",
-   "category": "AI",
-   "when": "2026-12-11T08:22:51+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "Time travel for Apache Iceberg tables in Amazon Redshift",
-   "url": "https://aws.amazon.com/blogs/big-data/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
-   "summary": "Amazon Redshift now supports querying historical data in Apache Iceberg tables with the AS OF TIMESTAMP clause. This post explains how Iceberg time travel works in Amazon Redshift and walks through use cases including…",
-   "source": "AWS Big Data",
-   "category": "Data Engineering",
-   "when": "2026-12-11T00:21:09+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "Turn usage signals into answers with Computer, by DevRev, in Genie One",
-   "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
-   "summary": "From signal to story in Genie OneGenie One gives business teams plain-language answers from their governed data.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-10T23:00:00+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
   }
  ]
 }

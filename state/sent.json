@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-"t": "Why your fine-tuning job takes longer than the FLOPs say",
-"ts": "2026-11-18T19:15:38.880711+00:00"
-},
-{
-"u": "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition",
-"t": "What is Nvidia without AI’s sugar daddy in charge?",
-"ts": "2026-11-18T19:15:38.880711+00:00"
-},
-{
-"u": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bringing-trusted-Fabric-IQ-context-to-wherever-people-and-agents/ba-p/5423049",
-"t": "Bringing trusted Fabric IQ context to wherever people and agents work",
-"ts": "2026-11-18T19:15:38.880711+00:00"
-},
-{
-"u": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Data-Warehouse-at-Ignite-Built-for-AI-era-analytics/ba-p/5414274",
-"t": "Fabric Data Warehouse at Ignite: Built for AI-era analytics",
-"ts": "2026-11-18T19:15:38.880711+00:00"
-},
-{
-"u": "https://towardsdatascience.com/how-ai-agents-become-a-tool-for-attackers-and-how-to-stop-it/",
-"t": "How AI Agents Become a Tool for Attackers, and How to Stop It",
-"ts": "2026-11-18T19:15:38.880711+00:00"
-},
-{
-"u": "https://www.theverge.com/games/1036819/the-leaked-lenovo-legion-go-beam-could-be-the-affordable-handheld-we-need",
-"t": "The leaked Lenovo Legion Go Beam could be the affordable handheld we need",
-"ts": "2026-11-18T19:15:38.880711+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/18/david-ellison-says-hbo-will-air-critical-elon-musk-documentary-despite-1b-investment-in-skydance/",
-"t": "David Ellison says HBO will air critical Elon Musk documentary despite his $1B investment in Skydance",
-"ts": "2026-11-18T19:15:38.880711+00:00"
-},
-{
-"u": "https://www.engadget.com/2320852/you-cant-use-gta-6-cheats-until-you-beat-the-game/",
-"t": "You can't use GTA 6 cheats until you beat the game",
-"ts": "2026-11-18T19:15:38.880711+00:00"
-},
-{
 "u": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
 "t": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
 "ts": "2026-11-19T09:58:06.973612+00:00"
@@ -3219,6 +3179,66 @@
 "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
 "t": "We have never seen this many cyber-attacks. This is why they're happening",
 "ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://www.techmeme.com/261218/p34",
+"t": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel's Blog)",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+"t": "Anthropic wants to pace AI development. Wall Street is betting on acceleration",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+"t": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://wf.fivetran.com/blog/build-vs-buy-for-ai-choosing-the-right-data-foundation",
+"t": "Build vs. buy for AI: Choosing the right data foundation | Blog | Fivetran",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+"t": "The Data Scientist Who Never Built a Model",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
+"t": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+"t": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+"t": "US stocks extend gains after one-day surge",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+"t": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/",
+"t": "How Will Indian Fintechs Make Money In 2027?",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
+"t": "Why you shouldn't trust every CAPTCHA you see",
+"ts": "2026-12-18T21:14:18.096704+00:00"
+},
+{
+"u": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+"t": "FreshBooks takes accounting platform offline after security threat",
+"ts": "2026-12-18T21:14:18.096704+00:00"
 }
 ]
 }
