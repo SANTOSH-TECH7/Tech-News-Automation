@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://nicolasbouliane.com/blog/death-by-ai",
-"t": "AI is killing All About Berlin",
-"ts": "2026-11-18T09:50:31.021642+00:00"
-},
-{
-"u": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
-"t": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
-"ts": "2026-11-18T09:50:31.021642+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/how-we-raised-databricks-cluster-rate-limits-75",
-"t": "How we raised Databricks cluster rate limits by 7.5×",
-"ts": "2026-11-18T09:50:31.021642+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/how-to-calibrate-your-classifiers-probabilities-in-scikit-learn",
-"t": "How to Calibrate Your Classifier’s Probabilities in Scikit-learn",
-"ts": "2026-11-18T09:50:31.021642+00:00"
-},
-{
-"u": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-at-Ignite-Building-on-the-momentum/ba-p/5422974",
-"t": "Power BI at Ignite: Building on the momentum",
-"ts": "2026-11-18T09:50:31.021642+00:00"
-},
-{
-"u": "https://reddit.com/r/recruitinghell/comments/1xyr6ml/interviewed_at_a_yc_startup_spent_30_hours/",
-"t": "Interviewed at a YC startup, found out they used my LinkedIn without permission",
-"ts": "2026-11-18T09:50:31.021642+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
-"t": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future deals in doubt",
-"ts": "2026-11-18T09:50:31.021642+00:00"
-},
-{
-"u": "https://www.engadget.com/2320221/palmer-luckeys-slab-seastead-is-way-cooler-than-a-floating-data-center/",
-"t": "Palmer Luckey says his SLAB seastead is 'way cooler' than a floating data center",
-"ts": "2026-11-18T09:50:31.021642+00:00"
-},
-{
 "u": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
 "t": "Why your fine-tuning job takes longer than the FLOPs say",
 "ts": "2026-11-18T19:15:38.880711+00:00"
@@ -3199,6 +3159,66 @@
 "u": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
 "t": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
 "ts": "2026-12-18T08:31:26.675651+00:00"
+},
+{
+"u": "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google",
+"t": "Google replaces Gemini 4 Hydrogen with Helium after five weeks",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing",
+"t": "OpenAI’s GPT-Live-1.2 lets ChatGPT see through your camera as it talks",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://clickhouse.com/blog/202612-newsletter",
+"t": "December 2026 Newsletter",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
+"t": "On-premises data gateway December 2026 release",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
+"t": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+"t": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://www.techmeme.com/261218/p21",
+"t": "Bain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February (Bloomberg)",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
+"t": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
+"t": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/",
+"t": "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/cars/your-car-touchscreens-font-can-distract-you-while-driving-and-thats-a-problem/",
+"t": "Your car touchscreen’s font can distract you while driving—and that’s a problem",
+"ts": "2026-12-18T16:51:50.496946+00:00"
+},
+{
+"u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+"t": "We have never seen this many cyber-attacks. This is why they're happening",
+"ts": "2026-12-18T16:51:50.496946+00:00"
 }
 ]
 }

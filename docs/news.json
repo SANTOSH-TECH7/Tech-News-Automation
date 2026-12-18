@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-18T08:31:26+00:00",
+ "updated": "2026-12-18T16:51:50+00:00",
  "stories": [
+  {
+   "title": "Google replaces Gemini 4 Hydrogen with Helium after five weeks",
+   "url": "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google",
+   "summary": "Google has released Gemini Helium, a fast, low-cost model that replaces Gemini 4 Hydrogen barely five weeks after Hydrogen launched. Koray Kavukcuoglu, chief AI architect at Google, announced the model in a blog post on Friday.",
+   "source": "The Next Web",
+   "category": "AI",
+   "when": "2026-12-18T16:40:35+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "OpenAI’s GPT-Live-1.2 lets ChatGPT see through your camera as it talks",
+   "url": "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing",
+   "summary": "OpenAI has released GPT-Live-1.2, a voice model that can watch a live video feed while it listens and talks. In ChatGPT, that means users can point their phone camera at something, or share their phone screen, and keep a normal…",
+   "source": "The Next Web",
+   "category": "AI",
+   "when": "2026-12-18T16:34:57+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "December 2026 Newsletter",
+   "url": "https://clickhouse.com/blog/202612-newsletter",
+   "summary": "We’re almost at the end of 2026, but before we head into the holiday season, there’s plenty happening in the ClickHouse community to catch up on.",
+   "source": "ClickHouse",
+   "category": "Data Engineering",
+   "when": "2026-12-18T16:28:12+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "On-premises data gateway December 2026 release",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
+   "summary": "The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services.",
+   "source": "Microsoft Fabric",
+   "category": "Data Engineering",
+   "when": "2026-12-18T15:00:00+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+   "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
+   "summary": "How attackers copy models via distillation or tamper with data, weights, and knowledge bases, and why visibility, limited trust, and governance help.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-18T14:00:00+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+   "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+   "summary": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-18T12:00:00+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "Bain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February (Bloomberg)",
+   "url": "https://www.techmeme.com/261218/p21",
+   "summary": "Bloomberg : Bain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February — Bain Capital-owned Bridge Data Centres is terminating…",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-18T16:45:02+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
+   "url": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
+   "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
+   "source": "ZDNET",
+   "category": "Tech",
+   "when": "2026-12-18T16:33:50+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
+   "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
+   "summary": "The third week of December saw a total fundraise of $368 million from 30 deals, with investor bets across consumer brands, healthtech, defencetech, spacetech and hardware.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-18T15:44:24+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
+   "url": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/",
+   "summary": "Sachin Bansal’s Navi filed its draft IPO papers with SEBI last week. That’s a headline we first saw in 2022.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-18T14:35:10+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "Your car touchscreen’s font can distract you while driving—and that’s a problem",
+   "url": "https://www.digitaltrends.com/cars/your-car-touchscreens-font-can-distract-you-while-driving-and-thats-a-problem/",
+   "summary": "In-car navigations have changed but what you read on them can impact your driving.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-18T16:46:29+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
+  {
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "source": "BBC Technology",
+   "category": "Security",
+   "when": "2026-12-18T16:25:48+00:00",
+   "batch": "2026-12-18T16:51:50+00:00"
+  },
   {
    "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
    "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-10T23:00:00+00:00",
    "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "7 Real-Time AI Models for Natural Voice Conversations",
-   "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
-   "summary": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-10T13:00:00+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
-   "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
-   "summary": "Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-10T12:00:00+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "Agentic Analytics Launcher from Power BI Desktop with VS Code",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Agentic-Analytics-Launcher-from-Power-BI-Desktop-with-VS-Code/ba-p/5438369",
-   "summary": "In August, we introduced VS Code integration for Power BI Desktop . Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop.",
-   "source": "Power BI Blog",
-   "category": "BI & Analytics",
-   "when": "2026-12-10T22:00:00+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "At ‘Stupid Idiot University,’ an academic turned a mouse upside down and then complained",
-   "url": "https://www.theregister.com/personal-tech/2026/12/11/at-stupid-idiot-university-an-academic-turned-a-mouse-upside-down-and-then-complained/5315786",
-   "summary": "They ran CD-ROMs backwards, too.",
-   "source": "The Register",
-   "category": "Tech",
-   "when": "2026-12-11T08:30:00+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "BlackRock's Li Says Bonds Are 'Super Exciting'",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/blackrock-s-li-says-bonds-are-super-exciting-video",
-   "summary": "Wei Li, global chief investment strategist at BlackRock, says bonds offer \"attractive income\" at the moment. \"In this environment where growth can be impacted by slower buildout pace, actually, bonds can be a bit of a hedge in…",
-   "source": "Bloomberg Tech",
-   "category": "Tech",
-   "when": "2026-12-11T08:29:28+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "Panchayat maker TVF’s consolidated profit rises 40% in FY26",
-   "url": "https://yourstory.com/2026/12/panchayat-maker-tvfs-consolidated-profit-rises-40-fy26",
-   "summary": "Production services revenue jumped to Rs 38.17 crore, helping lift group profit to Rs 18.28 crore. At the parent company, weaker licensing and brand integration revenue weighed on earnings.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-11T08:19:51+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "Legolas is finally getting his own solo video game, and the Tomb Raider devs are behind it",
-   "url": "https://www.digitaltrends.com/gaming/legolas-is-finally-getting-his-own-solo-video-game-and-the-tomb-raider-devs-are-behind-it/",
-   "summary": "A solo action game for The Lord of the Rings’ deadliest heroes was long overdue, and the wait came to an end with the new announcement from Crystal Dynamics and Middle-earth Enterprises at The Game Awards 2026.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-11T08:35:23+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-11T08:23:15+00:00",
-   "batch": "2026-12-11T08:36:13+00:00"
-  },
-  {
-   "title": "Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage (Aisha Malik/TechCrunch)",
-   "url": "https://www.techmeme.com/261210/p34",
-   "summary": "Aisha Malik / TechCrunch : Meta launches a $4.99/month Plus subscription for video editing app Edits, with 200GB of storage and higher AI usage, and a free Cloud tier with 10GB of storage — Meta is launching a paid subscription…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-10T16:50:02+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "Stocks Fall on AI Financing Jitters, Threat of More Fed Rate Hikes",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
-   "summary": "Peter Tchir of Academy Securities joins Bloomberg Surveillance to discuss renewed AI financing concerns and the Federal Reserve outlook for 2027. (Source: Bloomberg).",
-   "source": "Bloomberg Tech",
-   "category": "AI",
-   "when": "2026-12-10T16:47:24+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "A decade of Amazon Redshift at Flutter UKI",
-   "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
-   "summary": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against…",
-   "source": "AWS Big Data",
-   "category": "Data Engineering",
-   "when": "2026-12-10T16:53:43+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "Fractal Design Torrent 2 mid-tower case review: Larger fans, rear-connect support, and high airflow for air cooling",
-   "url": "https://www.tomshardware.com/pc-components/pc-cases/fractal-design-torrent-2-mid-tower-case-review",
-   "summary": "The Fractal Torrent 2 mid-tower builds on its air-cooling strengths, with larger pre-installed 200mm front fans and integrated airflow guides, making it an excellent option for air-cooled builds.",
-   "source": "Tom's Hardware",
-   "category": "Data Engineering",
-   "when": "2026-12-10T16:30:13+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
   }
  ]
 }
