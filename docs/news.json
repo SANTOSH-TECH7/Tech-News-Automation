@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-17T21:23:31+00:00",
+ "updated": "2026-12-18T08:31:26+00:00",
  "stories": [
+  {
+   "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
+   "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
+   "summary": "Truecaller has entered into an agreement to acquire 100% of the shares in TaskGenie, an India-based AI startup that develops the AI-powered call assistant application hiRobin.",
+   "source": "Entrackr",
+   "category": "AI",
+   "when": "2026-12-18T08:31:14+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+   "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+   "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.",
+   "source": "MarkTechPost",
+   "category": "AI",
+   "when": "2026-12-18T08:24:50+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+   "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+   "summary": "We're excited to announce the general availability of Search Optimization. It speeds.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-18T05:30:30+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
+   "url": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
+   "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out.",
+   "source": "Data Engineering Weekly",
+   "category": "Data Engineering",
+   "when": "2026-12-18T01:38:26+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "Why Untrained Neural Networks Favor One Class Even on Balanced Data",
+   "url": "https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/",
+   "summary": "ReLU, max pooling, and norm placement set how biased a fresh model is, and the edge-of-chaos initializations that train best sit inside biased phases.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-17T12:00:00+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "rOpenSci News Digest, December 2026",
+   "url": "https://www.r-bloggers.com/2026/12/ropensci-news-digest-december-2026/",
+   "summary": "Dear rOpenSci friends, it’s time for our monthly news roundup! You can read this post on our blog. Now let’s dive into the activity at and around rOpenSci! rOpenSci HQ Welcome Mauro!",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-17T00:00:00+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
+   "url": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864",
+   "summary": "Support chap missed team drinks and made sure the client got a dose of humbug.",
+   "source": "The Register",
+   "category": "Tech",
+   "when": "2026-12-18T08:30:00+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "Samsung Galaxy S27 Ultra may have bigger camera bump than S27 Pro, leaked CAD renders reveal",
+   "url": "https://www.livemint.com/technology/gadgets/samsung-galaxy-s27-ultra-may-have-bigger-camera-bump-than-s27-pro-leaked-cad-renders-reveal-11797580579751.html",
+   "summary": "Samsung Galaxy S27 Ultra's camera bump could measure 4.56mm, making it slightly thicker than the rumoured Galaxy S27 Pro, according to leaked CAD renders shared by tipster Ice Universe.",
+   "source": "Livemint Tech",
+   "category": "Tech",
+   "when": "2026-12-18T08:26:54+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru",
+   "url": "https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/",
+   "summary": "VC firm Playbook Partners is investing over ₹100 Cr in Times Cricket LLP, the investment vehicle through which the Times.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-18T08:08:49+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "Purplle nears Rs 2,000 Cr revenue threshold in FY26; losses widen 41%",
+   "url": "https://entrackr.com/fintrackr/purplle-nears-rs-2000-cr-revenue-threshold-in-fy26-losses-widen-41-12921139",
+   "summary": "India’s beauty and personal care market has seen a shift towards online shopping, with platforms such as Nykaa and Purplle expanding their presence through wider brand selections, exclusive beauty labels and offline distribution.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-18T07:58:52+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "Galaxy S27 Pro’s newest leak could leave the standard S27 feeling dated before launch",
+   "url": "https://www.digitaltrends.com/phones/galaxy-s27-pros-newest-leak-could-leave-the-standard-s27-feeling-dated-before-launch/",
+   "summary": "Production CAD files suggest the Galaxy S27 Pro will have a 6.48-inch screen, sold as 6.5 inches, and a body sized between the Galaxy S27 and S27+.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-18T08:15:09+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
+  {
+   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords?",
+   "source": "Guardian Tech",
+   "category": "Security",
+   "when": "2026-12-18T08:22:11+00:00",
+   "batch": "2026-12-18T08:31:26+00:00"
+  },
   {
    "title": "AI Bond Boom May Hit Peak Next Year, Says Morgan Stanley",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/ai-bond-boom-may-hit-peak-next-year-says-morgan-stanley",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-10T16:30:13+00:00",
    "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-   "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
-   "summary": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-10T15:00:00+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More",
-   "url": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
-   "summary": "Using Sentinel-2, four Landsat satellites, and MNDWI, a 36-year count finds about 150 hectares built on water, more than half of it the Coastal Road.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-10T14:00:00+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "After 25 Years and 100,000 Orbits, NASA’s Mars Odyssey Has Finally Gone Quiet",
-   "url": "https://gizmodo.com/after-25-years-and-100000-orbits-nasas-mars-odyssey-has-finally-gone-quiet-2000851359",
-   "summary": "The spacecraft set the record for the longest active mission in orbit around a planet other than Earth.",
-   "source": "Gizmodo",
-   "category": "Tech",
-   "when": "2026-12-10T16:55:20+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "Post-quantum MLS",
-   "url": "https://blog.phoenixrd.com/post-quantum-mls/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-10T16:48:06+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO",
-   "url": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916",
-   "summary": "Consumer appliances maker Atomberg Technologies has raised Rs 596.41 crore from anchor investors ahead of its initial public offering (IPO), according to an exchange filing.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-10T16:45:02+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "LIC, GIC and Khazanah lead OYO parent PRISM’s Rs 1,507 Cr IPO anchor book",
-   "url": "https://entrackr.com/news/lic-gic-and-khazanah-lead-oyo-parent-prisms-rs-1507-cr-ipo-anchor-book-12896881",
-   "summary": "OYO parent PRISM (formerly Oravel Stays) has raised Rs 1,507 crore from anchor investors ahead of its initial public offering (IPO), with Singapore’s GIC, Malaysia’s Khazanah and India’s Life Insurance Corporation (LIC) as the…",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-10T16:28:34+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "CarPlay gets better in iOS 27.3 with convenient new upgrade",
-   "url": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade/",
-   "summary": "CarPlay in iOS 27.3 benefits from a big expansion of Siri’s capabilities for popular Apple apps, here’s what’s new. more.",
-   "source": "9to5Mac",
-   "category": "Gadgets",
-   "when": "2026-12-10T16:56:31+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "NemesIIS exploitation surges as attackers target vulnerable IIS systems",
-   "url": "https://www.techradar.com/pro/security/nemesiis-exploitation-surges-as-attackers-target-vulnerable-iis-systems",
-   "summary": "NemesIIS exploitation surges as hackers target more than 2,200 servers running Microsoft's IIS software, stealing credentials and deploying malicious software.",
-   "source": "TechRadar",
-   "category": "Security",
-   "when": "2026-12-10T16:45:45+00:00",
-   "batch": "2026-12-10T17:00:04+00:00"
-  },
-  {
-   "title": "ECB reviews banks readiness for AI, quantum-era encryption risks",
-   "url": "https://www.livemint.com/technology/ecb-reviews-banks-readiness-for-ai-quantum-era-encryption-risks-11796842870906.html",
-   "summary": "ECB-BANKS-CYBERSECURITY:ECB reviews banks' readiness for AI, quantum-era encryption ris.",
-   "source": "Livemint Tech",
-   "category": "AI",
-   "when": "2026-12-09T19:01:10+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "summary": "Anthropic is also releasing a curated page of public artifacts.",
-   "source": "TechCrunch",
-   "category": "AI",
-   "when": "2026-12-09T19:00:00+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763",
-   "summary": "Data agents in Microsoft Fabric let people ask questions about their data in plain language. Behind every answer, the agent has to turn that question into the right SQL or DAX query.",
-   "source": "Microsoft Fabric",
-   "category": "Data Engineering",
-   "when": "2026-12-09T18:01:08+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
-  },
-  {
-   "title": "What’s new in the ClickHouse Grafana plugin 4.25",
-   "url": "https://clickhouse.com/blog/clickhouse-grafana-plugin-4-25",
-   "summary": "ClickHouse Grafana plugin v4.25 adds an OpenTelemetry metrics browser, JSON and Map log-field exploration, and smarter SQL completion and formatting.",
-   "source": "ClickHouse",
-   "category": "Data Engineering",
-   "when": "2026-12-09T17:35:26+00:00",
-   "batch": "2026-12-09T19:09:58+00:00"
   }
  ]
 }
