@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-18T21:14:18+00:00",
+ "updated": "2026-12-19T08:10:58+00:00",
  "stories": [
+  {
+   "title": "Indeed: US and UK software jobs mentioning agentic AI rose from 5% in January to 12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
+   "url": "https://www.techmeme.com/261219/p7",
+   "summary": "Clara Murray / Financial Times : Indeed: US and UK software jobs mentioning agentic AI rose from 5% in January to 12.5% in November; such roles often offer higher salaries across industries — Coders capable of using AI agents can…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-19T07:20:00+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "Higher-income households account for 46% of AI spending, while lower- and middle-income users catch up: Report",
+   "url": "https://www.livemint.com/technology/higherincome-households-account-for-46-of-ai-spending-while-lower-and-middle-income-users-catch-up-report-11797664682574.html",
+   "summary": "Higher-income households account for the largest share of consumer spending on artificial intelligence, while middle- and lower-income groups record faster growth rates from smaller bases, according to a new report by venture…",
+   "source": "Livemint Tech",
+   "category": "AI",
+   "when": "2026-12-19T07:18:02+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "Introducing Lightning Tables: Just Ask the Stream",
+   "url": "https://www.confluent.io/blog/introducing-lightning-tables/",
+   "summary": "Discover Lightning Tables, a managed serving layer that turns Kafka topics into read-only tables with new data queryable in 100 ms, powering real-time AI agents and apps without a second serving database.",
+   "source": "Confluent",
+   "category": "Data Engineering",
+   "when": "2026-12-18T23:38:31+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "Unstructured data is your killer AI feature. Here's why it belongs in your DAG",
+   "url": "https://www.getdbt.com/blog/unstructured-data-ai-dag",
+   "summary": "Call transcripts, tickets, and docs hold the context AI agents need most. Here's how to model unstructured data in dbt.",
+   "source": "dbt Labs",
+   "category": "Data Engineering",
+   "when": "2026-12-18T23:33:00+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "Grok Bot just landed on CarPlay to handle your work chores from the dashboard",
+   "url": "https://www.digitaltrends.com/cars/grok-bot-on-carplay-lets-you-call-your-ai-agent-without-grabbing-your-phone/",
+   "summary": "Grok Bot now works with Apple CarPlay, letting drivers call an AI agent to handle tasks like moving a meeting, and it could reach HomeView too.",
+   "source": "Digital Trends",
+   "category": "BI & Analytics",
+   "when": "2026-12-19T06:54:39+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
+   "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+   "summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India.",
+   "source": "The Hindu Tech",
+   "category": "Tech",
+   "when": "2026-12-19T07:42:22+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "A profile of CoreWeave, which pays $850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)",
+   "url": "https://www.techmeme.com/261219/p8",
+   "summary": "Rob Copeland / New York Times : A profile of CoreWeave, which pays $850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue — A few hours after he officially became a…",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-19T07:35:02+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "Funding and acquisitions in Indian startups this week [Dec 14- Dec 19",
+   "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
+   "summary": "This week, 28 Indian startups raised a total of $340 million across eight growth-stage, 17 early-stage and three undisclosed funding rounds.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-19T07:26:03+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "Entrackr concludes third edition of The Spur D2C mixer in Gurugram",
+   "url": "https://entrackr.com/event/entrackr-concludes-third-edition-of-the-spur-d2c-mixer-in-gurugram-12927506",
+   "summary": "Entrackr concluded the third edition of its D2C community initiative, The Spur, in Gurugram on December 17. The event brought together over 45 D2C founders, builders and investors for an evening of informal conversations.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-19T07:07:23+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "Deal: you can get the Galaxy S26 with a £310 discount and £150 cashback",
+   "url": "https://www.gsmarena.com/deal_you_can_get_the_galaxy_s26_with_a_310_discount_and_150_cashback-news-75979.php",
+   "summary": "Earlier this month, we posted about a cashback deal from Samsung UK. That is still live, but not for long – the deal ends on December 22 (Tuesday). You can.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-19T07:08:02+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "Redmi Note 18 Pro Max has its battery capacity officially confirmed",
+   "url": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php",
+   "summary": "The Redmi Note 18 series is going to be announced in China on December 22, and ahead of that the brand has already revealed that there will be a Pro Max model in the lineup.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-19T04:21:01+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
+  {
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2026-12-19T07:23:54+00:00",
+   "batch": "2026-12-19T08:10:58+00:00"
+  },
   {
    "title": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel's Blog)",
    "url": "https://www.techmeme.com/261218/p34",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-11T16:00:00+00:00",
    "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
-   "url": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
-   "summary": "I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-12T13:00:00+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
-   "url": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/",
-   "summary": "Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-12T13:00:00+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more (Bloomberg)",
-   "url": "https://www.techmeme.com/261212/p18",
-   "summary": "Bloomberg : A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more — Facing old age alone, people are dressing, cuddling and…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-12T20:26:06+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "What are the Odds Jensen Huang Leaves Nvidia?",
-   "url": "https://yro.slashdot.org/story/26/12/12/206203/what-are-the-odds-jensen-huang-leaves-nvidia",
-   "summary": "The departure of Jensen Huang from Nvidia — or of Howard Lutnick from the U.S. Commerce Department — \"or both is becoming an increasingly plausible outcome,\" according to financial analysts at Evercore ISI analysts.",
-   "source": "Slashdot",
-   "category": "Tech",
-   "when": "2026-12-12T20:07:00+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-   "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-   "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-12T20:00:00+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
-   "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
-   "summary": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-12T19:30:01+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "What is considered a midrange graphics card?",
-   "url": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
-   "summary": "Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-12T20:45:00+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "How do cybercriminals send spam emails from your own email address?",
-   "url": "https://www.engadget.com/2338026/how-spam-emails-come-from-own-email-address/",
-   "summary": "Got an email from your own address claiming you were hacked? Don't panic - here's how spoofing works and how to check if your account is safe.",
-   "source": "Engadget",
-   "category": "Security",
-   "when": "2026-12-12T19:30:00+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "OpenAI will not reveal hardware device in 2026 as planned: Fortune",
-   "url": "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms",
-   "summary": "OpenAI will not reveal what its consumer hardware device is until 2027, rather than provide a first look in 2026 as initially planned, Fortune reported on Friday. OpenAI did not immediately respond to a Reuters request for comment.",
-   "source": "ET Tech",
-   "category": "AI",
-   "when": "2026-12-12T02:33:14+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "TCS Unveils Agentic AI Tool for US Health Insurers",
-   "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
-   "summary": "The AWS-based demonstrator draws on government health plan data and market signals to help insurers assess rival products and prepare bids.",
-   "source": "Analytics India",
-   "category": "AI",
-   "when": "2026-12-12T02:16:30+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "How Traackr built AI-native creator marketing on Databricks",
-   "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
-   "summary": "Creator marketing has become one of the most data-intensive channels a brand runs.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-11T21:00:00+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
-  },
-  {
-   "title": "Performant, low-cost trillion-vector search on Amazon OpenSearch Service",
-   "url": "https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/",
-   "summary": "Amazon OpenSearch Service now stores and searches trillion-scale vectors in a single domain, with p90 latency under 25 ms and recall above 90%.",
-   "source": "AWS Big Data",
-   "category": "Data Engineering",
-   "when": "2026-12-11T20:51:21+00:00",
-   "batch": "2026-12-12T04:22:23+00:00"
   }
  ]
 }
