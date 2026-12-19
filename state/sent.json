@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-"t": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-"ts": "2026-11-19T09:58:06.973612+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-"t": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’",
-"ts": "2026-11-19T09:58:06.973612+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/databricks-wins-team-award-ai-capital-markets-0",
-"t": "Databricks Wins A-Team Award for AI in Capital Markets",
-"ts": "2026-11-19T09:58:06.973612+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/introducing-automatic-version-upgrades-for-aws-glue-jobs/",
-"t": "Introducing automatic version upgrades for AWS Glue jobs",
-"ts": "2026-11-19T09:58:06.973612+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/introducing-gemini-decision-1-a-model-that-picks-answers-instead-of-writing-them",
-"t": "Introducing Gemini Decision 1: A Model That Picks Answers Instead of Writing Them",
-"ts": "2026-11-19T09:58:06.973612+00:00"
-},
-{
-"u": "https://www.theverge.com/tech/1037448/elon-musk-ukraine-starlink-starshield-nyt-dealbook",
-"t": "Elon Musk tries to explain what’s going on with Ukraine and Starlink",
-"ts": "2026-11-19T09:58:06.973612+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/18/palmer-luckey-doesnt-deny-that-hes-a-prepper/",
-"t": "Palmer Luckey doesn’t deny that he’s a prepper",
-"ts": "2026-11-19T09:58:06.973612+00:00"
-},
-{
-"u": "https://www.engadget.com/2321312/waymo-pauses-service-in-san-francisco-after-robotaxis-get-stuck-on-flooded-streets/",
-"t": "Waymo pauses service in San Francisco after robotaxis get stuck on flooded streets",
-"ts": "2026-11-19T09:58:06.973612+00:00"
-},
-{
 "u": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
 "t": "Anthropic’s IPO could deliver $156 billion to charity",
 "ts": "2026-11-19T19:23:16.625545+00:00"
@@ -3299,6 +3259,66 @@
 "u": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
 "t": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
 "ts": "2026-12-19T08:10:58.485728+00:00"
+},
+{
+"u": "https://www.infoq.com/news/2026/12/openai-software-factory/",
+"t": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+"t": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+"t": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+"t": "Using Lakebase to make Lakebase more reliable",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+"t": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
+"t": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://www.techradar.com/gaming/i-played-gta-6-in-a-luxury-dolby-atmos-listening-room-heres-why-spatial-audio-is-worth-investing-in-for-gamers",
+"t": "I played GTA 6 in a luxury Dolby Atmos listening room — here's why Spatial Audio is worth investing in for gamers",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://www.techmeme.com/261219/p10",
+"t": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up 3x YoY; North Korea-linked attackers are suspected of stealing $8B (Chainalysis)",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://yourstory.com/2026/12/physicswallah-acquires-30-stake-in-college-vidya",
+"t": "Physicswallah acquires 30% stake in College Vidya",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://yourstory.com/2026/12/jaigarh-heritage-festival-creativity-photography",
+"t": "Treasures in traditions: Jaigarh Heritage Festival kicks off its third edition",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/",
+"t": "5 family-friendly Apple TV features you should know about",
+"ts": "2026-12-19T14:24:03.604788+00:00"
+},
+{
+"u": "https://www.livemint.com/technology/bank-of-maharashtra-reports-cybersecurity-incident-says-preliminary-findings-show-no-major-impact-on-operations-11797681334381.html",
+"t": "Bank of Maharashtra reports cybersecurity incident, says preliminary findings show no major impact on operations",
+"ts": "2026-12-19T14:24:03.604788+00:00"
 }
 ]
 }

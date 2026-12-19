@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-19T08:10:58+00:00",
+ "updated": "2026-12-19T14:24:03+00:00",
  "stories": [
+  {
+   "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+   "url": "https://www.infoq.com/news/2026/12/openai-software-factory/",
+   "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing.",
+   "source": "InfoQ",
+   "category": "AI",
+   "when": "2026-12-19T14:17:00+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated…",
+   "source": "Guardian Tech",
+   "category": "AI",
+   "when": "2026-12-19T14:00:38+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+   "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+   "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build…",
+   "source": "Google Cloud Data",
+   "category": "Data Engineering",
+   "when": "2026-12-18T17:00:00+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "Using Lakebase to make Lakebase more reliable",
+   "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+   "summary": "Increasingly, code is written by factories of agents that run autonomously. When.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-18T14:21:30+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+   "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+   "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-19T13:00:00+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
+   "url": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
+   "summary": "On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-19T13:00:00+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "I played GTA 6 in a luxury Dolby Atmos listening room — here's why Spatial Audio is worth investing in for gamers",
+   "url": "https://www.techradar.com/gaming/i-played-gta-6-in-a-luxury-dolby-atmos-listening-room-heres-why-spatial-audio-is-worth-investing-in-for-gamers",
+   "summary": "After a lifetime of gaming in stereo, I experienced GTA VI in spatial audio – and trust me, I’m never going back.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-19T14:00:00+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up 3x YoY; North Korea-linked attackers are suspected of stealing $8B (Chainalysis)",
+   "url": "https://www.techmeme.com/261219/p10",
+   "summary": "Chainalysis : Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up 3x YoY; North Korea-linked attackers are suspected of stealing $8B — Summary — Crypto theft hit a record $10 billion in 2026.",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-19T13:35:02+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "Physicswallah acquires 30% stake in College Vidya",
+   "url": "https://yourstory.com/2026/12/physicswallah-acquires-30-stake-in-college-vidya",
+   "summary": "Physicswallah plans to buy a further 40% in four tranches from FY2028-29 to FY2031-32, priced at an agreed multiple of the previous year’s EBITDA.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-19T12:57:51+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "Treasures in traditions: Jaigarh Heritage Festival kicks off its third edition",
+   "url": "https://yourstory.com/2026/12/jaigarh-heritage-festival-creativity-photography",
+   "summary": "In this photo essay series, we feature highlights from the Jaigarh Heritage Festival in Jaipur, along with artist insights.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-19T11:02:35+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "5 family-friendly Apple TV features you should know about",
+   "url": "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/",
+   "summary": "Make video calls from your sofa, have a karaoke session, play games and more.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-19T14:00:00+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
+  {
+   "title": "Bank of Maharashtra reports cybersecurity incident, says preliminary findings show no major impact on operations",
+   "url": "https://www.livemint.com/technology/bank-of-maharashtra-reports-cybersecurity-incident-says-preliminary-findings-show-no-major-impact-on-operations-11797681334381.html",
+   "summary": "Bank of Maharashtra has reported a cybersecurity incident to BSE and NSE. The lender says preliminary findings suggest no material impact on its operations or business continuity.",
+   "source": "Livemint Tech",
+   "category": "Security",
+   "when": "2026-12-19T12:02:32+00:00",
+   "batch": "2026-12-19T14:24:03+00:00"
+  },
   {
    "title": "Indeed: US and UK software jobs mentioning agentic AI rose from 5% in January to 12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
    "url": "https://www.techmeme.com/261219/p7",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-13T05:19:24+00:00",
    "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
-   "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
-   "summary": "Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-13T15:00:00+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "Bipartite matching by @ellis2013nz",
-   "url": "https://www.r-bloggers.com/2026/12/bipartite-matching-by-ellis2013nz/",
-   "summary": "My partner was working on a project for her family that would involve each of 10 people being assigned a colour out of 30 possible colours.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-12T13:00:00+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "Boox’s Picco takes the tiny e-reader crown",
-   "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-   "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper.",
-   "source": "The Verge",
-   "category": "Tech",
-   "when": "2026-12-13T16:08:41+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "Samsung Music Studio 7 review: a spacious Dolby Atmos wireless speaker with incredible connectivity",
-   "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/samsung-music-studio-7-review",
-   "summary": "The Music Studio 7 is Samsung’s most uncompromising wireless speaker yet — and we can’t get enough of it. Literally.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-13T16:00:00+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "PRISM’s Ritesh Agarwal On Building A Global Brand, IPO Timing & More",
-   "url": "https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/",
-   "summary": "After two attempts, OYO parent PRISM is finally on its way to Dalal Street. Its ₹3,350 Cr IPO, which opened.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-13T13:30:31+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025",
-   "url": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/",
-   "summary": "India’s startup IPO market was poised to gather significant momentum this year, building on the pace set in 2025, when.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-13T13:21:18+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "Apple is eyeing a record number of new products for launch next year",
-   "url": "https://www.digitaltrends.com/computing/apple-is-eyeing-a-record-number-of-new-products-for-launch-next-year/",
-   "summary": "If you think 2026 was a busy year for Apple, you might have to revisit that notion. It seems that 2027 is going to be a record year for the company in terms of new product launches.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-13T16:01:34+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
-   "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
-   "summary": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
-   "source": "Tom's Hardware",
-   "category": "Security",
-   "when": "2026-12-13T15:53:09+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-   "source": "TechCrunch AI",
-   "category": "AI",
-   "when": "2026-12-12T20:50:56+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
-   "summary": "The ERCOT audit revealed that only 143 out of the 429 large load applicants have an actual customer lined up to use their facilities.",
-   "source": "Tom's Hardware",
-   "category": "AI",
-   "when": "2026-12-12T20:05:00+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
-   "url": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
-   "summary": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-11T16:10:00+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
-  },
-  {
-   "title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
-   "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
-   "summary": "Today, we're introducing Instructed-Retriever-2, a single agentic search model built.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-11T16:00:00+00:00",
-   "batch": "2026-12-12T20:55:11+00:00"
   }
  ]
 }
