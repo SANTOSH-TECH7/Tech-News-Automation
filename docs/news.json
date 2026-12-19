@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-19T14:24:03+00:00",
+ "updated": "2026-12-19T18:39:08+00:00",
  "stories": [
+  {
+   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+   "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.",
+   "source": "MarkTechPost",
+   "category": "AI",
+   "when": "2026-12-19T18:34:00+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "Sans AI is a new font perfectly readable to humans but makes no sense to AI scrapers",
+   "url": "https://www.digitaltrends.com/cool-tech/sans-ai-font-rmit-university-ai-scraping/",
+   "summary": "Sans AI is a clever new font that keeps writing readable for humans while scrambling its underlying code to make automated AI scraping more difficult.",
+   "source": "Digital Trends",
+   "category": "AI",
+   "when": "2026-12-19T18:30:03+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "AI Investment Cycle Faces New Financing Challenges",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
+   "summary": "Ann Miletti, Head of Equity Investments at Allspring Global Investments, joins Bloomberg This Weekend to discuss why she believes the AI earnings cycle has peaked as investors increasingly scrutinize the financing of AI…",
+   "source": "Bloomberg Tech",
+   "category": "AI",
+   "when": "2026-12-19T18:24:13+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "Generative Recommendation at Netflix with Semantic IDs",
+   "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+   "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly…",
+   "source": "Netflix Tech",
+   "category": "Data Science",
+   "when": "2026-12-19T11:16:31+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+   "source": "CNBC Tech",
+   "category": "Tech",
+   "when": "2026-12-19T18:19:58+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "The Head of the FAA Reportedly Wants Human Traffic Control Decisions to Be the ‘Exception’",
+   "url": "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549",
+   "summary": "FAA administrator Bryan Bedford is reportedly pushing for more AI oversight, and human \"control by exception.”.",
+   "source": "Gizmodo",
+   "category": "Tech",
+   "when": "2026-12-19T18:07:36+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+   "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+   "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-19T18:00:00+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "The best gadgets to make traveling easier this holiday season",
+   "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+   "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-19T17:23:18+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "How your phone's photos reveal your location through metadata",
+   "url": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
+   "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-19T18:15:00+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "6 Subaru Trailseeker features we wish every car had",
+   "url": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
+   "summary": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-19T18:00:00+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-19T15:26:32+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-19T15:17:34+00:00",
+   "batch": "2026-12-19T18:39:08+00:00"
+  },
   {
    "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
    "url": "https://www.infoq.com/news/2026/12/openai-software-factory/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-13T18:46:34+00:00",
    "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "How to Calculate Expected Threat (xT) in R",
-   "url": "https://www.r-bloggers.com/2026/12/how-to-calculate-expected-threat-xt-in-r/",
-   "summary": "FOOTBALL ANALYTICS · R PROGRAMMING · STATISTICAL MODELING How to Calculate Expected Threat (xT) in R: A Complete Football Analytics Guide Learn how to quantify the attacking value of football actions using spatial event data…",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-13T20:04:23+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "Survival stacking (turns right-censored data into a binary classification problem) with caretS3 classifiers vs Cox",
-   "url": "https://www.r-bloggers.com/2026/12/survival-stacking-turns-right-censored-data-into-a-binary-classification-problem-with-carets3-classifiers-vs-cox/",
-   "summary": "Survival stacking (Craig, Zhong & Tibshirani, 2021) turns right-censored data into a binary classification problem. This notebook loops over untuned caretS3 classifiers on five datasets from survival, and compares their test-set…",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-13T00:00:00+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "The Impact Of Value Filter Behavior On Performance In Power BI DirectQuery Semantic Models",
-   "url": "https://blog.crossjoin.co.uk/2026/12/13/the-impact-of-value-filter-behavior-on-performance-in-power-bi-directquery-semantic-models/",
-   "summary": "The Value Filter Behavior property was introduced in Power BI semantic models a year ago. You can find the docs here and as you would expect, Marco and Alberto have an excellent article on it here explaining its impact on the…",
-   "source": "Chris Webb BI",
-   "category": "BI & Analytics",
-   "when": "2026-12-13T17:43:07+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "What a big scientific breakthrough may mean for the future of solar panels",
-   "url": "https://www.techradar.com/home/energy-saving/solar-panel-breakthrough-oxford-scientists-discover-a-clever-new-material-that-cuts-wasted-electrical-charge-by-75-percent-heres-why-it-matters",
-   "summary": "'A new principle for designing semiconductors that could help us harvest solar energy more efficiently': this could revolutionize solar panels — eventually.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-14T07:00:00+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
-   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
-   "summary": "The Microsoft Azure outage that halted IndiGo’s operations led to passengers being stranded in airports across India.",
-   "source": "The Hindu Tech",
-   "category": "Tech",
-   "when": "2026-12-14T06:56:48+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "Meta platforms face disruption reports in India",
-   "url": "https://yourstory.com/2026/12/meta-platforms-face-disruption-reports-in-india",
-   "summary": "Reported issues included messaging and app access on WhatsApp, app and feed problems on Instagram, and app, feed and publishing issues on Facebook.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-14T06:05:39+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "Leaked patent hints that Samsung is experimenting with motor-assisted hinges again",
-   "url": "https://www.gsmarena.com/leaked_patent_hints_that_samsung_is_experimenting_with_motorassisted_hinges_again-news-75896.php",
-   "summary": "This one is pretty interesting but very much falls into the \"soft news\" category. Prominent industry figure Ice Universe has shared an animation that allegedly comes from a recent Samsung patent dealing with motor-assisted hinge…",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-14T07:00:02+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "Rising cyber threats pose earnings risks, post-quantum encryption seen as key growth driver: Jefferies",
-   "url": "https://www.livemint.com/technology/rising-cyber-threats-pose-earnings-risks-post-quantum-encryption-seen-as-key-growth-driver-jefferies-11797231001823.html",
-   "summary": "Rising cyberattacks and fresh weaknesses in encryption systems are becoming a major business risk for companies, potentially affecting earnings and valuations, while the shift to Post-Quantum Cryptography (PQC) could create a new…",
-   "source": "Livemint Tech",
-   "category": "Security",
-   "when": "2026-12-14T06:50:01+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "There’s more to the AI viking slop that’s circulating the internet",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-   "source": "TechCrunch",
-   "category": "AI",
-   "when": "2026-12-13T16:00:00+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-   "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-   "source": "CNBC Tech",
-   "category": "AI",
-   "when": "2026-12-13T15:46:31+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales",
-   "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/",
-   "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect.",
-   "source": "InfoQ",
-   "category": "Data Engineering",
-   "when": "2026-12-13T15:59:00+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
-  },
-  {
-   "title": "Placer.ai goes real-time with Databricks",
-   "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
-   "summary": "Placer.ai helps retailers, commercial real estate firms and local governments understand.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-13T05:19:24+00:00",
-   "batch": "2026-12-13T16:15:50+00:00"
   }
  ]
 }
