@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-"t": "The most misunderstood graph in AI just got a major update",
-"ts": "2026-11-20T18:59:13.498495+00:00"
-},
-{
-"u": "https://www.engadget.com/2323016/openai-brings-its-collaborative-space-hubs-to-plus-users/",
-"t": "OpenAI brings its collaborative Space hubs to Plus users",
-"ts": "2026-11-20T18:59:13.498495+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/interactive-databricks-reference-architectures-across-70-industries",
-"t": "Interactive Databricks Reference Architectures Across 70 Industries",
-"ts": "2026-11-20T18:59:13.498495+00:00"
-},
-{
-"u": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-November-2026-release/ba-p/5430005",
-"t": "On-premises data gateway November 2026 release",
-"ts": "2026-11-20T18:59:13.498495+00:00"
-},
-{
-"u": "https://towardsdatascience.com/lightgbm-vs-a-four-week-average-for-forecasting-bike-share-rentals/",
-"t": "LightGBM vs. a Four-Week Average for Forecasting Bike-Share Rentals",
-"ts": "2026-11-20T18:59:13.498495+00:00"
-},
-{
-"u": "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down",
-"t": "Google says it’s going to shut off Google Assistant on smart speakers next year",
-"ts": "2026-11-20T18:59:13.498495+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/20/super-hot-rock-geothermal-could-end-data-center-energy-woes/",
-"t": "Super-hot rock geothermal could end data center energy woes",
-"ts": "2026-11-20T18:59:13.498495+00:00"
-},
-{
-"u": "https://www.engadget.com/2323323/gta-plus-benefits-gta-6-is-it-worth-it/",
-"t": "Here's everything GTA+ gets you in GTA 6: Is it worth $8 a month?",
-"ts": "2026-11-20T18:59:13.498495+00:00"
-},
-{
 "u": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
 "t": "Google rolls out new search homepage with AI chat history and no search button",
 "ts": "2026-11-21T09:19:16.630846+00:00"
@@ -3419,6 +3379,66 @@
 "u": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
 "t": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
 "ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
+"t": "Anthropic is offering to pay the interest on a data center landlord's $5.25 billion debt financing",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+"t": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+"t": "3 cool AI features you can try on your Apple Watch",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://blog.crossjoin.co.uk/2026/12/20/creating-excel-entities-with-data-from-power-bi/",
+"t": "Creating Excel Entities With Data From Power BI",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+"t": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://www.techmeme.com/261220/p17",
+"t": "Analysis: China's Inner Mongolia has 34GW of committed data center capacity but only 4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+"t": "The underrated pleasures of an internet radio",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+"t": "TechCrunch Mobility: From a beer run to a driverless truck business",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/home-theater/intel-av2-open-source-encoder-video-streaming-efficiency/",
+"t": "Better video quality without eating through your data? AV2 could make it happen",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/gaming/gta-6-online-leak-crossplay-gambling-subscription/",
+"t": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+"t": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+"ts": "2026-12-20T20:37:22.073397+00:00"
+},
+{
+"u": "https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password",
+"t": "Australia’s Home Affairs is hacked as a week of cyberattacks ends",
+"ts": "2026-12-20T20:37:22.073397+00:00"
 }
 ]
 }

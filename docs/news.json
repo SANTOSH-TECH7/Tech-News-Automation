@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-20T16:14:53+00:00",
+ "updated": "2026-12-20T20:37:22+00:00",
  "stories": [
+  {
+   "title": "Anthropic is offering to pay the interest on a data center landlord's $5.25 billion debt financing",
+   "url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
+   "summary": "Anthropic will cover interest exceeding 8.6% on TeraWulf's $5.25 billion financing, potentially costing the AI developer approximately $125 million initially.",
+   "source": "TechRadar",
+   "category": "AI",
+   "when": "2026-12-20T20:10:00+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act.",
+   "source": "CNBC Tech",
+   "category": "AI",
+   "when": "2026-12-20T20:06:14+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "3 cool AI features you can try on your Apple Watch",
+   "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+   "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
+   "source": "Engadget",
+   "category": "AI",
+   "when": "2026-12-20T19:30:00+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "Creating Excel Entities With Data From Power BI",
+   "url": "https://blog.crossjoin.co.uk/2026/12/20/creating-excel-entities-with-data-from-power-bi/",
+   "summary": "When I saw the recent announcement about the new entities functionality in Excel I naturally wanted to try them out and see if I could use them to display data from Power BI using my favourite Excel feature, cube functions.",
+   "source": "Chris Webb BI",
+   "category": "BI & Analytics",
+   "when": "2026-12-20T17:32:13+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "summary": "If successful, the test will mark the first time SpaceX has recovered both stages on the same flight.",
+   "source": "CNBC Tech",
+   "category": "Tech",
+   "when": "2026-12-20T20:24:42+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "Analysis: China's Inner Mongolia has 34GW of committed data center capacity but only 4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)",
+   "url": "https://www.techmeme.com/261220/p17",
+   "summary": "SemiAnalysis : Analysis: China's Inner Mongolia has 34GW of committed data center capacity but only 4GW delivered, as tight grid connections and land quotas slow buildouts — Everlyn Tan, Xiaopeng Laoban, Jeremie Eliahou…",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-20T20:05:01+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "The underrated pleasures of an internet radio",
+   "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+   "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-20T18:34:00+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-20T17:05:00+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "Better video quality without eating through your data? AV2 could make it happen",
+   "url": "https://www.digitaltrends.com/home-theater/intel-av2-open-source-encoder-video-streaming-efficiency/",
+   "summary": "The Intel-backed SVT-AV2 encoder is now available for public testing, bringing a video codec promising 30% better compression efficiency than AV1 closer to mainstream adoption.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-20T20:35:50+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization",
+   "url": "https://www.digitaltrends.com/gaming/gta-6-online-leak-crossplay-gambling-subscription/",
+   "summary": "A fresh GTA 6 Online datamine hints at PS5 and Xbox crossplay, cooperative missions, casino gambling, a new premium currency, and a subscription service.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-20T20:16:45+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+   "summary": "Microsoft Corp. Chief Executive Officer Satya Nadella called for giving cybersecurity defenders early access to the most advanced artificial intelligence capabilities and lowering the cost of using them, warning that the…",
+   "source": "Bloomberg Tech",
+   "category": "Security",
+   "when": "2026-12-20T18:46:35+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
+  {
+   "title": "Australia’s Home Affairs is hacked as a week of cyberattacks ends",
+   "url": "https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password",
+   "summary": "Australia’s Department of Home Affairs said on Sunday that it is responding to a cyber incident. It is the latest federal department hit in the country’s wave of attacks, after the Attorney-General’s department earlier this…",
+   "source": "The Next Web",
+   "category": "Security",
+   "when": "2026-12-20T17:24:10+00:00",
+   "batch": "2026-12-20T20:37:22+00:00"
+  },
   {
    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-16T13:10:07+00:00",
    "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
-   "url": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
-   "summary": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings show up again and again in notebooks, code reviews and slide decks.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-16T13:00:00+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "Data Science Has Split in Two: 3 Questions to Pick Your Side",
-   "url": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
-   "summary": "SQL and A/B tests on one side, production Python and ML system design on the other, plus how to retarget your resume, LinkedIn, and interview prep.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-16T12:00:00+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "Blank rows and missing keys in Direct Lake",
-   "url": "https://www.sqlbi.com/tv/blank-rows-and-missing-keys-in-direct-lake/",
-   "summary": "Learn how the blank row behaves in a Direct Lake semantic model, the behavior of “Assume referential integrity”, and how to find real referential integrity problems in the data.",
-   "source": "SQLBI",
-   "category": "BI & Analytics",
-   "when": "2026-12-15T11:00:00+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "Skydive hands-on: an impressive and weird experience with its own independent cursor; a few hours of spreadsheet tasks consumed 75% of the $100 Pro allowance (Allison Johnson/The Verge)",
-   "url": "https://www.techmeme.com/261216/p32",
-   "summary": "Allison Johnson / The Verge : Skydive hands-on: an impressive and weird experience with its own independent cursor; a few hours of spreadsheet tasks consumed 75% of the $100 Pro allowance — I'm usually averse to talking to…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-16T13:35:01+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "Meta launches changes for teens in US following $18bn settlement",
-   "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-   "source": "BBC Technology",
-   "category": "Tech",
-   "when": "2026-12-16T13:31:55+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "CoinDCX appoints Mridul Gupta as CEO, Sumit Gupta steps back from daily operations",
-   "url": "https://entrackr.com/snippets/coindcx-appoints-mridul-gupta-as-ceo-co-founder-sumit-gupta-moves-away-from-daily-operations-12915856",
-   "summary": "Cryptocurrency exchange CoinDCX has appointed its chief operating officer (COO), Mridul Gupta, as its new chief executive officer (CEO), marking a leadership transition at the crypto unicorn.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-16T13:16:02+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "A retailer just spilled the Motorola Razr Flex 27’s full spec sheet",
-   "url": "https://www.digitaltrends.com/phones/a-retailer-just-spilled-the-motorola-razr-flex-27s-full-spec-sheet/",
-   "summary": "A Spanish retailer jumped the gun and leaked every key spec of Motorola's Razr Flex 27 ahead of CES.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-16T13:22:22+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "Brunello Cucinelli’s Investor Website Hit by Cyberattack",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/brunello-cucinelli-s-investor-website-hit-by-cyberattack",
-   "summary": "Brunello Cucinelli’s investor relations website was hit by a cyberattack on Dec. 15, the Italian fashion house said.",
-   "source": "Bloomberg Tech",
-   "category": "Security",
-   "when": "2026-12-16T13:22:40+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
-   "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published…",
-   "source": "MarkTechPost",
-   "category": "AI",
-   "when": "2026-12-16T01:13:58+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups",
-   "summary": "Mettle Capital, a venture capital firm founded by three former managers of Peak XV Partners, raised $335 million for its debut fund to back India’s next wave of technology startups.",
-   "source": "Bloomberg Tech",
-   "category": "AI",
-   "when": "2026-12-16T00:30:00+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "Agentic observability with Amazon OpenSearch Service optimized engine",
-   "url": "https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/",
-   "summary": "See what an AI agent did and why, alongside your service logs and traces. The Amazon OpenSearch Service optimized engine stores OpenTelemetry spans in columnar form and answers analytics and text-search questions with PPL or SQL.",
-   "source": "AWS Big Data",
-   "category": "Data Engineering",
-   "when": "2026-12-15T21:39:42+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "TPC-H workloads run 3.4 times faster on Amazon EMR 8.2 than Apache Spark",
-   "url": "https://aws.amazon.com/blogs/big-data/tpc-h-workloads-run-3-4-times-faster-on-amazon-emr-8-2-than-apache-spark/",
-   "summary": "On a 3 TB benchmark derived from TPC-H, Amazon EMR 8.2.0 runs Apache Spark 4.1.3 workloads 3.4 times faster than open source Apache Spark 4.1.3, at one-fifth the cost, and 1.28 times faster than Amazon EMR 8.1.0.",
-   "source": "AWS Big Data",
-   "category": "Data Engineering",
-   "when": "2026-12-15T20:20:48+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
   }
  ]
 }
