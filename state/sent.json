@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/",
-"t": "OpenAI is testing Dots personal agents on its $20 per month Plus tier",
-"ts": "2026-11-20T09:46:26.064905+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-"t": "Apple may be developing its own AI agent that runs your Mac",
-"ts": "2026-11-20T09:46:26.064905+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/how-klaviyo-processes-3-billion-daily-events-at-scale-with-amazon-msk-express/",
-"t": "How Klaviyo processes 3 billion daily events at scale with Amazon MSK Express",
-"ts": "2026-11-20T09:46:26.064905+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/announcing-in-place-upgrades-from-standard-brokers-to-express-brokers-for-amazon-msk/",
-"t": "Announcing in-place upgrades from Standard brokers to Express brokers for Amazon MSK",
-"ts": "2026-11-20T09:46:26.064905+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/what-i-learned-from-kaggle-googles-free-agentic-ai-course",
-"t": "What I Learned From Kaggle + Google’s Free Agentic AI Course",
-"ts": "2026-11-20T09:46:26.064905+00:00"
-},
-{
-"u": "https://github.com/openssl/openssl/pull/33652",
-"t": "OpenSSL: Buffer overflow in EVP EncodeBlock() (CVE-2026-121481, CVSS 9.8)",
-"ts": "2026-11-20T09:46:26.064905+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/20/the-u-s-national-cyber-director-is-stepping-down/",
-"t": "The U.S. national cyber director is stepping down",
-"ts": "2026-11-20T09:46:26.064905+00:00"
-},
-{
-"u": "https://www.engadget.com/2322650/uber-kids-rides-children-aged-10-to-12-years-old/",
-"t": "Uber Kids will let parents book trips for their children aged 10 to 12 years old",
-"ts": "2026-11-20T09:46:26.064905+00:00"
-},
-{
 "u": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
 "t": "The most misunderstood graph in AI just got a major update",
 "ts": "2026-11-20T18:59:13.498495+00:00"
@@ -3399,6 +3359,66 @@
 "u": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
 "t": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
 "ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+"t": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
+"t": "Anthropic’s next Opus will refuse pretraining research, and critics object",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
+"t": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
+"t": "Inverse Problem Identifiability, Explained Through Constraint Sets",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://www.techradar.com/audio/wireless-bluetooth-speakers/jamo-hyg-5-review",
+"t": "Jamo HYG 5 review: a good-looking wireless speaker, but Sonos can rest easy",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+"t": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
+"t": "10 Big developments in India's deep-tech and defence sectors",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
+"t": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
+"t": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php",
+"t": "Weekly poll: what do you think about the Honor Magic9 Pro Max?",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://linux.slashdot.org/story/26/12/20/0852220/a-dirty-8-year-old-linux-bug-just-got-a-working-root-exploit",
+"t": "A 'Dirty' 8-year-old Linux Bug Just Got a Working Root Exploit",
+"ts": "2026-12-20T16:14:53.089633+00:00"
+},
+{
+"u": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+"t": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+"ts": "2026-12-20T16:14:53.089633+00:00"
 }
 ]
 }

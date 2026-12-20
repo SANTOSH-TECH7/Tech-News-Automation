@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-20T08:28:18+00:00",
+ "updated": "2026-12-20T16:14:53+00:00",
  "stories": [
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "source": "TechCrunch AI",
+   "category": "AI",
+   "when": "2026-12-20T16:10:00+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "Anthropic’s next Opus will refuse pretraining research, and critics object",
+   "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
+   "summary": "Anthropic will stop its next Claude Opus model from helping with pretraining research, the first stage of building a large language model.",
+   "source": "The Next Web",
+   "category": "AI",
+   "when": "2026-12-20T16:01:44+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
+   "summary": "Available today for all major browsers, Just the Links scrubs AI overviews from Google Search and Bing without breaking useful quality-of-life features or impacting the quality of search results.",
+   "source": "Tom's Hardware",
+   "category": "AI",
+   "when": "2026-12-20T15:45:00+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "Inverse Problem Identifiability, Explained Through Constraint Sets",
+   "url": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
+   "summary": "A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-20T13:00:00+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "Jamo HYG 5 review: a good-looking wireless speaker, but Sonos can rest easy",
+   "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/jamo-hyg-5-review",
+   "summary": "In which Jamo attempts to deliver some of that elusive ‘hygge’ feeling via the medium of a slightly odd-looking wireless speaker.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-20T16:00:00+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+   "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-20T15:41:11+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "10 Big developments in India's deep-tech and defence sectors",
+   "url": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
+   "summary": "From a 51 kW laser weapon and autonomous drone interceptors to indigenous chips and satellite navigation, here are 10 key Indian tech developments you need to know!",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-20T12:40:57+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+   "url": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
+   "summary": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-20T12:00:37+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
+   "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
+   "summary": "The Ukrainians successfully recaptured over 300 square miles of territory with the help of these units.",
+   "source": "Tom's Hardware",
+   "category": "Gadgets",
+   "when": "2026-12-20T16:05:00+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "Weekly poll: what do you think about the Honor Magic9 Pro Max?",
+   "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php",
+   "summary": "The Honor Magic9 Pro Max was originally unveiled in September, but it only started its international rollout in early December as Honor started sales in Malaysia.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-20T16:03:03+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "A 'Dirty' 8-year-old Linux Bug Just Got a Working Root Exploit",
+   "url": "https://linux.slashdot.org/story/26/12/20/0852220/a-dirty-8-year-old-linux-bug-just-got-a-working-root-exploit",
+   "summary": "A newly-announced security vulnerability in the Linux kernel could allow local users without special privileges to gain root privileges, reports PCWorld: \"What makes this particularly alarming is that the flaw has been present in…",
+   "source": "Slashdot",
+   "category": "Security",
+   "when": "2026-12-20T15:34:00+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
+  {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-20T15:26:44+00:00",
+   "batch": "2026-12-20T16:14:53+00:00"
+  },
   {
    "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
    "url": "https://www.techmeme.com/261220/p8",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-15T20:20:48+00:00",
    "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "Isolating, observing and controlling AI agents",
-   "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
-   "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing…",
-   "source": "Netflix Tech",
-   "category": "Data Science",
-   "when": "2026-12-15T18:05:53+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "How Netflix Sees Inside GenAI Requests",
-   "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
-   "summary": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code.",
-   "source": "Netflix Tech",
-   "category": "Data Science",
-   "when": "2026-12-15T18:05:43+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "Power BI September 2026 Feature Summary",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
-   "summary": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news.",
-   "source": "Power BI Blog",
-   "category": "BI & Analytics",
-   "when": "2026-12-15T21:13:54+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
-   "summary": "In Power BI's next chapter , we shared a direction for creating purpose-built experiences grounded in trusted semantic models.",
-   "source": "Power BI Blog",
-   "category": "BI & Analytics",
-   "when": "2026-12-15T18:00:00+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "China's Energy Singularity sustained plasma at 10 million degrees Celsius for 11,339 seconds",
-   "url": "https://www.techradar.com/pro/legitimate-spoils-around-7-000-starlink-terminals-were-secretly-sent-to-help-iranian-protesters-only-for-irans-military-to-end-up-with-the-hardware",
-   "summary": "An image shows a Starlink Mini inside an Iranian military vehicle, raising questions about how Iran got access to it.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-16T01:20:00+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "The Next Frontier In India’s EV Market: Electronics, Software And Components",
-   "url": "https://inc42.com/features/the-next-frontier-in-india-ev-market-electronics-software-and-components/",
-   "summary": "Rising fuel prices, an ever-escalating conflict in West Asia, the ethanol-petrol blending controversy — these may have dented the automobile.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-16T00:30:55+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
-   "url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
-   "summary": "SSDs are massively faster than HDDs - but not always by the same amount. Almost all SSDs will slow down partway through a large file transfer; here's why.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-16T01:00:00+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup (Forbes)",
-   "url": "https://www.techmeme.com/261215/p51",
-   "summary": "Forbes : Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup — The cyberattack drove Google to suspend its work with Mercor.",
-   "source": "Techmeme",
-   "category": "Security",
-   "when": "2026-12-16T01:10:01+00:00",
-   "batch": "2026-12-16T01:25:19+00:00"
-  },
-  {
-   "title": "Gemini Can Now Call Businesses, Book Services and Buy Things for You",
-   "url": "https://analyticsindiamag.com/ai-news/gemini-can-now-call-businesses-book-services-and-buy-things-for-you",
-   "summary": "The new agent can use Google Password Manager to sign in to websites with user permission, without exposing passwords in the process.",
-   "source": "Analytics India",
-   "category": "AI",
-   "when": "2026-12-15T05:19:25+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "OpenAI won’t show off its Jony Ive AI gadget in 2026 after all, and Sam Altman is already bracing for leaks",
-   "url": "https://www.digitaltrends.com/home/jony-ive-designed-openais-ai-hardware-device-wont-launch-until-2027/",
-   "summary": "Ever since the news of OpenAI teaming up with Jony Ive came out, the whole tech and design world has been on its toes to see what the next generation of gadgets would look like—especially designed by the same guy who crafted so…",
-   "source": "Digital Trends",
-   "category": "AI",
-   "when": "2026-12-15T05:02:32+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "How to implement data retention policies with Auto-TTL",
-   "url": "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl",
-   "summary": "Every table eventually needs a retention rule. Regulations such as the EU’s General.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-14T21:45:00+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "Your Data Strategy Is Not a Single Person",
-   "url": "https://seattledataguy.substack.com/p/your-data-strategy-is-not-a-single",
-   "summary": "Why companies still lean on hero engineers in 2027, and how to keep their work running after they leave.",
-   "source": "Seattle Data Guy",
-   "category": "Data Engineering",
-   "when": "2026-12-14T21:17:53+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
   }
  ]
 }
