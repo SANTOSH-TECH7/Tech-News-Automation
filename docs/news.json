@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-19T18:39:08+00:00",
+ "updated": "2026-12-20T08:28:18+00:00",
  "stories": [
+  {
+   "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+   "url": "https://www.techmeme.com/261220/p8",
+   "summary": "Michael Gibney / Fierce Biotech : Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia — Terray Therapeutics has raised $157…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-20T06:45:01+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
+   "url": "https://www.techmeme.com/261220/p7",
+   "summary": "Charles Gorrivan / Bloomberg : Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades — Sixth Street has led a €75 million…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-20T06:40:00+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "Build vs. buy data pipeline: Four factors Autodesk considers | Blog | Fivetran",
+   "url": "https://wf.fivetran.com/blog/build-vs-buy-data-pipeline-four-factors-autodesk-considers",
+   "summary": "From cost-effectiveness to business value, here's what Autodesk prioritizes when deciding whether to buy or build data pipelines.",
+   "source": "Fivetran",
+   "category": "Data Engineering",
+   "when": "2026-12-18T20:53:16+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "Pricing with sklearn GLMs vs GPopt-tuned rvflglm; a nonlinear glm model with heterogenous effects",
+   "url": "https://www.r-bloggers.com/2026/12/pricing-with-sklearn-glms-vs-gpopt-tuned-rvflglm-a-nonlinear-glm-model-with-heterogenous-effects/",
+   "summary": "",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-19T00:00:00+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "The Division 2: Echoes of Central Park composer thinks music is ‘an often-overlooked pillar of game design,’ and he played with the ‘audience’s perception’ with the DLC — ‘I think composers should consider themselves designers first’",
+   "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-thinks-music-is-an-often-overlooked-pillar-of-game-design-and-he-played-with-the-audiences-perception-with-the-dlc-i-think-composers-should-consider-themselves-designers-first",
+   "summary": "The Division 2's DLC composer believes composers should consider themselves \"designers first\" as music is \"an often-overlooked pillar of game design.\".",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-20T08:00:00+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "Roborock F25 Ace Pro review: A weightless, stain-busting cleaner for hard floors",
+   "url": "https://www.techradar.com/home/vacuums/roborock-f25-ace-pro-review",
+   "summary": "The F25 Ace Pro by Roborock is a wet-and-dry floor cleaner with powerful suction, motorized wheels and an innovative foaming spray that breaks down tough stains and leaves floors spotless.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-20T07:00:00+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "Why Atomberg Needs More Than Fans After Dream Debut",
+   "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
+   "summary": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-20T05:30:35+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "Delhivery opens new facility in Maharashtra to expand operations in central India",
+   "url": "https://yourstory.com/2026/12/delhivery-opens-new-facility-in-maharashtra-to-expand-operations-in-central-india",
+   "summary": "The latest facility at Umargaon, which replaces Delhivery's earlier gateway at Khapari and is the largest in Nagpur, is built to handle rising logistics demand across central India.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-20T05:20:00+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "WhatsApp just borrowed Snapchat’s most addictive trick for its new Zap feature",
+   "url": "https://www.digitaltrends.com/social-media/whatsapp-just-borrowed-snapchats-most-addictive-trick-for-its-new-zap-feature/",
+   "summary": "WhatsApp is rolling out Zap on Android beta, letting you swipe up in chats to send 24-hour disappearing photos and short videos with screenshot blocks.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-20T08:27:55+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "2027 Android flagships may cost painfully more thanks to Qualcomm’s pricey Snapdragon chips",
+   "url": "https://www.digitaltrends.com/phones/2027-android-flagships-may-cost-painfully-more-thanks-to-qualcomms-pricey-new-snapdragon-chips/",
+   "summary": "A new Korean leak claims Qualcomm's Snapdragon 8 Elite Gen 6 chips cost up to $350 per unit, adding fresh pressure on 2027 Android flagship prices.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-20T07:04:05+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
+   "url": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals",
+   "summary": "Two major bank accounts have been defrauded. One belongs to the BCCI, from which Rs 3.5 crore was siphoned off, while the other is linked to the Maharashtra government's Chief Minister Gram Sadak Yojana, involving Rs 88 crore.",
+   "source": "YourStory",
+   "category": "Security",
+   "when": "2026-12-20T05:13:22+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
+  {
+   "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+   "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+   "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other…",
+   "source": "Guardian Tech",
+   "category": "Security",
+   "when": "2026-12-20T02:27:23+00:00",
+   "batch": "2026-12-20T08:28:18+00:00"
+  },
   {
    "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
    "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-14T21:17:53+00:00",
    "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "Creating a Christmas advent calendar in Shiny",
-   "url": "https://www.r-bloggers.com/2026/12/creating-a-christmas-advent-calendar-in-shiny/",
-   "summary": "Getting an AI demo working takes an afternoon. Getting it to work for hundreds of people, every day, without a surprise bill takes a lot longer, and most of what you need to know only shows up once the app is in production.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-14T23:59:00+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
-   "url": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
-   "summary": "Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on XOR-like.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-14T19:00:13+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "Tech VCs Create Lobby Firm to Bolster Startups’ Influence in EU",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/tech-vcs-create-lobby-firm-to-bolster-startups-influence-in-eu",
-   "summary": "Venture capital firms, including Atomico and EQT have teamed up with entrepreneurs to form a lobbying group to influence startup policy in Europe, an effort to help young companies navigate a mishmash of rules.",
-   "source": "Bloomberg Tech",
-   "category": "Tech",
-   "when": "2026-12-15T05:00:23+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "Honor’s new smartwatch can read your blood pressure for a crazy low price",
-   "url": "https://www.techradar.com/health-fitness/smartwatches/honors-new-smartwatch-can-read-your-blood-pressure-for-an-eye-openingly-low-price",
-   "summary": "Honor’s new Life Watch H3 device can read your blood pressure without breaking the bank.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-15T04:45:00+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "Nexus Ventures sells Delhivery shares worth Rs 254 Cr in bulk deal",
-   "url": "https://entrackr.com/news/nexus-ventures-sells-delhivery-shares-worth-rs-254-cr-in-bulk-deal-12910175",
-   "summary": "Nexus Venture Partners has continued to pare its stake in logistics major Delhivery, selling 53.44 lakh shares worth Rs 253.87 crore through a bulk deal on December 14.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-15T05:19:20+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "D2C appliances brand Solara raises $27 Mn from Faering Capital",
-   "url": "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157",
-   "summary": "Hyderabad-based home and kitchen appliances brand SOLARA has raised Rs 250 crore (around $27 million) in its first institutional funding round from private equity firm Faering Capital.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-15T05:17:34+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "vivo S70 and S70 Flagship Edition debut with 8,000mAh batteries",
-   "url": "https://www.gsmarena.com/vivo_s70_and_s70_flagship_edition_debut_with_8000mah_batteries-news-75911.php",
-   "summary": "As promised, vivo has unveiled its latest S70 series in China consisting of the base vivo S70 and the vivo S70 Flagship Edition. Both smartphones come with a 6.59-inch display and pack 8,000mAh batteries.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-15T05:00:03+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "Australia Hit by Wave of Cyberattacks",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/australia-hit-by-wave-of-cyberattacks-video",
-   "summary": "Australia is grappling with a series of cyberattacks, crippling operations everywhere from banks to supermarkets during a key holiday season.",
-   "source": "Bloomberg Tech",
-   "category": "Security",
-   "when": "2026-12-15T03:51:34+00:00",
-   "batch": "2026-12-15T05:23:40+00:00"
-  },
-  {
-   "title": "China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom (Keith Bradsher/New York Times)",
-   "url": "https://www.techmeme.com/261214/p7",
-   "summary": "Keith Bradsher / New York Times : China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom — Prices for some metals have…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-14T06:40:00+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "Black Box Bags $500 Million Data Centre Order from Global Hyperscaler in US",
-   "url": "https://analyticsindiamag.com/ai-news/black-box-bags-500-million-data-centre-order-from-global-hyperscaler-in-us",
-   "summary": "Black Box has a presence across the US, Europe, India, Asia Pacific, the Middle East and Latin America, with a workforce of around 4,000 professionals.",
-   "source": "Analytics India",
-   "category": "AI",
-   "when": "2026-12-14T06:38:47+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "Data Engineering Weekly #300",
-   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
-   "summary": "The Weekly Data Engineering Newsletter.",
-   "source": "Data Engineering Weekly",
-   "category": "Data Engineering",
-   "when": "2026-12-14T05:48:43+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
-  },
-  {
-   "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-   "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-   "source": "TechCrunch",
-   "category": "Data Engineering",
-   "when": "2026-12-13T18:46:34+00:00",
-   "batch": "2026-12-14T07:06:20+00:00"
   }
  ]
 }

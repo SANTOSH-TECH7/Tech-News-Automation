@@ -1,46 +1,6 @@
 {
 "sent": [
 {
-"u": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-"t": "Anthropic’s IPO could deliver $156 billion to charity",
-"ts": "2026-11-19T19:23:16.625545+00:00"
-},
-{
-"u": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
-"t": "Gemini on Mac can now use your computer",
-"ts": "2026-11-19T19:23:16.625545+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/how-moonfrog-scales-analytics-and-lowers-query-cost-with-amazon-redshift-rg-instances/",
-"t": "How Moonfrog scales analytics and lowers query cost with Amazon Redshift RG instances",
-"ts": "2026-11-19T19:23:16.625545+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/how-partners-use-genies-free-tier-azure-databricks",
-"t": "How partners use Genie's free tier on Azure Databricks",
-"ts": "2026-11-19T19:23:16.625545+00:00"
-},
-{
-"u": "https://towardsdatascience.com/the-095-expectile-is-not-the-95th-percentile/",
-"t": "The 0.95 Expectile Is Not the 95th Percentile",
-"ts": "2026-11-19T19:23:16.625545+00:00"
-},
-{
-"u": "https://www.theverge.com/news/1037951/instagram-amazon-affiliate-links-influencers-ads",
-"t": "Some creators are skeptical of Instagram’s new affiliate program",
-"ts": "2026-11-19T19:23:16.625545+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-"t": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
-"ts": "2026-11-19T19:23:16.625545+00:00"
-},
-{
-"u": "https://www.engadget.com/2322221/apple-tv-expands-its-racing-coverage-with-the-all-female-f1-academy/",
-"t": "Apple TV expands its racing coverage with the all-female F1 Academy",
-"ts": "2026-11-19T19:23:16.625545+00:00"
-},
-{
 "u": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/",
 "t": "OpenAI is testing Dots personal agents on its $20 per month Plus tier",
 "ts": "2026-11-20T09:46:26.064905+00:00"
@@ -3379,6 +3339,66 @@
 "u": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
 "t": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
 "ts": "2026-12-19T18:39:08.630323+00:00"
+},
+{
+"u": "https://www.techmeme.com/261220/p8",
+"t": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://www.techmeme.com/261220/p7",
+"t": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://wf.fivetran.com/blog/build-vs-buy-data-pipeline-four-factors-autodesk-considers",
+"t": "Build vs. buy data pipeline: Four factors Autodesk considers | Blog | Fivetran",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://www.r-bloggers.com/2026/12/pricing-with-sklearn-glms-vs-gpopt-tuned-rvflglm-a-nonlinear-glm-model-with-heterogenous-effects/",
+"t": "Pricing with sklearn GLMs vs GPopt-tuned rvflglm; a nonlinear glm model with heterogenous effects",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-thinks-music-is-an-often-overlooked-pillar-of-game-design-and-he-played-with-the-audiences-perception-with-the-dlc-i-think-composers-should-consider-themselves-designers-first",
+"t": "The Division 2: Echoes of Central Park composer thinks music is ‘an often-overlooked pillar of game design,’ and he played with the ‘audience’s perception’ with the DLC — ‘I think composers should consider themselves designers first’",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://www.techradar.com/home/vacuums/roborock-f25-ace-pro-review",
+"t": "Roborock F25 Ace Pro review: A weightless, stain-busting cleaner for hard floors",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
+"t": "Why Atomberg Needs More Than Fans After Dream Debut",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://yourstory.com/2026/12/delhivery-opens-new-facility-in-maharashtra-to-expand-operations-in-central-india",
+"t": "Delhivery opens new facility in Maharashtra to expand operations in central India",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/social-media/whatsapp-just-borrowed-snapchats-most-addictive-trick-for-its-new-zap-feature/",
+"t": "WhatsApp just borrowed Snapchat’s most addictive trick for its new Zap feature",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/phones/2027-android-flagships-may-cost-painfully-more-thanks-to-qualcomms-pricey-new-snapdragon-chips/",
+"t": "2027 Android flagships may cost painfully more thanks to Qualcomm’s pricey Snapdragon chips",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals",
+"t": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
+"ts": "2026-12-20T08:28:18.074003+00:00"
+},
+{
+"u": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+"t": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+"ts": "2026-12-20T08:28:18.074003+00:00"
 }
 ]
 }
