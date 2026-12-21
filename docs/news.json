@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-21T09:15:56+00:00",
+ "updated": "2026-12-21T20:20:36+00:00",
  "stories": [
+  {
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "source": "TechCrunch AI",
+   "category": "AI",
+   "when": "2026-12-21T20:14:47+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
+   "url": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/",
+   "summary": "The Gemini vulnerability revealed chat titles and enabled pseudonymous activity tracking.",
+   "source": "Android Authority",
+   "category": "AI",
+   "when": "2026-12-21T20:13:31+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "Insights Powered by Diagnostics",
+   "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
+   "summary": "Microhuman.ai is working to make better use of diagnostic information already generated.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-21T18:59:19+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "AI for insurance underwriting, built on your own data",
+   "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+   "summary": "It's renewal planning week. The head of underwriting needs a straight answer: which.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-21T18:00:00+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "Building a Real-Time Ads Entity Graph",
+   "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+   "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of 100M relationships between 245 entity types and 65M entity instances.",
+   "source": "Netflix Tech",
+   "category": "Data Science",
+   "when": "2026-12-21T18:20:37+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
+   "url": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+   "summary": "Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-21T14:00:00+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+   "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+   "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+   "source": "Wired",
+   "category": "Tech",
+   "when": "2026-12-21T20:15:00+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "HP Cuts Battery Life of School Chromebooks in Half Because They Might Catch Fire",
+   "url": "https://gizmodo.com/hp-cuts-battery-life-of-school-chromebooks-in-half-because-they-might-catch-fire-2000854742",
+   "summary": "The laptops have caused property damage in Minnesota and an injury at an elementary school in Japan.",
+   "source": "Gizmodo",
+   "category": "Tech",
+   "when": "2026-12-21T20:10:53+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "Nazara founder Nitish Mittersain offloads 2.42% stake worth Rs 350 Cr after exiting board",
+   "url": "https://entrackr.com/news/nazara-founder-nitish-mittersain-offloads-242-stake-worth-rs-350-cr-after-exiting-board-12934624",
+   "summary": "Nazara Technologies founder Nitish Mittersain has offloaded a 2.42% stake in the gaming company for around Rs 350 crore through bulk deal n the BSE.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-21T18:34:09+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-21T17:42:29+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "Apple will launch 22+ new products next year, here’s what’s coming",
+   "url": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
+   "summary": "Apple has a huge roadmap of new products rumored to launch in 2027. Here’s everything that’s coming next year. more.",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-21T19:53:21+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
+  {
+   "title": "AT&T will pay out millions of dollars following two massive data breaches",
+   "url": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
+   "summary": "This is to settle allegations that the company failed to protect customer data.",
+   "source": "Engadget",
+   "category": "Security",
+   "when": "2026-12-21T19:22:04+00:00",
+   "batch": "2026-12-21T20:20:36+00:00"
+  },
   {
    "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
    "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-16T21:44:51+00:00",
    "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "5 Practices to Build an AI-Native Team, From RACE Prompts to Governance",
-   "url": "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/",
-   "summary": "For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-16T14:00:00+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Florida time zones; Florida, of course, is special",
-   "url": "https://www.r-bloggers.com/2026/12/florida-time-zones-florida-of-course-is-special/",
-   "summary": "We have time zones because the Earth rotates 360 degrees every 24 hours (about 15 degrees per hour), while sunlight illuminates only one side of the Earth at a time. To keep morning, noon, and night occurring at roughly.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-15T21:32:29+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Mappls World beta goes live: How to access MapmyIndia's new 3D maps and navigation platform",
-   "url": "https://www.livemint.com/technology/apps/mappls-world-beta-goes-live-how-to-access-mapmyindias-new-3d-maps-and-navigation-platform-11797495698787.html",
-   "summary": "MapmyIndia has launched Mappls World, an invite-only 3D mapping and navigation platform featuring AI-powered route planning, turn-by-turn directions and customisable weather and lighting conditions.",
-   "source": "Livemint Tech",
-   "category": "Tech",
-   "when": "2026-12-17T08:27:19+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Delft’s Quantum Logic raises €1.1M to cut the cables inside quantum fridges",
-   "url": "https://thenextweb.com/news/quantum-logic-1-1m-pre-seed-cryogenic-demultiplexer-delft",
-   "summary": "Delft startup Quantum Logic has raised €1.1M ($1.2M) in a pre-seed round to build cryogenic electronics for quantum computers.",
-   "source": "The Next Web",
-   "category": "Tech",
-   "when": "2026-12-17T08:00:51+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Exclusive: Rio Innobev set to raise Rs 41 Cr at 2X valuation jump",
-   "url": "https://entrackr.com/exclusive/exclusive-rio-innobev-set-to-raise-rs-41-cr-at-2x-valuation-jump-12917954",
-   "summary": "Rio Innobev, the company behind the RIO-branded beverages, is set to raise Rs 41.26 crore (approximately $4.5 million) from S.R. Foundation after a gap of over 1.5 years.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-17T08:19:59+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "India and EU seal historic FTA after nearly two decades",
-   "url": "https://yourstory.com/2026/12/india-and-eu-seal-historic-fta-after-nearly-two-decades",
-   "summary": "India and the EU have signed a $25 trillion trade pact after nearly 20 years of talks, opening new opportunities across exports, services, manufacturing and professional mobility.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-17T07:50:53+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Link to Windows could get a more convenient, Bluetooth-first setup flow for Android",
-   "url": "https://www.androidauthority.com/microsoft-link-to-windows-bluetooth-first-setup-android-apk-teardown-3747555/",
-   "summary": "It could simplify things for people who dislike having to set up Bluetooth pairing separately.",
-   "source": "Android Authority",
-   "category": "Gadgets",
-   "when": "2026-12-17T08:36:25+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-12-17T08:01:26+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Google backs down and lets schools turn AI off after $1 billion settlement",
-   "url": "https://www.androidauthority.com/google-billion-dollar-search-ai-settlement-3747395/",
-   "summary": "Google is backing down and letting schools and parents turn AI off.",
-   "source": "Android Authority",
-   "category": "AI",
-   "when": "2026-12-16T22:06:57+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-   "summary": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them.",
-   "source": "The Register",
-   "category": "AI",
-   "when": "2026-12-16T22:06:52+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Why semantic model AI readiness comes first in conversational analytics",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
-   "summary": "When I ask business users what they want from AI in Power BI, the answer is usually some version of, “Let me ask a question and get the right number.” To give that answer, Copilot has to resolve choices that a report author…",
-   "source": "Microsoft Fabric",
-   "category": "Data Engineering",
-   "when": "2026-12-16T22:00:00+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Spreadsheets are dead | Blog | Fivetran",
-   "url": "https://wf.fivetran.com/blog/spreadsheets-are-dead",
-   "summary": "See how Fivetran's finance team combines AI, dbt, and warehouse-based models to answer questions faster and turn financial analysis into shareable insights.",
-   "source": "Fivetran",
-   "category": "Data Engineering",
-   "when": "2026-12-16T21:44:51+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
   }
  ]
 }

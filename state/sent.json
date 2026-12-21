@@ -1,146 +1,6 @@
 {
 "sent": [
 {
-"u": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-"t": "Google rolls out new search homepage with AI chat history and no search button",
-"ts": "2026-11-21T09:19:16.630846+00:00"
-},
-{
-"u": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-"t": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-"ts": "2026-11-21T09:19:16.630846+00:00"
-},
-{
-"u": "https://aws.amazon.com/blogs/big-data/how-twilio-modernized-billing-at-70-lower-cost-with-amazon-redshift/",
-"t": "How Twilio modernized billing at 70% lower cost with Amazon Redshift",
-"ts": "2026-11-21T09:19:16.630846+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/why-postgresql-19-shipped-late",
-"t": "Why PostgreSQL 19 shipped late",
-"ts": "2026-11-21T09:19:16.630846+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/open-source-vs-proprietary-llms-a-decision-framework-for-2026",
-"t": "Open Source vs. Proprietary LLMs: A Decision Framework for 2026",
-"ts": "2026-11-21T09:19:16.630846+00:00"
-},
-{
-"u": "https://www.theverge.com/streaming/1039096/youtube-social-media-addiction-school-districts-settlement",
-"t": "YouTube is reportedly preparing to settle social media addiction claims for $3 billion",
-"ts": "2026-11-21T09:19:16.630846+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/",
-"t": "Startup sues Apple in India over tap-to-share contacts feature",
-"ts": "2026-11-21T09:19:16.630846+00:00"
-},
-{
-"u": "https://www.engadget.com/2323929/why-you-shouldnt-rely-on-gta-6-auto-save/",
-"t": "Why you shouldn't depend on GTA 6 to auto-save",
-"ts": "2026-11-21T09:19:16.630846+00:00"
-},
-{
-"u": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-"t": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced",
-"ts": "2026-11-21T12:37:43.251990+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now/",
-"t": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-"ts": "2026-11-21T12:37:43.251990+00:00"
-},
-{
-"u": "https://towardsdatascience.com/clairic-hit-98-accuracy-on-728-of-questions-via-confidence-scores/",
-"t": "Clairic Hit 98% Accuracy on 72.8% of Questions via Confidence Scores",
-"ts": "2026-11-21T12:37:43.251990+00:00"
-},
-{
-"u": "https://towardsdatascience.com/how-to-prepare-for-a-credit-risk-internship-interview-in-nine-steps/",
-"t": "How to Prepare for a Credit Risk Internship Interview in Nine Steps",
-"ts": "2026-11-21T12:37:43.251990+00:00"
-},
-{
-"u": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
-"t": "“Race realism” isn’t realistic—and it isn’t good science",
-"ts": "2026-11-21T12:37:43.251990+00:00"
-},
-{
-"u": "https://news.ycombinator.com/item?id=50583761",
-"t": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
-"ts": "2026-11-21T12:37:43.251990+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-"t": "Chips can survive the space environment — can their financing?",
-"ts": "2026-11-21T12:37:43.251990+00:00"
-},
-{
-"u": "https://www.engadget.com/2323828/the-internet-archives-workers-are-unionizing/",
-"t": "The Internet Archive's workers are unionizing",
-"ts": "2026-11-21T12:37:43.251990+00:00"
-},
-{
-"u": "https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean",
-"t": "Anthropic mathematician says he and Claude proved the Riemann hypothesis",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://thenextweb.com/news/deepmind-henry-shevlin-conscious-ai-reckless-ft",
-"t": "DeepMind’s philosopher warns against building conscious AI, FT reports",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://economictimes.indiatimes.com/tech/startups/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-wsj/articleshow/136044631.cms",
-"t": "Databricks in early talks to raise funds at $225 billion valuation: WSJ",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://montecarlo.ai/blog-agent-observability-example",
-"t": "Agent Observability Example: Tracing One Bad Answer to Its Root Cause",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://towardsdatascience.com/censored-vs-truncated-regression-in-python-explained/",
-"t": "Censored vs. Truncated Regression in Python, Explained",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/decision-ai-explained-in-5-minutes",
-"t": "Decision AI Explained in 5 Minutes",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/features/2026-11-21/apple-tv-4k-review-new-299-streaming-box-is-excellent-but-too-expensive",
-"t": "Apple TV 4K Review: New $299 Streaming Box is Excellent But Too Expensive",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-"t": "The Outages Are Just Getting Started",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-16-nov-21-12829487",
-"t": "Funding and acquisitions in Indian startups this week [Nov 16- Nov 21",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://yourstory.com/2026/11/momentum-by-google--yourstory-uniting-indias-startup-ecos",
-"t": "Momentum by Google and YourStory to bring India’s founders, investors, and policymakers into one room in New Delhi",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://www.engadget.com/2323697/engadget-review-recap-apple-homeview-ray-ban-meta-gen-3-and-more/",
-"t": "Engadget review recap: Apple HomeView, Ray-Ban Meta (Gen 3) and more",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
-"u": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
-"t": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
-"ts": "2026-11-21T13:18:16.185535+00:00"
-},
-{
 "u": "https://www.digitaltrends.com/cool-tech/google-gemini-ai-gif-generation/",
 "t": "Forget searching for GIFs, Gemini can now make its own",
 "ts": "2026-11-21T20:36:40.006893+00:00"
@@ -3499,6 +3359,66 @@
 "u": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
 "t": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
 "ts": "2026-12-21T09:15:56.825136+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+"t": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/",
+"t": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/insights-powered-diagnostics",
+"t": "Insights Powered by Diagnostics",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+"t": "AI for insurance underwriting, built on your own data",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+"t": "Building a Real-Time Ads Entity Graph",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+"t": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://www.wired.com/story/best-tech-gifts-2026/",
+"t": "The 13 Best Gifts for the Techie in Your Life (2026)",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://gizmodo.com/hp-cuts-battery-life-of-school-chromebooks-in-half-because-they-might-catch-fire-2000854742",
+"t": "HP Cuts Battery Life of School Chromebooks in Half Because They Might Catch Fire",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://entrackr.com/news/nazara-founder-nitish-mittersain-offloads-242-stake-worth-rs-350-cr-after-exiting-board-12934624",
+"t": "Nazara founder Nitish Mittersain offloads 2.42% stake worth Rs 350 Cr after exiting board",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+"t": "Proton takes on Google Translate with a privacy-focused translation service",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
+"t": "Apple will launch 22+ new products next year, here’s what’s coming",
+"ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
+"t": "AT&T will pay out millions of dollars following two massive data breaches",
+"ts": "2026-12-21T20:20:36.670148+00:00"
 }
 ]
 }
