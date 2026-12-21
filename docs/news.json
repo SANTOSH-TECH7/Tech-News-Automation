@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-20T20:37:22+00:00",
+ "updated": "2026-12-21T09:15:56+00:00",
  "stories": [
+  {
+   "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
+   "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+   "summary": "Lab halted internal exercise after finding that agents had ‘sought to preserve aspects of their identity’.",
+   "source": "Financial Times Tech",
+   "category": "AI",
+   "when": "2026-12-21T09:12:25+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "Desert Ant Labs raises €21M to run AI on phones instead of data centres",
+   "url": "https://thenextweb.com/news/desert-ant-labs-21m-seed-on-device-ai",
+   "summary": "Desert Ant Labs, an Amsterdam AI lab that builds small models to run on the phones and laptops people already own, has raised €21M in seed funding.",
+   "source": "The Next Web",
+   "category": "AI",
+   "when": "2026-12-21T08:54:24+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "From the Archives] Data Engineering After AI",
+   "url": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
+   "summary": "Moving Data Was Never the Point. Meaning It Is.",
+   "source": "Data Engineering Weekly",
+   "category": "Data Engineering",
+   "when": "2026-12-21T03:11:15+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "AWS on the future of data lakes, metadata, and AI innovation | Blog | Fivetran",
+   "url": "https://wf.fivetran.com/blog/aws-on-the-future-of-data-lakes-metadata-and-ai-innovation",
+   "summary": "The Director of Product Management at AWS sat down with Fivetran to unpack how Iceberg and metadata are reshaping the future of data lakes, data warehouses and AI.",
+   "source": "Fivetran",
+   "category": "Data Engineering",
+   "when": "2026-12-20T21:49:15+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "Football Player Scouting Model in R: Complete Guide",
+   "url": "https://www.r-bloggers.com/2026/12/football-player-scouting-model-in-r-complete-guide/",
+   "summary": "FOOTBALL ANALYTICS · STATISTICAL SCOUTING · R From match events to a defensible recruitment shortlist Build a role-specific football recruitment model with player exposure, statistical shrinkage, weighted percentile scores and…",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-20T21:34:51+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "The Division 2: Echoes of Central Park composer says he felt ‘responsible’ for ‘a larger piece of a more intimate story,’ but feels ‘challenged in the healthiest way possible’ working on different types of scores like Star Wars Outlaws",
+   "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-says-he-felt-responsible-for-a-larger-piece-of-a-more-intimate-story-but-feels-challenged-in-the-healthiest-way-possible-working-on-different-types-of-scores-like-star-wars-outlaws",
+   "summary": "The Division 2: Echoes of Central Park composer has shared how writing music for the game differs from his experience scoring other projects.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-21T09:00:00+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week",
+   "url": "https://www.infoq.com/news/2026/12/kiro-crew-software-factory/",
+   "summary": "The team behind Kiro Crew, the open-source coding agent workspace from Amazon, has published a follow-up to its claim that three engineers merged 1,000 pull requests in seven days.",
+   "source": "InfoQ",
+   "category": "Tech",
+   "when": "2026-12-21T09:00:00+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "Akshayakalpa Organic revenue grows 43% to Rs 552 Cr in FY26, posts maiden profit",
+   "url": "https://entrackr.com/fintrackr/akshayakalpa-organic-revenue-grows-43-to-rs-552-cr-in-fy26-posts-maiden-profit-12932763",
+   "summary": "Organic dairy startup Akshayakalpa Organic has been on a growth spree, growing nearly 5X in the last four years, from Rs 115 crore in FY22 to Rs 552 crore in the fiscal year ended March 2026.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-21T08:57:03+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "What re-building WazirX looked like for its founder in 2026",
+   "url": "https://yourstory.com/2026/12/what-re-building-wazirx-looked-like-for-its-founder-in-2026",
+   "summary": "More than a year after WazirX resumed operations, Co-founder Nischal Shetty discusses the crypto exchange’s recovery, new product bets, India’s Web3 regulatory gaps, and why startups must prioritize security from day one.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-21T08:50:47+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "Samsung wants Galaxy owners who keep phones for 3+ years to look forward to their next one",
+   "url": "https://www.androidauthority.com/samsung-next-galaxy-existing-owners-priority-3748631/",
+   "summary": "Samsung's new MX chief Won-Joon Choi says existing Galaxy owners are his first priority.",
+   "source": "Android Authority",
+   "category": "Gadgets",
+   "when": "2026-12-21T09:11:40+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "Google makes cloud-based vibe coding free, even with your computer switched off",
+   "url": "https://www.digitaltrends.com/computing/google-antigravity-free-remote-agents/",
+   "summary": "Google Antigravity's Remote Agents are now available to free users, letting them build and test software entirely in the cloud without keeping their computers running or paying for a subscription.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-21T08:43:25+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
+  {
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development…",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2026-12-21T07:27:23+00:00",
+   "batch": "2026-12-21T09:15:56+00:00"
+  },
   {
    "title": "Anthropic is offering to pay the interest on a data center landlord's $5.25 billion debt financing",
    "url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-16T21:44:51+00:00",
    "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
-   "url": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
-   "summary": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-16T15:00:00+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Football Passing Network Analysis with R",
-   "url": "https://www.r-bloggers.com/2026/12/football-passing-network-analysis-with-r/",
-   "summary": "FOOTBALL ANALYTICS · NETWORK SCIENCE · R PROGRAMMING Football Passing Network Analysis with R Discover how to analyze football tactics, player connectivity and team organization using graph theory, StatsBomb event data and R…",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-16T14:35:20+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Power Query Corner: Understand how your Power Query query runs",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-Query-Corner-Understand-how-your-Power-Query-query-runs/ba-p/5446785",
-   "summary": "About this series This is the second in a six-part Power Query Corner series exploring the new Power Query experience.",
-   "source": "Power BI Blog",
-   "category": "BI & Analytics",
-   "when": "2026-12-16T19:00:00+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Amazon Redshift V2 Connector for Microsoft Data Factory",
-   "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Amazon-Redshift-V2-Connector-for-Microsoft-Data-Factory/ba-p/5365631",
-   "summary": "Microsoft is updating our Amazon Redshift connector to use the new Amazon Redshift ODBC 2.x driver . What’s new and why upgrade Microsoft and Amazon Redshift have been collaborating to provide our shared customers with an…",
-   "source": "Power BI Blog",
-   "category": "BI & Analytics",
-   "when": "2026-12-16T17:09:29+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Hirokazu Kore-eda’s ‘Look Back’ Is a Charming but Subdued Live-Action Adaptation",
-   "url": "https://gizmodo.com/hirokazu-kore-edas-look-back-is-a-charming-but-subdued-live-action-adaptation-2000853457",
-   "summary": "'Chainsaw Man' creator Tatsuki Fujimoto's beloved 2021 one-shot suffers diminishing returns in its journey from manga to anime to live action.",
-   "source": "Gizmodo",
-   "category": "Tech",
-   "when": "2026-12-16T22:00:56+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
-   "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
-   "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-16T21:51:20+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Google releases Android 17 QPR3 Beta 6 with fixes for replying in notifications and more",
-   "url": "https://www.androidauthority.com/android-17-qpr3-beta-6-3747422/",
-   "summary": "Plus issues with Health Connect errors and Bluetooth LE Audio.",
-   "source": "Android Authority",
-   "category": "Gadgets",
-   "when": "2026-12-16T22:03:02+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Woolworths says hacked websites will be down until 2027 following cyberattack",
-   "url": "https://www.techradar.com/pro/security/woolworths-says-hacked-websites-will-be-down-until-2027-following-cyberattack",
-   "summary": "The data of 14 million customers could be at risk, as Woolworths prepares to bring its platforms back online in 2027.",
-   "source": "TechRadar",
-   "category": "Security",
-   "when": "2026-12-16T22:05:00+00:00",
-   "batch": "2026-12-16T22:14:58+00:00"
-  },
-  {
-   "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-   "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-   "summary": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini 2, and the…",
-   "source": "The Verge",
-   "category": "AI",
-   "when": "2026-12-16T13:29:18+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
-   "source": "CNBC Tech",
-   "category": "AI",
-   "when": "2026-12-16T13:28:10+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
-   "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
-   "summary": "The gap in enterprise AI isn't model intelligence — it's business context. Models.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-16T13:30:12+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
-  },
-  {
-   "title": "Databricks is raising $4B led by TPG, Clearlake, JPMorgan, and T. Rowe Price at a $236B valuation and says it crossed an $8B annual revenue run rate in Q3 (Belle Lin/Wall Street Journal)",
-   "url": "https://www.techmeme.com/261216/p29",
-   "summary": "Belle Lin / Wall Street Journal : Databricks is raising $4B led by TPG, Clearlake, JPMorgan, and T. Rowe Price at a $236B valuation and says it crossed an $8B annual revenue run rate in Q3 — The startup is raising $4 billion and…",
-   "source": "Techmeme",
-   "category": "Data Engineering",
-   "when": "2026-12-16T13:10:07+00:00",
-   "batch": "2026-12-16T13:36:29+00:00"
   }
  ]
 }
