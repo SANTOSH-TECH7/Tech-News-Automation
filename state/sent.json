@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.netmeister.org/blog/claude-delusion.html",
-"t": "The Claude Delusion",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://www.techradar.com/pro/ai-is-redrawing-the-line-between-product-and-engineering-creating-a-competitive-edge",
-"t": "AI is redrawing the line between product and engineering - creating a competitive edge",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://www.r-bloggers.com/2026/11/classical-test-theory-analysis-of-the-16-factor-personality-measure/",
-"t": "Classical Test Theory Analysis of the 16 Factor Personality Measure",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://www.r-bloggers.com/2026/11/blorr-0-3-2/",
-"t": "blorr 0.3.2",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://www.theregister.com/offbeat/2026/11/22/passive-ghost-radar-can-detect-airborne-threats-without-revealing-its-own-position/5311023",
-"t": "Passive 'ghost' radar can detect airborne threats without revealing its own position",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://www.theguardian.com/science/2026/nov/22/red-cross-warns-too-late-regulate-autonomous-weapons-united-nations",
-"t": "It will soon be too late to regulate use of autonomous weapons, warns Red Cross",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://inc42.com/features/the-gta-vi-sized-hole-in-indian-gaming/",
-"t": "The GTA VI-Sized Hole In Indian Gaming",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-"t": "Indian Startup IPO Tracker 2026",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://www.digitaltrends.com/wearables/no-new-galaxy-watch-in-2027-as-samsung-plans-a-two-year-release-cycle-for-smartwatches/",
-"t": "No new Galaxy Watch in 2027 as Samsung eyes a two-year cycle for smartwatches",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://www.digitaltrends.com/phones/moto-tag-3-appears-in-new-color-options-before-motorola-has-even-announced-it/",
-"t": "Moto Tag 3 shows up in new colors before Motorola even announces it",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-"t": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
-"u": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-"t": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-"ts": "2026-11-22T09:57:21.595984+00:00"
-},
-{
 "u": "https://www.techmeme.com/261122/p9",
 "t": "OpenAI shares its models' perplexity, or how well they predict data, and proposes pacing limits on such metrics, citing a possible 2027 \"avalanche\" of advances (Jakub Pachocki/OpenAI)",
 "ts": "2026-11-22T18:35:47.490784+00:00"
@@ -3419,6 +3359,66 @@
 "u": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
 "t": "US charges ShinyHunters members of operating BreachForums hacker forum",
 "ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://www.androidauthority.com/moto-ai-pin-leak-3749394/",
+"t": "Motorola’s Moto AI Pin surfaces in two colors with an automatic lens cover for privacy",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+"t": "Chip stocks fall after House passes bill tightening AI export controls",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres",
+"t": "Lessons From Strict Overcommit on Postgres",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://wf.fivetran.com/blog/build-vs-buy-in-the-ai-era",
+"t": "Build vs. buy in the AI era | Blog | Fivetran",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
+"t": "Guardio vs Bitdefender: Browser Protection or Full Suite",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+"t": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://www.techmeme.com/261222/p33",
+"t": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://vimeo.com/127605643",
+"t": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+"t": "Uber and WeRide expand self-driving vehicle partnership to London",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+"t": "FTC sues Roblox for allegedly deceiving parents about child safety",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
+"t": "Thin laptops are great, but there are a few drawbacks to consider before buying",
+"ts": "2026-12-22T18:03:37.448070+00:00"
+},
+{
+"u": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+"t": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+"ts": "2026-12-22T18:03:37.448070+00:00"
 }
 ]
 }

@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-22T09:15:17+00:00",
+ "updated": "2026-12-22T18:03:37+00:00",
  "stories": [
+  {
+   "title": "Motorola’s Moto AI Pin surfaces in two colors with an automatic lens cover for privacy",
+   "url": "https://www.androidauthority.com/moto-ai-pin-leak-3749394/",
+   "summary": "Leaked images give us a look at Motorola’s wearable 4K camera ahead of CES 2027.",
+   "source": "Android Authority",
+   "category": "AI",
+   "when": "2026-12-22T17:56:25+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "source": "CNBC Tech",
+   "category": "AI",
+   "when": "2026-12-22T17:41:51+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "Lessons From Strict Overcommit on Postgres",
+   "url": "https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres",
+   "summary": "Strict memory overcommit protects ClickHouse Managed Postgres from the OOM killer, but every process on the VM shares the commit limit. Here is how a Ruby upgrade and preloading pg tokenizer hit it, and how we fixed both.",
+   "source": "ClickHouse",
+   "category": "Data Engineering",
+   "when": "2026-12-22T16:34:02+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "Build vs. buy in the AI era | Blog | Fivetran",
+   "url": "https://wf.fivetran.com/blog/build-vs-buy-in-the-ai-era",
+   "summary": "The real question is not whether your engineers can build data infrastructure — it’s whether rebuilding and maintaining it for every AI initiative is the best use of their time and budget.",
+   "source": "Fivetran",
+   "category": "Data Engineering",
+   "when": "2026-12-22T15:27:09+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
+   "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
+   "summary": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-22T16:53:47+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
+   "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+   "summary": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-22T15:00:00+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
+   "url": "https://www.techmeme.com/261222/p33",
+   "summary": "No Priors on YouTube : An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more — NVIDIA's next chapter could reshape not just…",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-22T17:50:02+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+   "url": "https://vimeo.com/127605643",
+   "summary": "This short film, documenting the transition from hot-metal typesetting to a computerized photographic production process, felt as relevant as it could ever be as many of us go through grief over what our craft has become.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-22T17:46:14+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-22T17:21:13+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+   "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-22T16:36:21+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
+   "url": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
+   "summary": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-22T17:45:00+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
+  {
+   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+   "source": "Cloudflare",
+   "category": "Security",
+   "when": "2026-12-22T17:10:18+00:00",
+   "batch": "2026-12-22T18:03:37+00:00"
+  },
   {
    "title": "Sources: ByteDance, Alibaba, Tencent, and others commit to buying 2M+ Intel Crescent Island AI chips, potentially worth $20B+, but have yet to place firm orders (Reuters)",
    "url": "https://www.techmeme.com/261222/p8",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-17T20:00:00+00:00",
    "batch": "2026-12-17T21:23:31+00:00"
-  },
-  {
-   "title": "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses",
-   "url": "https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/",
-   "summary": "A December 2026 arXiv paper found Freehand cut cost per task 49.2% across 11 frontier comparisons, but on GPT-6 Sol it passed 5.7 fewer jobs per 100.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-17T14:00:00+00:00",
-   "batch": "2026-12-17T21:23:31+00:00"
-  },
-  {
-   "title": "This 27B AI Coding Model Is Smaller Than 6GB",
-   "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
-   "summary": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-17T13:00:00+00:00",
-   "batch": "2026-12-17T21:23:31+00:00"
-  },
-  {
-   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\".",
-   "source": "CNBC Tech",
-   "category": "Tech",
-   "when": "2026-12-17T21:23:15+00:00",
-   "batch": "2026-12-17T21:23:31+00:00"
-  },
-  {
-   "title": "Here’s the latest",
-   "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
-   "summary": "",
-   "source": "New York Times Tech",
-   "category": "Tech",
-   "when": "2026-12-17T21:21:07+00:00",
-   "batch": "2026-12-17T21:23:31+00:00"
-  },
-  {
-   "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-   "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-17T21:03:48+00:00",
-   "batch": "2026-12-17T21:23:31+00:00"
-  },
-  {
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-17T20:58:38+00:00",
-   "batch": "2026-12-17T21:23:31+00:00"
-  },
-  {
-   "title": "Android 18 Beta 2 for Pixel rolling out",
-   "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
-   "summary": "Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices today. It comes just under two weeks after the initial release. more.",
-   "source": "9to5Google",
-   "category": "Gadgets",
-   "when": "2026-12-17T21:19:33+00:00",
-   "batch": "2026-12-17T21:23:31+00:00"
-  },
-  {
-   "title": "Shoppers complain their gift card balances are being leeched away before Christmas following cyberattack at key provider",
-   "url": "https://www.techradar.com/pro/security/shoppers-complain-their-gift-card-balances-are-being-leeched-away-before-christmas-following-cyberattack-at-key-provider",
-   "summary": "British shoppers report missing gift card balances following Runa cybersecurity incident, while additional attacks disrupt voucher services across several European countries.",
-   "source": "TechRadar",
-   "category": "Security",
-   "when": "2026-12-17T21:15:00+00:00",
-   "batch": "2026-12-17T21:23:31+00:00"
-  },
-  {
-   "title": "Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures and Salesforce (Will Maddox/Axios)",
-   "url": "https://www.techmeme.com/261217/p43",
-   "summary": "Will Maddox / Axios : Ellipsis Health, whose AI voice agent Sage checks in on patients between doctor visits, raised a $70M Series B led by CVS Health Ventures and Salesforce — Ellipsis Health raised a $70 million Series B to…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-17T17:11:23+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "Sketch co-founders launch Elyx, a free Mac app for designing with AI",
-   "url": "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/",
-   "summary": "Elyx for Mac is out of beta today . The free design app from Sketch co-founders Pieter Omvlee and Emanuel Sá works with the ChatGPT or Claude subscription you already have. more.",
-   "source": "9to5Mac",
-   "category": "AI",
-   "when": "2026-12-17T17:10:24+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "Plan your Fabric governance architecture with policies (Preview)",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
-   "summary": "Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and workloads should be available, who can use them, and where.",
-   "source": "Microsoft Fabric",
-   "category": "Data Engineering",
-   "when": "2026-12-17T17:00:00+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "Databricks raises $4bn at a $236bn valuation as revenue passes $8bn",
-   "url": "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn",
-   "summary": "Databricks has raised $4bn at a $236bn valuation and says its revenue run rate has passed $8bn. The data and AI company announced both on Wednesday, 16 December, in a press release. TPG led the round. Clearlake, J.P.",
-   "source": "The Next Web",
-   "category": "Data Engineering",
-   "when": "2026-12-17T16:51:04+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
   }
  ]
 }
