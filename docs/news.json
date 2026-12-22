@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-21T20:20:36+00:00",
+ "updated": "2026-12-22T09:15:17+00:00",
  "stories": [
+  {
+   "title": "Sources: ByteDance, Alibaba, Tencent, and others commit to buying 2M+ Intel Crescent Island AI chips, potentially worth $20B+, but have yet to place firm orders (Reuters)",
+   "url": "https://www.techmeme.com/261222/p8",
+   "summary": "Reuters : Sources: ByteDance, Alibaba, Tencent, and others commit to buying 2M+ Intel Crescent Island AI chips, potentially worth $20B+, but have yet to place firm orders — Intel has won major purchase commitments for its new…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-22T09:10:01+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day waiting period aimed at slowing recursive self-improvement (Anthropic)",
+   "url": "https://www.techmeme.com/261222/p7",
+   "summary": "Anthropic : Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day waiting period aimed at slowing recursive self-improvement — On November 30, we announced a small step toward a…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-22T09:04:03+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "Your Business, Always Current: Wherever It Runs",
+   "url": "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
+   "summary": "Your most important systems aren't moving to the cloud. Learn how to build a Streamhouse on Confluent Platform and Private Cloud, and decide what leaves your environment.",
+   "source": "Confluent",
+   "category": "Data Engineering",
+   "when": "2026-12-22T06:31:15+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "The modern data mindset is your key to unlocking data integration",
+   "url": "https://wf.fivetran.com/blog/the-modern-data-mindset-is-your-key-to-unlocking-data-integration",
+   "summary": "Command and control your data with our new ultimate guide.",
+   "source": "Fivetran",
+   "category": "Data Engineering",
+   "when": "2026-12-22T02:34:33+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "Football League Simulation in R: Poisson & Monte Carlo",
+   "url": "https://www.r-bloggers.com/2026/12/football-league-simulation-in-r-poisson-monte-carlo/",
+   "summary": "FOOTBALL ANALYTICS · MONTE CARLO · R PROGRAMMING How to Simulate an Entire Football League Season in R From estimated team strengths to 10,000 simulated league tables: a reproducible football forecasting workflow.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-21T21:11:47+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+   "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+   "summary": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-21T15:00:00+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
+   "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/",
+   "summary": "Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity chosen by…",
+   "source": "InfoQ",
+   "category": "Tech",
+   "when": "2026-12-22T09:00:00+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "China summons its chipmakers over threat from new US controls",
+   "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+   "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation.",
+   "source": "Financial Times Tech",
+   "category": "Tech",
+   "when": "2026-12-22T08:56:04+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "Metafin raises Rs 150 Cr in Series B round led by Lightrock",
+   "url": "https://entrackr.com/snippets/metafin-raises-rs-150-cr-in-series-b-round-led-by-lightrock-12936447",
+   "summary": "Rural-focused cleantech financing startup Metafin has raised Rs 150 crore in a Series B funding round led by London-headquartered investment platform Lightrock, with participation from existing investors.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-22T09:08:18+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "Triton Investment Advisors closes second fund at Rs 275 Cr",
+   "url": "https://entrackr.com/snippets/triton-investment-advisors-closes-second-fund-at-rs-275-cr-12936320",
+   "summary": "Triton Investment Advisors LLP, a venture capital firm focused on B2B technology businesses, has closed its second fund, Triton Fund II, at Rs 275 crore, exceeding its target of Rs 240 crore.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-22T08:26:56+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "Verizon confirms price hikes of up to $5 per line for grandfathered unlimited plans in January 2027",
+   "url": "https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/",
+   "summary": "Get More, Play More, pay more.",
+   "source": "Android Authority",
+   "category": "Gadgets",
+   "when": "2026-12-22T09:10:11+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
+  {
+   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-22T09:01:11+00:00",
+   "batch": "2026-12-22T09:15:17+00:00"
+  },
   {
    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-17T16:51:04+00:00",
    "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-   "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-   "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-17T15:00:00+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "Football Player Similarity in R: PCA and Clustering",
-   "url": "https://www.r-bloggers.com/2026/12/football-player-similarity-in-r-pca-and-clustering/",
-   "summary": "FOOTBALL ANALYTICS · MACHINE LEARNING · PLAYER SCOUTING Football Player Similarity Using PCA and Clustering in R Build a data-driven football scouting system using principal component analysis, K-means clustering, statistical…",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-17T14:56:40+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "Stable ABI for Free-Threaded Builds",
-   "url": "https://blog.python.org/2026/12/abi3t/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-17T17:13:59+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "FERC approves the gas pipeline for Oracle’s $165B New Mexico data centre",
-   "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter",
-   "summary": "FERC voted 5-0 on Thursday to approve Energy Transfer’s 17.8-mile Green Chile pipeline, which will fuel Project Jupiter, the up-to-$165B data centre Oracle is building for OpenAI in New Mexico.",
-   "source": "The Next Web",
-   "category": "Tech",
-   "when": "2026-12-17T17:07:57+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-   "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-   "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-17T17:00:00+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-17T17:00:00+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "A Govee security bug exposed 399,000 home coordinates, and the company’s fix isn’t finished yet",
-   "url": "https://www.digitaltrends.com/home/govees-security-flaw-exposed-location-of-thousands-of-homes-and-is-yet-to-be-patched/",
-   "summary": "Govee's encryption keys just got hacked exposing precise location of thousands of US homes, and its still not completely patched.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-17T17:12:51+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "Hackers hide malware in Hugging Face AI models to gain remote access to victims' computers — experts warn users to 'check every pickle file you download from a third party before loading it'",
-   "url": "https://www.techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it",
-   "summary": "Pickles are bad for you, and you should probably avoid them. Go for safetensors instead, whenever it's an option.",
-   "source": "TechRadar",
-   "category": "Security",
-   "when": "2026-12-17T17:05:00+00:00",
-   "batch": "2026-12-17T17:15:43+00:00"
-  },
-  {
-   "title": "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive",
-   "url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive",
-   "summary": "GPT-6.3 Astra gives OpenAI a stronger position in coding and agentic AI, two areas where Anthropic has been competing aggressively.",
-   "source": "Analytics India",
-   "category": "AI",
-   "when": "2026-12-17T08:33:02+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Google now lets you make its new Gemini agent the default experience",
-   "url": "https://www.androidauthority.com/google-gemini-agent-default-startup-setting-3747540/",
-   "summary": "Your ongoing conversation with the agent is now one tap closer.",
-   "source": "Android Authority",
-   "category": "AI",
-   "when": "2026-12-17T08:10:22+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
-   "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
-   "summary": "The cost of a stale audienceIn many teams, engagement data reaches the lakehouse.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-16T22:28:20+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
-  },
-  {
-   "title": "Data choice: Building a more open, competitive future | Blog | Fivetran",
-   "url": "https://wf.fivetran.com/blog/data-choice-building-a-more-open-competitive-future",
-   "summary": "Organizations deserve the freedom to innovate, compete, and better serve the people who depend on them.",
-   "source": "Fivetran",
-   "category": "Data Engineering",
-   "when": "2026-12-16T21:44:51+00:00",
-   "batch": "2026-12-17T08:38:44+00:00"
   }
  ]
 }

@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.digitaltrends.com/cool-tech/google-gemini-ai-gif-generation/",
-"t": "Forget searching for GIFs, Gemini can now make its own",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai",
-"t": "Two groups verify mathematician’s claim that Claude helped prove mathematics problem",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://montecarlo.ai/blog-agentic-data-quality",
-"t": "Agentic Data Quality: Why Your Data Needs It Twice",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/",
-"t": "Drowning in clicks: Scaling Black Friday pipelines with Managed Airflow agents",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://towardsdatascience.com/how-to-learn-supply-chain-analytics-in-2027-with-claude-code/",
-"t": "How to Learn Supply Chain Analytics in 2027 with Claude Code",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://towardsdatascience.com/five-guardrails-that-limit-the-damage-an-ai-agent-can-do/",
-"t": "Five Guardrails That Limit the Damage an AI Agent Can Do",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://www.infoq.com/news/2026/11/grafana-13-3-shared-variables/",
-"t": "Grafana 13.3 Adds Shared Dashboard Variables and Notebooks",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-"t": "The UN fails to agree on rules regulating ‘killer robots’",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://www.techradar.com/gaming/as-we-mourn-bioware-its-the-perfect-time-to-revisit-baldurs-gate",
-"t": "After all this time, the first Baldur’s Gate is still a whimsical masterpiece, and BioWare’s gift to the world",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/21/trump-says-reported-fbi-database-hack-is-not-good/",
-"t": "Trump says reported FBI database hack is ‘not good’",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://www.engadget.com/2318875/why-apple-vision-pro-did-not-take-off-vs-meta-vr/",
-"t": "Why Apple Vision Pro never took off like Meta's VR headsets",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/articles/2026-11-21/crowdstrike-s-talks-with-zscaler-show-ai-led-cyber-consolidation",
-"t": "Crowdstrike’s Talks With Zscaler Show AI-Led Cyber Consolidation",
-"ts": "2026-11-21T20:36:40.006893+00:00"
-},
-{
 "u": "https://www.netmeister.org/blog/claude-delusion.html",
 "t": "The Claude Delusion",
 "ts": "2026-11-22T09:57:21.595984+00:00"
@@ -3419,6 +3359,66 @@
 "u": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
 "t": "AT&T will pay out millions of dollars following two massive data breaches",
 "ts": "2026-12-21T20:20:36.670148+00:00"
+},
+{
+"u": "https://www.techmeme.com/261222/p8",
+"t": "Sources: ByteDance, Alibaba, Tencent, and others commit to buying 2M+ Intel Crescent Island AI chips, potentially worth $20B+, but have yet to place firm orders (Reuters)",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://www.techmeme.com/261222/p7",
+"t": "Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day waiting period aimed at slowing recursive self-improvement (Anthropic)",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
+"t": "Your Business, Always Current: Wherever It Runs",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://wf.fivetran.com/blog/the-modern-data-mindset-is-your-key-to-unlocking-data-integration",
+"t": "The modern data mindset is your key to unlocking data integration",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://www.r-bloggers.com/2026/12/football-league-simulation-in-r-poisson-monte-carlo/",
+"t": "Football League Simulation in R: Poisson & Monte Carlo",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+"t": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/",
+"t": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+"t": "China summons its chipmakers over threat from new US controls",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://entrackr.com/snippets/metafin-raises-rs-150-cr-in-series-b-round-led-by-lightrock-12936447",
+"t": "Metafin raises Rs 150 Cr in Series B round led by Lightrock",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://entrackr.com/snippets/triton-investment-advisors-closes-second-fund-at-rs-275-cr-12936320",
+"t": "Triton Investment Advisors closes second fund at Rs 275 Cr",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/",
+"t": "Verizon confirms price hikes of up to $5 per line for grandfathered unlimited plans in January 2027",
+"ts": "2026-12-22T09:15:17.970642+00:00"
+},
+{
+"u": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+"t": "US charges ShinyHunters members of operating BreachForums hacker forum",
+"ts": "2026-12-22T09:15:17.970642+00:00"
 }
 ]
 }
