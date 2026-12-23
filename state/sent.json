@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://analyticsindiamag.com/ai-features/from-sarvam-to-all-that-happened-at-the-bengaluru-tech-summit-2026",
-"t": "From Sarvam Tie-Up to Drones, All That Happened at Bengaluru Tech Summit 2026",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://www.techmeme.com/261123/p11",
-"t": "Z.ai launches GLM-5.4, a 750B-parameter flagship model built on its Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T models (Z.ai)",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-297",
-"t": "Data Engineering Weekly #297",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://montecarlo.ai/kpis-for-the-ai-platform-team",
-"t": "Mind the Seams: KPIs for the AI Platform Team",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://www.r-bloggers.com/2026/11/seeing-nucleotides-as-images/",
-"t": "Seeing nucleotides as images",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://www.r-bloggers.com/2026/11/pyr-js-python-and-r-in-html-documentation-and-examples/",
-"t": "pyr.js: Python and R in HTML, documentation and examples",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://www.techmeme.com/261123/p12",
-"t": "CrowdStrike agrees to acquire Zscaler, which develops network security tools, for $43.9B in an all-stock deal, one of the largest-ever deals in the sector (Bloomberg)",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://blog.veitheller.de/Simple_Sudoku_Solvers_SIII%2C_EIII%3A_Verilog.html",
-"t": "Simple Sudoku Solver in Verilog",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://yourstory.com/2026/11/taking-a-personal-loan-with-variable-income-heres-how-to-plan-your-emi-smartly",
-"t": "Taking a personal loan with variable income? Here's how to plan your EMI smartly",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://entrackr.com/fintrackr/pee-safes-revenue-jumps-54-to-rs-126-cr-in-fy26-posts-rs-7-cr-loss-12834219",
-"t": "Pee Safe’s revenue jumps 54% to Rs 126 Cr in FY26, posts Rs 7 Cr loss",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://www.androidauthority.com/best-new-android-app-2026-poll-results-3738186/",
-"t": "Reader survey says this is the best new Android app launched in 2026",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
-"u": "https://www.thehindu.com/news/national/cybercriminals-may-hijack-account-if-whatsapp-web-session-left-logged-in-on-public-computer-govt/article71734286.ece",
-"t": "Cybercriminals may hijack account if WhatsApp Web session left logged in on public computer: Govt",
-"ts": "2026-11-23T10:56:14.536473+00:00"
-},
-{
 "u": "https://www.androidauthority.com/personal-intelligence-ai-mode-3738563/",
 "t": "Google Search AI Mode adds Wallet Personal Intelligence, with Drive and Gemini coming soon",
 "ts": "2026-11-23T22:46:11.287644+00:00"
@@ -3419,6 +3359,66 @@
 "u": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
 "t": "Man pleads guilty to laundering crypto stolen in $190 million heist",
 "ts": "2026-12-23T08:55:36.743317+00:00"
+},
+{
+"u": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+"t": "Whoop wants its AI agent to talk to your doctor – here’s how",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://www.techradar.com/home/smart-speakers/apple-homepod-mini-2-review",
+"t": "Apple HomePod mini 2 review: Siri AI isn't the game-changer it needs to be for a 50% price jump",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
+"t": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+"t": "Mind the gap between rocket ships and reality",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+"t": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+"t": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://www.sqlbi.com/tv/compare-different-storage-engines-for-semantic-models/",
+"t": "Compare different storage engines for semantic models",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://www.sqlbi.com/articles/parquet-files-and-delta-tables-in-direct-lake/",
+"t": "Parquet files and Delta tables in Direct Lake",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://www.techradar.com/pro/get-an-rtx-5090-laptop-for-less-than-usd3-900-lenovos-16-inch-legion-pro-7i-with-1tb-ssd-and-32gb-ram-is-now-usd1-400-cheaper-with-microsofts-25-years-of-xbox-bundle",
+"t": "Get an RTX 5090 laptop for less than $3,900 — Lenovo’s 16-inch Legion Pro 7i with 1TB SSD and 32GB RAM is now $1,400 cheaper with Microsoft’s 25 years of XBOX bundle",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/",
+"t": "Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://www.tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review",
+"t": "Acer ProDesigner PE270X 27-inch 5K professional monitor review: Tremendous pixel density and perfect color",
+"ts": "2026-12-23T17:59:48.184040+00:00"
+},
+{
+"u": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+"t": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+"ts": "2026-12-23T17:59:48.184040+00:00"
 }
 ]
 }

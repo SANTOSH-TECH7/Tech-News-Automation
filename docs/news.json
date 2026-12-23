@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-23T08:55:36+00:00",
+ "updated": "2026-12-23T17:59:48+00:00",
  "stories": [
+  {
+   "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
+   "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+   "summary": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
+   "source": "ZDNET",
+   "category": "AI",
+   "when": "2026-12-23T17:29:40+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "Apple HomePod mini 2 review: Siri AI isn't the game-changer it needs to be for a 50% price jump",
+   "url": "https://www.techradar.com/home/smart-speakers/apple-homepod-mini-2-review",
+   "summary": "The HomePod mini 2 is an excellent Apple smart speaker that looks better than ever, but its increased price puts it in competition with better-sounding rivals.",
+   "source": "TechRadar",
+   "category": "AI",
+   "when": "2026-12-23T17:27:24+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
+   "url": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
+   "summary": "AWS Glue Data Catalog now captures data lineage from source tables through transformation jobs to the Amazon SageMaker AI models built on them.",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-23T16:30:13+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "Mind the gap between rocket ships and reality",
+   "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+   "summary": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-23T16:00:00+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+   "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+   "summary": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-23T15:00:00+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
+   "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+   "summary": "A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-23T14:00:00+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "Compare different storage engines for semantic models",
+   "url": "https://www.sqlbi.com/tv/compare-different-storage-engines-for-semantic-models/",
+   "summary": "Semantic models can store data using different storage engines: VertiPaq (Import), Delta/Parquet (Direct Lake), DirectQuery over SQL, and composite models (formerly known as DirectQuery over Analysis Services and Power BI…",
+   "source": "SQLBI",
+   "category": "BI & Analytics",
+   "when": "2026-12-22T12:00:43+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "Parquet files and Delta tables in Direct Lake",
+   "url": "https://www.sqlbi.com/articles/parquet-files-and-delta-tables-in-direct-lake/",
+   "summary": "This article describes the structure of the Parquet files of a Delta table and explains how Direct Lake transcodes them into VertiPaq dictionaries and segments. This content is exclusive to SQLBI+ subscribers.",
+   "source": "SQLBI",
+   "category": "BI & Analytics",
+   "when": "2026-12-22T11:08:41+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "Get an RTX 5090 laptop for less than $3,900 — Lenovo’s 16-inch Legion Pro 7i with 1TB SSD and 32GB RAM is now $1,400 cheaper with Microsoft’s 25 years of XBOX bundle",
+   "url": "https://www.techradar.com/pro/get-an-rtx-5090-laptop-for-less-than-usd3-900-lenovos-16-inch-legion-pro-7i-with-1tb-ssd-and-32gb-ram-is-now-usd1-400-cheaper-with-microsofts-25-years-of-xbox-bundle",
+   "summary": "For creative professionals, the Legion Pro 7i holds nothing back.",
+   "source": "TechRadar",
+   "category": "Tech",
+   "when": "2026-12-23T17:51:41+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal",
+   "url": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/",
+   "summary": "Early backer and hedge fund Steadview Capital today sold 18.9 Lakh shares of listed omnichannel jewellery brand BlueStone via an.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-23T17:00:15+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "Acer ProDesigner PE270X 27-inch 5K professional monitor review: Tremendous pixel density and perfect color",
+   "url": "https://www.tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review",
+   "summary": "Acer delivers a professional monitor with 5K 5120x2880 pixels that’s suitable for casual gaming with a 72 Hz refresh rate and 144 Hz in QHD resolution.",
+   "source": "Tom's Hardware",
+   "category": "Gadgets",
+   "when": "2026-12-23T17:40:00+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
+  {
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-23T17:40:49+00:00",
+   "batch": "2026-12-23T17:59:48+00:00"
+  },
   {
    "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
    "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-18T15:00:00+00:00",
    "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
-   "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
-   "summary": "How attackers copy models via distillation or tamper with data, weights, and knowledge bases, and why visibility, limited trust, and governance help.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-18T14:00:00+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
-   "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
-   "summary": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-18T12:00:00+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "Bain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February (Bloomberg)",
-   "url": "https://www.techmeme.com/261218/p21",
-   "summary": "Bloomberg : Bain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February — Bain Capital-owned Bridge Data Centres is terminating…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-18T16:45:02+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
-   "url": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/",
-   "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
-   "source": "ZDNET",
-   "category": "Tech",
-   "when": "2026-12-18T16:33:50+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
-   "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
-   "summary": "The third week of December saw a total fundraise of $368 million from 30 deals, with investor bets across consumer brands, healthtech, defencetech, spacetech and hardware.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-18T15:44:24+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
-   "url": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/",
-   "summary": "Sachin Bansal’s Navi filed its draft IPO papers with SEBI last week. That’s a headline we first saw in 2022.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-18T14:35:10+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "Your car touchscreen’s font can distract you while driving—and that’s a problem",
-   "url": "https://www.digitaltrends.com/cars/your-car-touchscreens-font-can-distract-you-while-driving-and-thats-a-problem/",
-   "summary": "In-car navigations have changed but what you read on them can impact your driving.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-18T16:46:29+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "source": "BBC Technology",
-   "category": "Security",
-   "when": "2026-12-18T16:25:48+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
-   "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
-   "summary": "Truecaller has entered into an agreement to acquire 100% of the shares in TaskGenie, an India-based AI startup that develops the AI-powered call assistant application hiRobin.",
-   "source": "Entrackr",
-   "category": "AI",
-   "when": "2026-12-18T08:31:14+00:00",
-   "batch": "2026-12-18T08:31:26+00:00"
-  },
-  {
-   "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-   "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-   "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.",
-   "source": "MarkTechPost",
-   "category": "AI",
-   "when": "2026-12-18T08:24:50+00:00",
-   "batch": "2026-12-18T08:31:26+00:00"
-  },
-  {
-   "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
-   "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
-   "summary": "We're excited to announce the general availability of Search Optimization. It speeds.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-18T05:30:30+00:00",
-   "batch": "2026-12-18T08:31:26+00:00"
-  },
-  {
-   "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
-   "url": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
-   "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out.",
-   "source": "Data Engineering Weekly",
-   "category": "Data Engineering",
-   "when": "2026-12-18T01:38:26+00:00",
-   "batch": "2026-12-18T08:31:26+00:00"
   }
  ]
 }
