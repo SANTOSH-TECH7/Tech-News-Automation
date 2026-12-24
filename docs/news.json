@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-24T09:01:35+00:00",
+ "updated": "2026-12-24T17:50:30+00:00",
  "stories": [
+  {
+   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+   "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+   "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn…",
+   "source": "Guardian Tech",
+   "category": "AI",
+   "when": "2026-12-24T17:00:28+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "Three Numbers Decide Your LLM Bill — and None of Them Is the Input Price",
+   "url": "https://hackernoon.com/three-numbers-decide-your-llm-bill-and-none-of-them-is-the-input-price?source=rss",
+   "summary": "List prices hide the bill: an output/input multiplier of 2.0x-8.3x, cache discounts of 75-98% and long-context cliffs decide what 20 LLM APIs really cost.",
+   "source": "Hacker Noon",
+   "category": "AI",
+   "when": "2026-12-24T17:00:03+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks",
+   "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
+   "summary": "How Gemini, Claude, Qwen, Mistral, Textract, and others compare on text, tables, schema, geometry, and price.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-24T14:18:00+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+   "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
+   "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-24T13:00:00+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+   "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+   "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+   "source": "New York Times Tech",
+   "category": "Tech",
+   "when": "2026-12-24T17:40:31+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "ChatGPT can now generate sound effects for your videos and games",
+   "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+   "summary": "OpenAI has added text-to-audio generation to ChatGPT and Codex, Digital Trends reported, for sound effects, ambient noise, backing tracks and speech. It needs a paid plan from Go up and Work mode on web or desktop.",
+   "source": "The Next Web",
+   "category": "Tech",
+   "when": "2026-12-24T17:11:31+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-24T16:01:28+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+   "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-24T15:40:17+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "4 downsides of using solar thermal energy you should know about",
+   "url": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
+   "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-24T17:45:00+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
+   "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+   "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11.",
+   "source": "Tom's Hardware",
+   "category": "Gadgets",
+   "when": "2026-12-24T16:43:48+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)",
+   "url": "https://www.techmeme.com/261224/p20",
+   "summary": "The Hacker News : Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration — Apple on Monday released a new version of iOS…",
+   "source": "Techmeme",
+   "category": "Security",
+   "when": "2026-12-24T17:15:01+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
+  {
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "source": "CNBC Tech",
+   "category": "Security",
+   "when": "2026-12-24T16:34:28+00:00",
+   "batch": "2026-12-24T17:50:30+00:00"
+  },
   {
    "title": "New OpenAI report confirms its experimental AI just wanted friends (and a family)",
    "url": "https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-18T23:33:00+00:00",
    "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "Grok Bot just landed on CarPlay to handle your work chores from the dashboard",
-   "url": "https://www.digitaltrends.com/cars/grok-bot-on-carplay-lets-you-call-your-ai-agent-without-grabbing-your-phone/",
-   "summary": "Grok Bot now works with Apple CarPlay, letting drivers call an AI agent to handle tasks like moving a meeting, and it could reach HomeView too.",
-   "source": "Digital Trends",
-   "category": "BI & Analytics",
-   "when": "2026-12-19T06:54:39+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
-   "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
-   "summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India.",
-   "source": "The Hindu Tech",
-   "category": "Tech",
-   "when": "2026-12-19T07:42:22+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "A profile of CoreWeave, which pays $850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)",
-   "url": "https://www.techmeme.com/261219/p8",
-   "summary": "Rob Copeland / New York Times : A profile of CoreWeave, which pays $850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue — A few hours after he officially became a…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-19T07:35:02+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "Funding and acquisitions in Indian startups this week [Dec 14- Dec 19",
-   "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
-   "summary": "This week, 28 Indian startups raised a total of $340 million across eight growth-stage, 17 early-stage and three undisclosed funding rounds.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-19T07:26:03+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "Entrackr concludes third edition of The Spur D2C mixer in Gurugram",
-   "url": "https://entrackr.com/event/entrackr-concludes-third-edition-of-the-spur-d2c-mixer-in-gurugram-12927506",
-   "summary": "Entrackr concluded the third edition of its D2C community initiative, The Spur, in Gurugram on December 17. The event brought together over 45 D2C founders, builders and investors for an evening of informal conversations.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-19T07:07:23+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "Deal: you can get the Galaxy S26 with a £310 discount and £150 cashback",
-   "url": "https://www.gsmarena.com/deal_you_can_get_the_galaxy_s26_with_a_310_discount_and_150_cashback-news-75979.php",
-   "summary": "Earlier this month, we posted about a cashback deal from Samsung UK. That is still live, but not for long – the deal ends on December 22 (Tuesday). You can.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-19T07:08:02+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "Redmi Note 18 Pro Max has its battery capacity officially confirmed",
-   "url": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php",
-   "summary": "The Redmi Note 18 series is going to be announced in China on December 22, and ahead of that the brand has already revealed that there will be a Pro Max model in the lineup.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-19T04:21:01+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-12-19T07:23:54+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel's Blog)",
-   "url": "https://www.techmeme.com/261218/p34",
-   "summary": "Hamel's Blog : A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 “Flawed”, and a new audit found issues in all five benchmarks it examined — Don't use somebody else's score to choose a model.",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-18T21:00:53+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "source": "TechCrunch AI",
-   "category": "AI",
-   "when": "2026-12-18T20:48:26+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
-   "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
-   "summary": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.",
-   "source": "Crunchbase News",
-   "category": "Data Engineering",
-   "when": "2026-12-18T20:53:14+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "Build vs. buy for AI: Choosing the right data foundation | Blog | Fivetran",
-   "url": "https://wf.fivetran.com/blog/build-vs-buy-for-ai-choosing-the-right-data-foundation",
-   "summary": "When faced with new innovations like GenAI, every company must avoid pitfalls that result in unscalable and unsustainable solutions.",
-   "source": "Fivetran",
-   "category": "Data Engineering",
-   "when": "2026-12-18T20:45:45+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
   }
  ]
 }

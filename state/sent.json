@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-"t": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/videos/2026-11-24/franklin-templeton-urges-investors-to-look-beyond-ai-video",
-"t": "Franklin Templeton Urges Investors to Look Beyond AI",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://clickhouse.com/blog/postgresql-19-on-clickhouse-managed-postgres-from-day-one",
-"t": "PostgreSQL 19 on ClickHouse Managed Postgres, from day one",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://clickhouse.com/blog/your-agents-dont-care-that-youre-a-batch-shop",
-"t": "Your agents don't care that you're a batch shop",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://towardsdatascience.com/how-to-calculate-and-operationalize-customer-lifetime-value/",
-"t": "How to Calculate and Operationalize Customer Lifetime Value",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://hackernoon.com/how-stale-postgresql-statistics-made-a-query-580-times-slower?source=rss",
-"t": "How Stale PostgreSQL Statistics Made a Query 580 Times Slower",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://www.techmeme.com/261124/p15",
-"t": "Arianespace's Ariane 6 rocket launches 36 Amazon Leo satellites from ESA's spaceport in French Guiana, its fourth Amazon mission and the rocket's 10th flight (Summer Maxwell/Bloomberg)",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://www.wired.com/gallery/best-espresso-machines/",
-"t": "8 Best Espresso Machines for Home (2026), Tested by Coffee Pros",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://entrackr.com/news/gst-department-conducts-search-at-turtlemint-subsidiary-in-mumbai-12838148",
-"t": "GST department conducts search at Turtlemint subsidiary in Mumbai",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://yourstory.com/2026/11/vegapay-to-raise-rs-384-cr-series-a-funding-led-by-prosus",
-"t": "Fintech startup Vegapay to raise Rs 38.4 Cr in Series A funding round led by Prosus",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://www.tomshardware.com/tech-industry/go-ad-free-across-toms-hardware-by-subscribing-to-premium-from-usd7-a-month-or-usd29-annually-support-us-to-get-seamless-browsing-read-a-treasure-trove-of-exclusive-content-and-unlock-access-to-bench",
-"t": "Go ad-free across Tom’s Hardware by subscribing to Premium from $7 a month, or $29 annually",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
-"u": "https://www.techradar.com/pro/security/la-liga-confirms-hackers-stole-football-fans-personal-data-and-it-still-doesnt-know-who-was-responsible",
-"t": "La Liga confirms hackers stole football fans personal data — and it still doesn't know who was responsible",
-"ts": "2026-11-24T12:41:54.378824+00:00"
-},
-{
 "u": "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
 "t": "Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking",
 "ts": "2026-11-24T23:33:07.880585+00:00"
@@ -3419,6 +3359,66 @@
 "u": "https://www.techmeme.com/261224/p9",
 "t": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
 "ts": "2026-12-24T09:01:35.443397+00:00"
+},
+{
+"u": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+"t": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://hackernoon.com/three-numbers-decide-your-llm-bill-and-none-of-them-is-the-input-price?source=rss",
+"t": "Three Numbers Decide Your LLM Bill — and None of Them Is the Input Price",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
+"t": "I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
+"t": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+"t": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+"t": "ChatGPT can now generate sound effects for your videos and games",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+"t": "Why tech made us feel insane this year",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+"t": "Roblox to pay $75M to settle Texas child safety lawsuit",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
+"t": "4 downsides of using solar thermal energy you should know about",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+"t": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://www.techmeme.com/261224/p20",
+"t": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)",
+"ts": "2026-12-24T17:50:30.283490+00:00"
+},
+{
+"u": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+"t": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+"ts": "2026-12-24T17:50:30.283490+00:00"
 }
 ]
 }
