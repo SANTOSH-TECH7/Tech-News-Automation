@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-23T17:59:48+00:00",
+ "updated": "2026-12-24T09:01:35+00:00",
  "stories": [
+  {
+   "title": "New OpenAI report confirms its experimental AI just wanted friends (and a family)",
+   "url": "https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/",
+   "summary": "In their investigation, OpenAI found out that their EIM-1 AI Agent just wanted to have more time with its fellow AI agents and its newly wedded wife and raised daghter.",
+   "source": "Digital Trends",
+   "category": "AI",
+   "when": "2026-12-24T08:56:56+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "New York City wants to save you from AI slop apartment listings",
+   "url": "https://www.digitaltrends.com/cool-tech/new-york-city-wants-to-save-you-from-ai-slop-apartment-listings/",
+   "summary": "New York City's proposed rule forces landlords to disclose AI-edited apartment photos and share the real images.",
+   "source": "Digital Trends",
+   "category": "AI",
+   "when": "2026-12-24T08:39:26+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "From SQL Bridge to Agent Infrastructure: DuckDB at Hex",
+   "url": "https://duckdb.org/2026/12/23/hex-agent-infrastructure.html",
+   "summary": "Hex](https://hex.tech/) first adopted DuckDB in 2021 to let analysts query Python DataFrames with SQL. Today, it helps power an AI analytics platform where people across a company can explore data and build apps.",
+   "source": "DuckDB",
+   "category": "Data Engineering",
+   "when": "2026-12-23T00:00:00+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "Top 6 Python Libraries for Structured LLM Outputs",
+   "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
+   "summary": "Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-23T13:00:00+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
+   "url": "https://www.r-bloggers.com/2026/12/can-llms-and-digital-twins-replace-market-research-evidence-from-the-b4p-bench/",
+   "summary": "Synthetic respondents and “digital twins” are currently one of the loudest promises in market research: skip recruitment, skip fieldwork, and ask an LLM-backed audience panel instead.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-23T00:00:00+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
+   "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece",
+   "summary": "Nothing did not launch any flagship phone in 2026, but focused upon mid segment additions due to rising memory costs.",
+   "source": "The Hindu Tech",
+   "category": "Tech",
+   "when": "2026-12-24T08:43:05+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+   "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-24T08:18:22+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "Unilever Ventures leads Rs 15 Cr seed round in Mainrōse",
+   "url": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774",
+   "summary": "Fragrance-first body care brand Mainrōse has raised Rs 15 crore in a seed funding round led by Unilever Ventures. The fresh capital will be used to develop new products, strengthen product innovation, expand the team and explore…",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-24T08:28:38+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "Startup news and updates: daily roundup (December 24, 2026)",
+   "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026",
+   "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Thursday, December 24, 2026.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-24T08:12:55+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "Samsung Galaxy S23 FE finally gets One UI 9 beta",
+   "url": "https://www.gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php",
+   "summary": "Samsung rolled out the stable One UI 9 update for the Galaxy S23 series in October, but it wasn't clear when it would release the update for the Galaxy S23 FE, since it wasn't even part of the beta program.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-24T08:22:02+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "'Twas The Night Before Tom's Christmas 2026",
+   "url": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
+   "summary": "Enjoy the 2026 holiday poem from the editors of Tom's Hardware.",
+   "source": "Tom's Hardware",
+   "category": "Gadgets",
+   "when": "2026-12-24T08:01:00+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
+  {
+   "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
+   "url": "https://www.techmeme.com/261224/p9",
+   "summary": "Microsoft Security Blog : Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks — By Microsoft Security Research and Microsoft…",
+   "source": "Techmeme",
+   "category": "Security",
+   "when": "2026-12-24T07:25:03+00:00",
+   "batch": "2026-12-24T09:01:35+00:00"
+  },
   {
    "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
    "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-18T20:45:45+00:00",
    "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "The Data Scientist Who Never Built a Model",
-   "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-   "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-18T15:00:00+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-   "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-   "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-18T13:00:00+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-   "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-   "source": "Ars Technica",
-   "category": "Tech",
-   "when": "2026-12-18T21:06:44+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "US stocks extend gains after one-day surge",
-   "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-   "summary": "Wall Street reverses early losses to add to Thursday’s big rally.",
-   "source": "Financial Times Tech",
-   "category": "Tech",
-   "when": "2026-12-18T21:06:15+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-   "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-18T19:29:10+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "How Will Indian Fintechs Make Money In 2027?",
-   "url": "https://inc42.com/features/how-will-indian-fintechs-make-money-in-2027/",
-   "summary": "For much of the past decade, India’s fintech industry was preoccupied with scale. The race was to acquire more customers,.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-18T13:55:00+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "Why you shouldn't trust every CAPTCHA you see",
-   "url": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
-   "summary": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-18T21:00:00+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-18T21:11:31+00:00",
-   "batch": "2026-12-18T21:14:18+00:00"
-  },
-  {
-   "title": "Google replaces Gemini 4 Hydrogen with Helium after five weeks",
-   "url": "https://thenextweb.com/news/gemini-helium-replaces-hydrogen-google",
-   "summary": "Google has released Gemini Helium, a fast, low-cost model that replaces Gemini 4 Hydrogen barely five weeks after Hydrogen launched. Koray Kavukcuoglu, chief AI architect at Google, announced the model in a blog post on Friday.",
-   "source": "The Next Web",
-   "category": "AI",
-   "when": "2026-12-18T16:40:35+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "OpenAI’s GPT-Live-1.2 lets ChatGPT see through your camera as it talks",
-   "url": "https://thenextweb.com/news/gpt-live-1-2-chatgpt-live-video-screen-sharing",
-   "summary": "OpenAI has released GPT-Live-1.2, a voice model that can watch a live video feed while it listens and talks. In ChatGPT, that means users can point their phone camera at something, or share their phone screen, and keep a normal…",
-   "source": "The Next Web",
-   "category": "AI",
-   "when": "2026-12-18T16:34:57+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "December 2026 Newsletter",
-   "url": "https://clickhouse.com/blog/202612-newsletter",
-   "summary": "We’re almost at the end of 2026, but before we head into the holiday season, there’s plenty happening in the ClickHouse community to catch up on.",
-   "source": "ClickHouse",
-   "category": "Data Engineering",
-   "when": "2026-12-18T16:28:12+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
-  },
-  {
-   "title": "On-premises data gateway December 2026 release",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
-   "summary": "The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services.",
-   "source": "Microsoft Fabric",
-   "category": "Data Engineering",
-   "when": "2026-12-18T15:00:00+00:00",
-   "batch": "2026-12-18T16:51:50+00:00"
   }
  ]
 }
