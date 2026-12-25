@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-25T09:14:17+00:00",
+ "updated": "2026-12-25T17:51:57+00:00",
  "stories": [
+  {
+   "title": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says",
+   "url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
+   "summary": "Andreessen Horowitz has invested in AI apps that could make sexualised images of people or run sexual chatbots, according to a watchdog report.",
+   "source": "The Next Web",
+   "category": "AI",
+   "when": "2026-12-25T17:45:19+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI",
+   "url": "https://gizmodo.com/pope-christmas-ai-2000856705",
+   "summary": "How can one not?",
+   "source": "Gizmodo",
+   "category": "AI",
+   "when": "2026-12-25T17:36:09+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+   "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
+   "summary": "Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-25T12:00:00+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "Can Topological Data Analysis improve Bitcoin price predictions through feature engineering alone?",
+   "url": "https://www.r-bloggers.com/2026/12/can-topological-data-analysis-improve-bitcoin-price-predictions-through-feature-engineering-alone/",
+   "summary": "Inspired by recent research on persistent homology in cryptocurrency volatility forecasting, this case study investigates whether the geometric and topological structure of historical Bitcoin returns contains predictive…",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-25T10:07:13+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "What makes a Quantum Programming Language?",
+   "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-25T17:32:22+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
+   "url": "https://www.techmeme.com/261225/p11",
+   "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years — China's rapidly growing ranks of humanoid robots began…",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-25T17:25:01+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
+   "url": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
+   "summary": "A favourite fragrance need not stop at perfume. It can extend to the body wash or lotion a consumer reaches.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-25T14:45:51+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+   "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+   "summary": "India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums,.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-25T13:23:53+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+   "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+   "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-25T17:45:00+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "Android Auto workaround brings the YouTube app to more cars [Gallery",
+   "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
+   "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked.",
+   "source": "9to5Google",
+   "category": "Gadgets",
+   "when": "2026-12-25T16:30:00+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2026-12-25T17:19:21+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
+  {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2026-12-25T15:53:47+00:00",
+   "batch": "2026-12-25T17:51:57+00:00"
+  },
   {
    "title": "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
    "url": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-19T11:16:31+00:00",
    "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-   "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-   "source": "CNBC Tech",
-   "category": "Tech",
-   "when": "2026-12-19T18:19:58+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "The Head of the FAA Reportedly Wants Human Traffic Control Decisions to Be the ‘Exception’",
-   "url": "https://gizmodo.com/the-head-of-the-faa-reportedly-wants-human-traffic-control-decisions-to-be-the-exception-2000854549",
-   "summary": "FAA administrator Bryan Bedford is reportedly pushing for more AI oversight, and human \"control by exception.”.",
-   "source": "Gizmodo",
-   "category": "Tech",
-   "when": "2026-12-19T18:07:36+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-   "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-   "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-19T18:00:00+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "The best gadgets to make traveling easier this holiday season",
-   "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-   "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-19T17:23:18+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "How your phone's photos reveal your location through metadata",
-   "url": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
-   "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-19T18:15:00+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "6 Subaru Trailseeker features we wish every car had",
-   "url": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
-   "summary": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-19T18:00:00+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-19T15:26:32+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-19T15:17:34+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-   "url": "https://www.infoq.com/news/2026/12/openai-software-factory/",
-   "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing.",
-   "source": "InfoQ",
-   "category": "AI",
-   "when": "2026-12-19T14:17:00+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-   "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated…",
-   "source": "Guardian Tech",
-   "category": "AI",
-   "when": "2026-12-19T14:00:38+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
-   "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-   "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build…",
-   "source": "Google Cloud Data",
-   "category": "Data Engineering",
-   "when": "2026-12-18T17:00:00+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "Using Lakebase to make Lakebase more reliable",
-   "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
-   "summary": "Increasingly, code is written by factories of agents that run autonomously. When.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-18T14:21:30+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
   }
  ]
 }
