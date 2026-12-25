@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-24T17:50:30+00:00",
+ "updated": "2026-12-25T09:14:17+00:00",
  "stories": [
+  {
+   "title": "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
+   "url": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html",
+   "summary": "Artificial Intelligence (AI) will transform the IT services industry by changing its traditional business models rather than making the sector disappear, while creating larger opportunities for India, Mahindra Group Chairman…",
+   "source": "Livemint Tech",
+   "category": "AI",
+   "when": "2026-12-25T08:04:15+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
+   "url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+   "summary": "The company also revealed that its Chief Scientist, Jakub Pachocki, attended the wedding as a guest.",
+   "source": "Gizmodo",
+   "category": "AI",
+   "when": "2026-12-25T06:46:39+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
+   "url": "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
+   "summary": "Amazon Redshift now publishes metadata to the AWS Glue Data Catalog when you turn on auto-discovery, and AWS Context uses it so your agents can find your Amazon Redshift assets and learn what each one means, with no crawlers and…",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-23T23:02:13+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "Advent of 2026, Day 25 – T-SQL Math – Wishlist and 25 days of T-SQL Math",
+   "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-25-t-sql-math-wishlist-and-25-days-of-t-sql-math/",
+   "summary": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec…",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-25T07:15:00+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "The isotib Package",
+   "url": "https://www.r-bloggers.com/2026/12/the-isotib-package/",
+   "summary": "Everyday data analysis comes down to taking a rectangular table, splitting it into groups, doing something to each group, and putting the results back together as a new table. This is the Split, Apply, Combine approach.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-24T17:01:29+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again",
+   "url": "https://www.livemint.com/technology/flights-payments-emails-how-tech-outages-brought-2026-to-a-standstill-again-and-again-11798188172048.html",
+   "summary": "",
+   "source": "Livemint Tech",
+   "category": "Tech",
+   "when": "2026-12-25T08:42:51+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "My vibe-coded Go WiFi supplicant gets me online",
+   "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-25T08:41:55+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
+   "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
+   "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-25T08:55:06+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "PhonePe's financials: what the numbers show beyond UPI scale",
+   "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+   "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-25T07:50:39+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "Google’s Pixel 11 lineup is getting up to $160 pricier in a key market, just months after launch",
+   "url": "https://www.digitaltrends.com/phones/googles-pixel-11-lineup-is-getting-up-to-160-pricier-in-a-key-market-just-months-after-launch/",
+   "summary": "Google is reportedly raising Pixel 11 prices in India from January 1, and US buyers have good reason to be nervous.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-25T07:10:50+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "This $7.99 app turns an old Apple Watch into a Cover Flow iPod Nano",
+   "url": "https://www.digitaltrends.com/movies/sleeve-app-can-make-your-apple-watch-feel-like-an-ipod-nano/",
+   "summary": "Sleeve is a tiny app that can make your unused Apple Watch into an iPod Nano 6, but with some catch.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-25T06:54:44+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
+  {
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2026-12-25T06:53:34+00:00",
+   "batch": "2026-12-25T09:14:17+00:00"
+  },
   {
    "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
    "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-18T14:21:30+00:00",
    "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-   "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-   "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-19T13:00:00+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
-   "url": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
-   "summary": "On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-19T13:00:00+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "I played GTA 6 in a luxury Dolby Atmos listening room — here's why Spatial Audio is worth investing in for gamers",
-   "url": "https://www.techradar.com/gaming/i-played-gta-6-in-a-luxury-dolby-atmos-listening-room-heres-why-spatial-audio-is-worth-investing-in-for-gamers",
-   "summary": "After a lifetime of gaming in stereo, I experienced GTA VI in spatial audio – and trust me, I’m never going back.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-19T14:00:00+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up 3x YoY; North Korea-linked attackers are suspected of stealing $8B (Chainalysis)",
-   "url": "https://www.techmeme.com/261219/p10",
-   "summary": "Chainalysis : Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up 3x YoY; North Korea-linked attackers are suspected of stealing $8B — Summary — Crypto theft hit a record $10 billion in 2026.",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-19T13:35:02+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "Physicswallah acquires 30% stake in College Vidya",
-   "url": "https://yourstory.com/2026/12/physicswallah-acquires-30-stake-in-college-vidya",
-   "summary": "Physicswallah plans to buy a further 40% in four tranches from FY2028-29 to FY2031-32, priced at an agreed multiple of the previous year’s EBITDA.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-19T12:57:51+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "Treasures in traditions: Jaigarh Heritage Festival kicks off its third edition",
-   "url": "https://yourstory.com/2026/12/jaigarh-heritage-festival-creativity-photography",
-   "summary": "In this photo essay series, we feature highlights from the Jaigarh Heritage Festival in Jaipur, along with artist insights.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-19T11:02:35+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "5 family-friendly Apple TV features you should know about",
-   "url": "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/",
-   "summary": "Make video calls from your sofa, have a karaoke session, play games and more.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-19T14:00:00+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "Bank of Maharashtra reports cybersecurity incident, says preliminary findings show no major impact on operations",
-   "url": "https://www.livemint.com/technology/bank-of-maharashtra-reports-cybersecurity-incident-says-preliminary-findings-show-no-major-impact-on-operations-11797681334381.html",
-   "summary": "Bank of Maharashtra has reported a cybersecurity incident to BSE and NSE. The lender says preliminary findings suggest no material impact on its operations or business continuity.",
-   "source": "Livemint Tech",
-   "category": "Security",
-   "when": "2026-12-19T12:02:32+00:00",
-   "batch": "2026-12-19T14:24:03+00:00"
-  },
-  {
-   "title": "Indeed: US and UK software jobs mentioning agentic AI rose from 5% in January to 12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
-   "url": "https://www.techmeme.com/261219/p7",
-   "summary": "Clara Murray / Financial Times : Indeed: US and UK software jobs mentioning agentic AI rose from 5% in January to 12.5% in November; such roles often offer higher salaries across industries — Coders capable of using AI agents can…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-19T07:20:00+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "Higher-income households account for 46% of AI spending, while lower- and middle-income users catch up: Report",
-   "url": "https://www.livemint.com/technology/higherincome-households-account-for-46-of-ai-spending-while-lower-and-middle-income-users-catch-up-report-11797664682574.html",
-   "summary": "Higher-income households account for the largest share of consumer spending on artificial intelligence, while middle- and lower-income groups record faster growth rates from smaller bases, according to a new report by venture…",
-   "source": "Livemint Tech",
-   "category": "AI",
-   "when": "2026-12-19T07:18:02+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "Introducing Lightning Tables: Just Ask the Stream",
-   "url": "https://www.confluent.io/blog/introducing-lightning-tables/",
-   "summary": "Discover Lightning Tables, a managed serving layer that turns Kafka topics into read-only tables with new data queryable in 100 ms, powering real-time AI agents and apps without a second serving database.",
-   "source": "Confluent",
-   "category": "Data Engineering",
-   "when": "2026-12-18T23:38:31+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
-  },
-  {
-   "title": "Unstructured data is your killer AI feature. Here's why it belongs in your DAG",
-   "url": "https://www.getdbt.com/blog/unstructured-data-ai-dag",
-   "summary": "Call transcripts, tickets, and docs hold the context AI agents need most. Here's how to model unstructured data in dbt.",
-   "source": "dbt Labs",
-   "category": "Data Engineering",
-   "when": "2026-12-18T23:33:00+00:00",
-   "batch": "2026-12-19T08:10:58+00:00"
   }
  ]
 }
