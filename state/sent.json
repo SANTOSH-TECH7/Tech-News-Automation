@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-"t": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/videos/2026-11-25/still-in-early-innings-of-ai-adoption-psp-s-momei-qu-video",
-"t": "Still in Early Innings of AI Adoption: PSP’s Momei Qu",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://clickhouse.com/blog/pg-plan-advice-postgresql-19",
-"t": "Hints and hazards: pg plan advice in PG19",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://clickhouse.com/blog/how-well-is-clickhouse-tested",
-"t": "How well is ClickHouse tested? A detailed view of increasing our own coverage",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/2026/11/vibe-coding-for-business-analytics-custom-crm-dashboards-reporting-apps-and-ai-agents",
-"t": "Vibe Coding for Business Analytics: Custom CRM Dashboards, Reporting Apps, and AI Agents",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://www.r-bloggers.com/2026/11/survivor-stats-db-the-companion-site-to-survivor/",
-"t": "Survivor Stats DB: the companion site to {survivoR}",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://www.techradar.com/pro/today-i-learned-why-tim-berners-lee-chose-not-to-patent-the-world-wide-web",
-"t": "Today I learned why Tim Berners-Lee chose not to patent the World Wide Web",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://tech.slashdot.org/story/26/11/25/069227/suspected-chinese-agents-are-trying-to-dupe-americans-with-fake-listings-on-job-platforms",
-"t": "Suspected Chinese Agents Are Trying to Dupe Americans with Fake Listings on Job Platforms",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://inc42.com/buzz/delhi-police-arrests-four-suspects-in-crypto-fraud-case/",
-"t": "Delhi Police Arrests Four Suspects In Crypto Fraud Case",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-"t": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://www.digitaltrends.com/computing/amazon-meta-muse-ai-shopping-deal/",
-"t": "Amazon might reopen its doors to Meta’s Muse, but it wants a few things sorted first",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
-"u": "https://www.ft.com/content/43aa7321-2a95-463c-8cb9-77fcc7e39291?syn-25a6b1a6=1",
-"t": "US Treasury financial crime watchdog hit by suspected cyber attack",
-"ts": "2026-11-25T23:10:42.966492+00:00"
-},
-{
 "u": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
 "t": "Global stocks climb after volatile US trading over AI risks",
 "ts": "2026-11-26T11:09:27.546041+00:00"
@@ -3419,6 +3359,66 @@
 "u": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
 "t": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
 "ts": "2026-12-25T17:51:57.203452+00:00"
+},
+{
+"u": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+"t": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+"t": "Western public opinion towards AI defined by distrust, survey finds",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/",
+"t": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://science.slashdot.org/story/26/12/24/0650244/cdc-unveils-plan-to-regain-us-measles-elimination-status-as-cases-hit-35-year-high",
+"t": "CDC Unveils Plan To Regain US Measles Elimination Status as Cases Hit 35-Year High",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://www.techmeme.com/261226/p5",
+"t": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html",
+"t": "A Hardware Blitz Would Power Apple’s Next Leap",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+"t": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+"t": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_ultra_is_a_470_off_right_now-news-76066.php",
+"t": "Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
+"t": "The Honor Tablet X10 Note is going on sale before the year ends",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://www.techmeme.com/261226/p4",
+"t": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
+"ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+"t": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+"ts": "2026-12-26T08:50:27.959194+00:00"
 }
 ]
 }

@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-25T17:51:57+00:00",
+ "updated": "2026-12-26T08:50:27+00:00",
  "stories": [
+  {
+   "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+   "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+   "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam.",
+   "source": "Inc42",
+   "category": "AI",
+   "when": "2026-12-26T08:09:38+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "Western public opinion towards AI defined by distrust, survey finds",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies…",
+   "source": "Guardian Tech",
+   "category": "AI",
+   "when": "2026-12-26T08:08:11+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/",
+   "summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%.",
+   "source": "InfoQ",
+   "category": "AI",
+   "when": "2026-12-26T07:07:00+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "CDC Unveils Plan To Regain US Measles Elimination Status as Cases Hit 35-Year High",
+   "url": "https://science.slashdot.org/story/26/12/24/0650244/cdc-unveils-plan-to-regain-us-measles-elimination-status-as-cases-hit-35-year-high",
+   "summary": "The CDC has unveiled a five-point plan to regain the nation's measles elimination status, which the U.S. lost last month after 26 years.",
+   "source": "Slashdot",
+   "category": "Tech",
+   "when": "2026-12-26T08:00:00+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
+   "url": "https://www.techmeme.com/261226/p5",
+   "summary": "Wall Street Journal : A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US — Cyber fraud schemes have surpassed other…",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-26T07:30:13+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "A Hardware Blitz Would Power Apple’s Next Leap",
+   "url": "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html",
+   "summary": "Apple will release 15 to 20 new products in 2027, one analyst says. One possibility is AirPods with cameras in them.",
+   "source": "Livemint Tech",
+   "category": "Tech",
+   "when": "2026-12-26T07:14:01+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+   "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+   "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-26T08:14:39+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+   "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+   "summary": "CRED has received approval from the Reserve Bank of India (RBI) to acquire the remaining 74.78% stake in Newtap Finance, paving the way for the fintech to make the non-banking financial company (NBFC) its wholly owned subsidiary.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-26T06:59:21+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now",
+   "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_ultra_is_a_470_off_right_now-news-76066.php",
+   "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-26T08:01:02+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "The Honor Tablet X10 Note is going on sale before the year ends",
+   "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
+   "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-26T05:02:01+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
+   "url": "https://www.techmeme.com/261226/p4",
+   "summary": "Josh Spero / Financial Times : Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail — Lawyers and advisers warn of rising…",
+   "source": "Techmeme",
+   "category": "Security",
+   "when": "2026-12-26T06:55:01+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2026-12-26T06:46:11+00:00",
+   "batch": "2026-12-26T08:50:27+00:00"
+  },
   {
    "title": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says",
    "url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-19T00:00:00+00:00",
    "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "The Division 2: Echoes of Central Park composer thinks music is ‘an often-overlooked pillar of game design,’ and he played with the ‘audience’s perception’ with the DLC — ‘I think composers should consider themselves designers first’",
-   "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-thinks-music-is-an-often-overlooked-pillar-of-game-design-and-he-played-with-the-audiences-perception-with-the-dlc-i-think-composers-should-consider-themselves-designers-first",
-   "summary": "The Division 2's DLC composer believes composers should consider themselves \"designers first\" as music is \"an often-overlooked pillar of game design.\".",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-20T08:00:00+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "Roborock F25 Ace Pro review: A weightless, stain-busting cleaner for hard floors",
-   "url": "https://www.techradar.com/home/vacuums/roborock-f25-ace-pro-review",
-   "summary": "The F25 Ace Pro by Roborock is a wet-and-dry floor cleaner with powerful suction, motorized wheels and an innovative foaming spray that breaks down tough stains and leaves floors spotless.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-20T07:00:00+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "Why Atomberg Needs More Than Fans After Dream Debut",
-   "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
-   "summary": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-20T05:30:35+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "Delhivery opens new facility in Maharashtra to expand operations in central India",
-   "url": "https://yourstory.com/2026/12/delhivery-opens-new-facility-in-maharashtra-to-expand-operations-in-central-india",
-   "summary": "The latest facility at Umargaon, which replaces Delhivery's earlier gateway at Khapari and is the largest in Nagpur, is built to handle rising logistics demand across central India.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-20T05:20:00+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "WhatsApp just borrowed Snapchat’s most addictive trick for its new Zap feature",
-   "url": "https://www.digitaltrends.com/social-media/whatsapp-just-borrowed-snapchats-most-addictive-trick-for-its-new-zap-feature/",
-   "summary": "WhatsApp is rolling out Zap on Android beta, letting you swipe up in chats to send 24-hour disappearing photos and short videos with screenshot blocks.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-20T08:27:55+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "2027 Android flagships may cost painfully more thanks to Qualcomm’s pricey Snapdragon chips",
-   "url": "https://www.digitaltrends.com/phones/2027-android-flagships-may-cost-painfully-more-thanks-to-qualcomms-pricey-new-snapdragon-chips/",
-   "summary": "A new Korean leak claims Qualcomm's Snapdragon 8 Elite Gen 6 chips cost up to $350 per unit, adding fresh pressure on 2027 Android flagship prices.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-20T07:04:05+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
-   "url": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals",
-   "summary": "Two major bank accounts have been defrauded. One belongs to the BCCI, from which Rs 3.5 crore was siphoned off, while the other is linked to the Maharashtra government's Chief Minister Gram Sadak Yojana, involving Rs 88 crore.",
-   "source": "YourStory",
-   "category": "Security",
-   "when": "2026-12-20T05:13:22+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-   "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-   "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other…",
-   "source": "Guardian Tech",
-   "category": "Security",
-   "when": "2026-12-20T02:27:23+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-   "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-   "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.",
-   "source": "MarkTechPost",
-   "category": "AI",
-   "when": "2026-12-19T18:34:00+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "Sans AI is a new font perfectly readable to humans but makes no sense to AI scrapers",
-   "url": "https://www.digitaltrends.com/cool-tech/sans-ai-font-rmit-university-ai-scraping/",
-   "summary": "Sans AI is a clever new font that keeps writing readable for humans while scrambling its underlying code to make automated AI scraping more difficult.",
-   "source": "Digital Trends",
-   "category": "AI",
-   "when": "2026-12-19T18:30:03+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "AI Investment Cycle Faces New Financing Challenges",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
-   "summary": "Ann Miletti, Head of Equity Investments at Allspring Global Investments, joins Bloomberg This Weekend to discuss why she believes the AI earnings cycle has peaked as investors increasingly scrutinize the financing of AI…",
-   "source": "Bloomberg Tech",
-   "category": "AI",
-   "when": "2026-12-19T18:24:13+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
-  },
-  {
-   "title": "Generative Recommendation at Netflix with Semantic IDs",
-   "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
-   "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly…",
-   "source": "Netflix Tech",
-   "category": "Data Science",
-   "when": "2026-12-19T11:16:31+00:00",
-   "batch": "2026-12-19T18:39:08+00:00"
   }
  ]
 }
