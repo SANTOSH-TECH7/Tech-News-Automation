@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
-"t": "Global stocks climb after volatile US trading over AI risks",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://www.techradar.com/pro/model-chaining-slowed-ai-down-unified-intelligence-is-how-it-accelerates",
-"t": "Model chaining slowed AI down. Unified intelligence is how it accelerates",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://duckdb.org/2026/11/25/star-trek-queries-duckdb.html",
-"t": "I Don’t Want a Lesson in Computer Science!",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/why-data-job-candidates-freeze-on-questions-they-already-know",
-"t": "Why Data Job Candidates Freeze on Questions They Already Know",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://towardsdatascience.com/duckdb-20-vs-polars-20-in-five-real-world-tests-and-one-14x-gap/",
-"t": "DuckDB 2.0 vs Polars 2.0 in Five Real-World Tests and One 14x Gap",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://www.techradar.com/gaming/gta-6-dev-says-rockstars-new-dynamic-soundscape-was-used-for-vice-city-and-even-convenience-store-fridges-which-have-their-unique-sounds-in-a-run-down-store-the-refrigerators-and-freezers-are-loud-and-sound-like-they-are-badly-maintained",
-"t": "GTA 6 dev says Rockstar’s new dynamic soundscape was used for Vice City and even convenience store fridges, which ‘have their unique sounds’ — ‘In a run-down store, the refrigerators and freezers are loud and sound like they are badly maintained’",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://science.slashdot.org/story/26/11/25/2217235/physicists-send-an-unblockable-message-using-gravity",
-"t": "Physicists Send an Unblockable Message Using Gravity",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
-"t": "ElevenLabs in talks to raise funding at $33bn valuation, reports say",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://entrackr.com/fintrackr/namma-yatris-revenue-grows-89-to-rs-375-cr-in-fy26-losses-narrow-15-12842953",
-"t": "Namma Yatri's revenue grows 89% to Rs 37.5 Cr in FY26; losses narrow 15%",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://www.androidauthority.com/sony-inzone-h9-black-friday-deal-3739517/",
-"t": "Sony INZONE H9 gaming headset drops 58% for Black Friday",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://www.androidauthority.com/motorolas-done-the-hard-part-with-the-signature-27-3739407/",
-"t": "Motorola Signature 27 hands-on: A $1,600 flagship that Samsung and Google can’t match",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
-"u": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
-"t": "Hackers help themselves to 1Password's source code and customer data",
-"ts": "2026-11-26T11:09:27.546041+00:00"
-},
-{
 "u": "https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours",
 "t": "Scott Aaronson says AI labs are sitting on cryptography ‘bombshells’",
 "ts": "2026-11-26T20:19:30.708328+00:00"
@@ -3419,6 +3359,66 @@
 "u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
 "t": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
 "ts": "2026-12-26T08:50:27.959194+00:00"
+},
+{
+"u": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+"t": "US hospital group Orlando Health believes it has contained an AI attack",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://www.techmeme.com/261226/p7",
+"t": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://www.r-bloggers.com/2026/12/checking-a-local-ai-models-schedule-with-r-and-lpsolve/",
+"t": "Checking a Local AI Model’s Schedule with R and lpSolve",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
+"t": "12 New Python Libraries You Need to Try in 2027",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+"t": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+"t": "The year the big tech backlash got real",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+"t": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+"t": "Startup Profitability: Who Turned The Corner In 2026?",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
+"t": "The meaning of the briefcase icon on your Android phone",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
+"t": "Avoid this costly mistake when buying an external SSD",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+"t": "Orlando Health confirms AI-powered ARTEX cyberattack",
+"ts": "2026-12-26T16:54:56.040114+00:00"
+},
+{
+"u": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"t": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+"ts": "2026-12-26T16:54:56.040114+00:00"
 }
 ]
 }

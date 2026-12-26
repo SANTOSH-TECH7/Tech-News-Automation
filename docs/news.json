@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-26T08:50:27+00:00",
+ "updated": "2026-12-26T16:54:56+00:00",
  "stories": [
+  {
+   "title": "US hospital group Orlando Health believes it has contained an AI attack",
+   "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+   "summary": "US hospital group Orlando Health believes it has contained a cyberattack that disrupted patient care for days, it said in an update on Saturday. The group blames ARTEX, an AI hacking tool.",
+   "source": "The Next Web",
+   "category": "AI",
+   "when": "2026-12-26T16:07:31+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+   "url": "https://www.techmeme.com/261226/p7",
+   "summary": "Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-26T15:55:00+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "Checking a Local AI Model’s Schedule with R and lpSolve",
+   "url": "https://www.r-bloggers.com/2026/12/checking-a-local-ai-models-schedule-with-r-and-lpsolve/",
+   "summary": "In my last post I timed three local models from R. This time I wanted to know something different. Can a local model solve a small scheduling problem, and how would I know if the answer is right?",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-26T14:40:16+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "12 New Python Libraries You Need to Try in 2027",
+   "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
+   "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-26T13:00:00+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-26T16:40:00+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "The year the big tech backlash got real",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+   "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note.",
+   "source": "Guardian Tech",
+   "category": "Tech",
+   "when": "2026-12-26T16:00:26+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-26T16:00:00+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "Startup Profitability: Who Turned The Corner In 2026?",
+   "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+   "summary": "For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-26T15:42:44+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "The meaning of the briefcase icon on your Android phone",
+   "url": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
+   "summary": "An Android Work Profile separates your work and personal data on one phone. Learn how it works, how to set one up on a personal device and how to remove it.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-26T16:45:00+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "Avoid this costly mistake when buying an external SSD",
+   "url": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
+   "summary": "Shopping for an external SSD for storage or gaming? There's more to consider than the drive's capacity. Here's the most important feature to look for.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-26T16:30:00+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-26T16:49:38+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
+  {
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-26T15:32:34+00:00",
+   "batch": "2026-12-26T16:54:56+00:00"
+  },
   {
    "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
    "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-20T13:00:00+00:00",
    "batch": "2026-12-20T16:14:53+00:00"
-  },
-  {
-   "title": "Jamo HYG 5 review: a good-looking wireless speaker, but Sonos can rest easy",
-   "url": "https://www.techradar.com/audio/wireless-bluetooth-speakers/jamo-hyg-5-review",
-   "summary": "In which Jamo attempts to deliver some of that elusive ‘hygge’ feeling via the medium of a slightly odd-looking wireless speaker.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-20T16:00:00+00:00",
-   "batch": "2026-12-20T16:14:53+00:00"
-  },
-  {
-   "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
-   "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-20T15:41:11+00:00",
-   "batch": "2026-12-20T16:14:53+00:00"
-  },
-  {
-   "title": "10 Big developments in India's deep-tech and defence sectors",
-   "url": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
-   "summary": "From a 51 kW laser weapon and autonomous drone interceptors to indigenous chips and satellite navigation, here are 10 key Indian tech developments you need to know!",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-20T12:40:57+00:00",
-   "batch": "2026-12-20T16:14:53+00:00"
-  },
-  {
-   "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
-   "url": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
-   "summary": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-20T12:00:37+00:00",
-   "batch": "2026-12-20T16:14:53+00:00"
-  },
-  {
-   "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
-   "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
-   "summary": "The Ukrainians successfully recaptured over 300 square miles of territory with the help of these units.",
-   "source": "Tom's Hardware",
-   "category": "Gadgets",
-   "when": "2026-12-20T16:05:00+00:00",
-   "batch": "2026-12-20T16:14:53+00:00"
-  },
-  {
-   "title": "Weekly poll: what do you think about the Honor Magic9 Pro Max?",
-   "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php",
-   "summary": "The Honor Magic9 Pro Max was originally unveiled in September, but it only started its international rollout in early December as Honor started sales in Malaysia.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-20T16:03:03+00:00",
-   "batch": "2026-12-20T16:14:53+00:00"
-  },
-  {
-   "title": "A 'Dirty' 8-year-old Linux Bug Just Got a Working Root Exploit",
-   "url": "https://linux.slashdot.org/story/26/12/20/0852220/a-dirty-8-year-old-linux-bug-just-got-a-working-root-exploit",
-   "summary": "A newly-announced security vulnerability in the Linux kernel could allow local users without special privileges to gain root privileges, reports PCWorld: \"What makes this particularly alarming is that the flaw has been present in…",
-   "source": "Slashdot",
-   "category": "Security",
-   "when": "2026-12-20T15:34:00+00:00",
-   "batch": "2026-12-20T16:14:53+00:00"
-  },
-  {
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-20T15:26:44+00:00",
-   "batch": "2026-12-20T16:14:53+00:00"
-  },
-  {
-   "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
-   "url": "https://www.techmeme.com/261220/p8",
-   "summary": "Michael Gibney / Fierce Biotech : Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia — Terray Therapeutics has raised $157…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-20T06:45:01+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
-   "url": "https://www.techmeme.com/261220/p7",
-   "summary": "Charles Gorrivan / Bloomberg : Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades — Sixth Street has led a €75 million…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-20T06:40:00+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "Build vs. buy data pipeline: Four factors Autodesk considers | Blog | Fivetran",
-   "url": "https://wf.fivetran.com/blog/build-vs-buy-data-pipeline-four-factors-autodesk-considers",
-   "summary": "From cost-effectiveness to business value, here's what Autodesk prioritizes when deciding whether to buy or build data pipelines.",
-   "source": "Fivetran",
-   "category": "Data Engineering",
-   "when": "2026-12-18T20:53:16+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
-  },
-  {
-   "title": "Pricing with sklearn GLMs vs GPopt-tuned rvflglm; a nonlinear glm model with heterogenous effects",
-   "url": "https://www.r-bloggers.com/2026/12/pricing-with-sklearn-glms-vs-gpopt-tuned-rvflglm-a-nonlinear-glm-model-with-heterogenous-effects/",
-   "summary": "",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-19T00:00:00+00:00",
-   "batch": "2026-12-20T08:28:18+00:00"
   }
  ]
 }
