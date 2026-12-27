@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-"t": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
-"t": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
-"t": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/",
-"t": "Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
-"t": "Why optimistic updates are corrosive",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://www.techradar.com/home/air-quality/from-fan-heaters-to-thermal-socks-12-winter-warmers-under-gbp40-to-keep-you-cosy-this-black-friday-recommended-by-a-chilly-person",
-"t": "12 winter warmers under £40 this Black Friday — fan heaters, thermals and more",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://entrackr.com/news/delhivery-initiates-arbitration-against-ecom-express-investors-over-rs-52-cr-claims-12846794",
-"t": "Delhivery initiates arbitration against Ecom Express investors over Rs 52 Cr claims",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://inc42.com/buzz/rapidos-ownly-to-charge-customers-for-deliveries-soon/",
-"t": "Rapido’s Ownly To Charge Customers For Deliveries Soon",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://9to5mac.com/2026/11/27/daily-november-27-2026/",
-"t": "9to5Mac Daily: November 27, 2026 – MacBook Air overhaul rumors, more",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://www.tomshardware.com/pc-components/get-a-sony-wh-1000-mx5-headset-with-anc-for-only-usd169-99-aural-bliss-for-your-games-and-movies",
-"t": "Get a Sony WH-1000 MX5 headset with ANC for only $169.99 — aural bliss for your games and movies",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-"t": "pCloud confirms password manager hack after suspicious login alerts",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
-"u": "https://www.techradar.com/pro/security/american-uranium-plant-forced-offline-following-cyberattack-peninsula-energy-shuts-down-mining-operation-to-investigate-incident",
-"t": "American uranium plant forced offline following cyberattack — Peninsula Energy shuts down mining operation to investigate incident",
-"ts": "2026-11-27T20:04:12.957718+00:00"
-},
-{
 "u": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/",
 "t": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
 "ts": "2026-11-28T10:39:38.812430+00:00"
@@ -3479,6 +3419,66 @@
 "u": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
 "t": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous",
 "ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
+"t": "Claude Code’s creator hasn’t read every code change ‘in a while’",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/",
+"t": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers",
+"t": "Small firms make ads with AI, but 74% lose interest if it looks AI-made",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://assets.kad8.com/vistara_camera_ready.pdf",
+"t": "Vistara: Making CXL Real",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://gizmodo.com/doomsday-rules-the-holidays-as-jumanji-and-werwulf-enter-the-ring-2000856807",
+"t": "‘Doomsday’ Rules the Holidays as ‘Jumanji’ and ‘Werwulf’ Enter the Ring",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://dither-lang.netlify.app/",
+"t": "Dither Programming Language",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+"t": "Elizabeth Holmes has a new legal team",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+"t": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+"t": "Every new iPhone expected in 2027",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
+"t": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+"t": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
+"ts": "2026-12-27T21:31:55.609782+00:00"
+},
+{
+"u": "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html",
+"t": "Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?",
+"ts": "2026-12-27T21:31:55.609782+00:00"
 }
 ]
 }

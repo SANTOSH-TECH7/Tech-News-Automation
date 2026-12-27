@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-27T17:26:54+00:00",
+ "updated": "2026-12-27T21:31:55+00:00",
  "stories": [
+  {
+   "title": "Claude Code’s creator hasn’t read every code change ‘in a while’",
+   "url": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
+   "summary": "Boris Cherny, who created Anthropic’s AI coding tool Claude Code, has not read every code change himself “in a while”. He said so in a reply on X on 23 December, after a user asked if he still did.",
+   "source": "The Next Web",
+   "category": "AI",
+   "when": "2026-12-27T20:10:27+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+   "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/",
+   "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis…",
+   "source": "InfoQ",
+   "category": "AI",
+   "when": "2026-12-27T19:00:00+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "Small firms make ads with AI, but 74% lose interest if it looks AI-made",
+   "url": "https://thenextweb.com/news/small-business-ai-ads-canva-survey-consumers",
+   "summary": "Small businesses are using AI to make more of their ads, but many customers do not like the look. In a Canva survey, 74% of consumers said they lose interest in brands that feel overly AI-generated.",
+   "source": "The Next Web",
+   "category": "AI",
+   "when": "2026-12-27T18:58:03+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "Vistara: Making CXL Real",
+   "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-27T21:23:09+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "‘Doomsday’ Rules the Holidays as ‘Jumanji’ and ‘Werwulf’ Enter the Ring",
+   "url": "https://gizmodo.com/doomsday-rules-the-holidays-as-jumanji-and-werwulf-enter-the-ring-2000856807",
+   "summary": "A steep dropoff and some new challengers couldn't stop 'Avengers: Doomsday' from being the world's biggest movie.",
+   "source": "Gizmodo",
+   "category": "Tech",
+   "when": "2026-12-27T21:15:22+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "Dither Programming Language",
+   "url": "https://dither-lang.netlify.app/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-27T21:14:02+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "Elizabeth Holmes has a new legal team",
+   "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+   "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-27T20:46:37+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+   "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+   "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-27T12:30:35+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "Every new iPhone expected in 2027",
+   "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+   "summary": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-27T21:15:00+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+   "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
+   "summary": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new…",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-27T21:11:54+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+   "summary": "Mistral AI suffered a “security incident” in November that impacted some of the French artificial intelligence startup‘s so-called sandboxes, Agence France-Presse reported.",
+   "source": "Bloomberg Tech",
+   "category": "Security",
+   "when": "2026-12-27T19:46:03+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
+  {
+   "title": "Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?",
+   "url": "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html",
+   "summary": "Vodafone UK has suffered a cyber attack, exposing customer information. The telecom giant says fewer than 25,000 customers were affected.",
+   "source": "Livemint Tech",
+   "category": "Security",
+   "when": "2026-12-27T17:01:17+00:00",
+   "batch": "2026-12-27T21:31:55+00:00"
+  },
   {
    "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
    "url": "https://www.techmeme.com/261227/p9",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-22T02:34:33+00:00",
    "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "Football League Simulation in R: Poisson & Monte Carlo",
-   "url": "https://www.r-bloggers.com/2026/12/football-league-simulation-in-r-poisson-monte-carlo/",
-   "summary": "FOOTBALL ANALYTICS · MONTE CARLO · R PROGRAMMING How to Simulate an Entire Football League Season in R From estimated team strengths to 10,000 simulated league tables: a reproducible football forecasting workflow.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-21T21:11:47+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
-   "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
-   "summary": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-21T15:00:00+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
-   "url": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/",
-   "summary": "Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs Lambda execution environments on EC2 capacity chosen by…",
-   "source": "InfoQ",
-   "category": "Tech",
-   "when": "2026-12-22T09:00:00+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "China summons its chipmakers over threat from new US controls",
-   "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
-   "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation.",
-   "source": "Financial Times Tech",
-   "category": "Tech",
-   "when": "2026-12-22T08:56:04+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "Metafin raises Rs 150 Cr in Series B round led by Lightrock",
-   "url": "https://entrackr.com/snippets/metafin-raises-rs-150-cr-in-series-b-round-led-by-lightrock-12936447",
-   "summary": "Rural-focused cleantech financing startup Metafin has raised Rs 150 crore in a Series B funding round led by London-headquartered investment platform Lightrock, with participation from existing investors.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-22T09:08:18+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "Triton Investment Advisors closes second fund at Rs 275 Cr",
-   "url": "https://entrackr.com/snippets/triton-investment-advisors-closes-second-fund-at-rs-275-cr-12936320",
-   "summary": "Triton Investment Advisors LLP, a venture capital firm focused on B2B technology businesses, has closed its second fund, Triton Fund II, at Rs 275 crore, exceeding its target of Rs 240 crore.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-22T08:26:56+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "Verizon confirms price hikes of up to $5 per line for grandfathered unlimited plans in January 2027",
-   "url": "https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/",
-   "summary": "Get More, Play More, pay more.",
-   "source": "Android Authority",
-   "category": "Gadgets",
-   "when": "2026-12-22T09:10:11+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
-   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-22T09:01:11+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "source": "TechCrunch AI",
-   "category": "AI",
-   "when": "2026-12-21T20:14:47+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
-   "url": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/",
-   "summary": "The Gemini vulnerability revealed chat titles and enabled pseudonymous activity tracking.",
-   "source": "Android Authority",
-   "category": "AI",
-   "when": "2026-12-21T20:13:31+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "Insights Powered by Diagnostics",
-   "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
-   "summary": "Microhuman.ai is working to make better use of diagnostic information already generated.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-21T18:59:19+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "AI for insurance underwriting, built on your own data",
-   "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-   "summary": "It's renewal planning week. The head of underwriting needs a straight answer: which.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-21T18:00:00+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
   }
  ]
 }
