@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-26T20:59:14+00:00",
+ "updated": "2026-12-27T09:02:13+00:00",
  "stories": [
+  {
+   "title": "Rust’s LLM policy doesn’t work",
+   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "AI",
+   "when": "2026-12-27T08:19:01+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
+   "url": "https://www.techmeme.com/261227/p6",
+   "summary": "Dylan Freedman / New York Times : A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release — Puzzle games created by A.I.",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-27T07:01:41+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+   "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+   "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.",
+   "source": "MarkTechPost",
+   "category": "AI",
+   "when": "2026-12-27T06:28:19+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "Debian Anacron Backdoor Discovered In Recent Security Audit",
+   "url": "https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit",
+   "summary": "BleepingComputer reports: Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
+   "source": "Slashdot",
+   "category": "Tech",
+   "when": "2026-12-27T08:52:00+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "NetBSD The operating system that refuses to retire",
+   "url": "https://yespress.io/netbsd",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-27T08:03:08+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more",
+   "url": "https://www.livemint.com/technology/discounts-on-apple-products-vijay-sales-offers-for-premium-iphones-and-macbooks-check-no-cost-emi-options-and-more-11798356644328.html",
+   "summary": "Vijay Sales is offering discounts of up to 10% on select iPhone 18 Pro and Pro Max models, with prices starting at ₹1,53,390 and a listed ₹12,000 bank offer.",
+   "source": "Livemint Tech",
+   "category": "Tech",
+   "when": "2026-12-27T07:38:49+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
+   "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
+   "summary": "Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-27T08:36:41+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "Ola’s Financial Troubles Are Coming Full Circle",
+   "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+   "summary": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-27T01:30:35+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "Queen’s Domain review: A love letter to old-school RPGs that reignited my love for exploration",
+   "url": "https://www.digitaltrends.com/gaming/queens-domain-game-review/",
+   "summary": "Queens’s Domain is a retro fantasy action RPG with traversal-focused exploration developed by Freshly Baked Games, a two-person indie studio that started working on this project 3 years ago.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-27T08:57:58+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
+   "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+   "summary": "Huawei has confirmed the nova 17 series will debut in China on January 5, with the wide nova 17 View as the only model officially acknowledged so far.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-27T05:32:02+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "AI-driven cyberattacks cut across sectors in 2026",
+   "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+   "summary": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024.",
+   "source": "YourStory",
+   "category": "Security",
+   "when": "2026-12-27T08:19:48+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
+  {
+   "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+   "url": "https://www.techmeme.com/261227/p5",
+   "summary": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan — Hackers using AI tools attacked settlement accounts…",
+   "source": "Techmeme",
+   "category": "Security",
+   "when": "2026-12-27T06:30:45+00:00",
+   "batch": "2026-12-27T09:02:13+00:00"
+  },
   {
    "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
    "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-20T21:49:15+00:00",
    "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "Football Player Scouting Model in R: Complete Guide",
-   "url": "https://www.r-bloggers.com/2026/12/football-player-scouting-model-in-r-complete-guide/",
-   "summary": "FOOTBALL ANALYTICS · STATISTICAL SCOUTING · R From match events to a defensible recruitment shortlist Build a role-specific football recruitment model with player exposure, statistical shrinkage, weighted percentile scores and…",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-20T21:34:51+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "The Division 2: Echoes of Central Park composer says he felt ‘responsible’ for ‘a larger piece of a more intimate story,’ but feels ‘challenged in the healthiest way possible’ working on different types of scores like Star Wars Outlaws",
-   "url": "https://www.techradar.com/gaming/the-division-2-echoes-of-central-park-composer-says-he-felt-responsible-for-a-larger-piece-of-a-more-intimate-story-but-feels-challenged-in-the-healthiest-way-possible-working-on-different-types-of-scores-like-star-wars-outlaws",
-   "summary": "The Division 2: Echoes of Central Park composer has shared how writing music for the game differs from his experience scoring other projects.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-21T09:00:00+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week",
-   "url": "https://www.infoq.com/news/2026/12/kiro-crew-software-factory/",
-   "summary": "The team behind Kiro Crew, the open-source coding agent workspace from Amazon, has published a follow-up to its claim that three engineers merged 1,000 pull requests in seven days.",
-   "source": "InfoQ",
-   "category": "Tech",
-   "when": "2026-12-21T09:00:00+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "Akshayakalpa Organic revenue grows 43% to Rs 552 Cr in FY26, posts maiden profit",
-   "url": "https://entrackr.com/fintrackr/akshayakalpa-organic-revenue-grows-43-to-rs-552-cr-in-fy26-posts-maiden-profit-12932763",
-   "summary": "Organic dairy startup Akshayakalpa Organic has been on a growth spree, growing nearly 5X in the last four years, from Rs 115 crore in FY22 to Rs 552 crore in the fiscal year ended March 2026.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-21T08:57:03+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "What re-building WazirX looked like for its founder in 2026",
-   "url": "https://yourstory.com/2026/12/what-re-building-wazirx-looked-like-for-its-founder-in-2026",
-   "summary": "More than a year after WazirX resumed operations, Co-founder Nischal Shetty discusses the crypto exchange’s recovery, new product bets, India’s Web3 regulatory gaps, and why startups must prioritize security from day one.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-21T08:50:47+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "Samsung wants Galaxy owners who keep phones for 3+ years to look forward to their next one",
-   "url": "https://www.androidauthority.com/samsung-next-galaxy-existing-owners-priority-3748631/",
-   "summary": "Samsung's new MX chief Won-Joon Choi says existing Galaxy owners are his first priority.",
-   "source": "Android Authority",
-   "category": "Gadgets",
-   "when": "2026-12-21T09:11:40+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "Google makes cloud-based vibe coding free, even with your computer switched off",
-   "url": "https://www.digitaltrends.com/computing/google-antigravity-free-remote-agents/",
-   "summary": "Google Antigravity's Remote Agents are now available to free users, letting them build and test software entirely in the cloud without keeping their computers running or paying for a subscription.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-21T08:43:25+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development…",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-12-21T07:27:23+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "Anthropic is offering to pay the interest on a data center landlord's $5.25 billion debt financing",
-   "url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
-   "summary": "Anthropic will cover interest exceeding 8.6% on TeraWulf's $5.25 billion financing, potentially costing the AI developer approximately $125 million initially.",
-   "source": "TechRadar",
-   "category": "AI",
-   "when": "2026-12-20T20:10:00+00:00",
-   "batch": "2026-12-20T20:37:22+00:00"
-  },
-  {
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act.",
-   "source": "CNBC Tech",
-   "category": "AI",
-   "when": "2026-12-20T20:06:14+00:00",
-   "batch": "2026-12-20T20:37:22+00:00"
-  },
-  {
-   "title": "3 cool AI features you can try on your Apple Watch",
-   "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
-   "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
-   "source": "Engadget",
-   "category": "AI",
-   "when": "2026-12-20T19:30:00+00:00",
-   "batch": "2026-12-20T20:37:22+00:00"
-  },
-  {
-   "title": "Creating Excel Entities With Data From Power BI",
-   "url": "https://blog.crossjoin.co.uk/2026/12/20/creating-excel-entities-with-data-from-power-bi/",
-   "summary": "When I saw the recent announcement about the new entities functionality in Excel I naturally wanted to try them out and see if I could use them to display data from Power BI using my favourite Excel feature, cube functions.",
-   "source": "Chris Webb BI",
-   "category": "BI & Analytics",
-   "when": "2026-12-20T17:32:13+00:00",
-   "batch": "2026-12-20T20:37:22+00:00"
   }
  ]
 }
