@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-"t": "Our 2027 Innovators Under 35 competition is now open",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366",
-"t": "AI boom leaves network operators waiting up to 18 months for kit",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://www.r-bloggers.com/2026/11/mvgam-2-0-on-cran-state-space-models-built-on-brms/",
-"t": "mvgam 2.0 on CRAN: State-Space models built on brms",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://towardsdatascience.com/shuffle-the-questions-to-catch-an-llm-that-memorized-its-benchmark/",
-"t": "Shuffle the Questions to Catch an LLM That Memorized Its Benchmark",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/videos/2026-11-27/why-next-fed-meeting-may-mark-turning-point-for-markets-video",
-"t": "Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://www.techradar.com/audio/headphones/we-gave-these-headphones-a-glowing-5-star-review-and-their-pricier-successors-are-designed-to-be-the-best-bass-cans-youve-ever-heard-of",
-"t": "The HEDD Heddphone DX are designed to be the bassiest headphones around",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://sifted.eu/articles/europe-neolab-live-up-to-hype/",
-"t": "Can Europe’s neolabs live up to the hype?",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://inc42.com/buzz/inde-wild-slips-into-red-in-fy26-despite-2-4x-yoy-surge-in-operating-revenue/",
-"t": "indē wild Slips Into Red In FY26 Despite 2.4X YoY Surge In Operating Revenue",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival",
-"t": "Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://www.digitaltrends.com/cars/the-us-is-pretty-close-to-a-law-banning-chinese-cars-and-automakers-are-on-board/",
-"t": "The US is pretty close to a law banning Chinese cars, and automakers are on board",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://thenextweb.com/news/switzerland-ai-agent-cyberattacks-critical-infrastructure",
-"t": "Switzerland confirms first AI agent cyberattacks on critical infrastructure",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
-"u": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-"t": "Drupal warns of new site takeover flaw exploited in attacks",
-"ts": "2026-11-27T11:01:59.486973+00:00"
-},
-{
 "u": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
 "t": "OpenAI countersues Apple and accuses it of stealing trade secrets",
 "ts": "2026-11-27T20:04:12.957718+00:00"
@@ -3479,6 +3419,66 @@
 "u": "https://www.techmeme.com/261227/p5",
 "t": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
 "ts": "2026-12-27T09:02:13.921086+00:00"
+},
+{
+"u": "https://www.techmeme.com/261227/p9",
+"t": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+"t": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
+"t": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://blog.crossjoin.co.uk/2026/12/27/benefits-of-returning-multiple-resultsets-from-a-single-dax-query/",
+"t": "Benefits Of Returning Multiple Resultsets From A Single DAX Query",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://gizmodo.com/terry-matalas-hopes-star-trek-stays-true-in-its-hbo-era-2000856787",
+"t": "Terry Matalas Hopes ‘Star Trek’ Stays True In Its HBO Era",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://orlp.net/blog/spooky-false-sharing/",
+"t": "Spooky False Sharing at a Distance",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+"t": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+"t": "Indian Startup IPO Tracker 2026",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
+"t": "YouTube's new messaging feature can doxx you if you don't change this one setting",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://www.gsmarena.com/2026_winners_and_losers_samsung-news-75967.php",
+"t": "2026 Winners and losers: Samsung",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+"t": "Vodafone says cyberattack affected ‘limited information about some customers’",
+"ts": "2026-12-27T17:26:54.380000+00:00"
+},
+{
+"u": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+"t": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous",
+"ts": "2026-12-27T17:26:54.380000+00:00"
 }
 ]
 }

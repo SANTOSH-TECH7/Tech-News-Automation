@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-27T09:02:13+00:00",
+ "updated": "2026-12-27T17:26:54+00:00",
  "stories": [
+  {
+   "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+   "url": "https://www.techmeme.com/261227/p9",
+   "summary": "Google DeepMind : Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy — Preventing the use of Gemini for breaking widely…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-27T16:15:01+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+   "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+   "summary": "Would you rather have a nice chatbot or an accurate one?",
+   "source": "Engadget",
+   "category": "AI",
+   "when": "2026-12-27T16:15:00+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
+   "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
+   "summary": "A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that get through.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-27T12:24:00+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "Benefits Of Returning Multiple Resultsets From A Single DAX Query",
+   "url": "https://blog.crossjoin.co.uk/2026/12/27/benefits-of-returning-multiple-resultsets-from-a-single-dax-query/",
+   "summary": "Did you know that a single DAX query can have multiple EVALUATE statements and so return multiple resultsets? This is not a new feature – I’m pretty sure it’s been the case since DAX was invented – but since very few people ever…",
+   "source": "Chris Webb BI",
+   "category": "BI & Analytics",
+   "when": "2026-12-27T16:19:01+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "Terry Matalas Hopes ‘Star Trek’ Stays True In Its HBO Era",
+   "url": "https://gizmodo.com/terry-matalas-hopes-star-trek-stays-true-in-its-hbo-era-2000856787",
+   "summary": "Whatever HBO does with 'Star Trek,' the 'Picard' showrunner hopes the new show(s) play to the franchise's strengths.",
+   "source": "Gizmodo",
+   "category": "Tech",
+   "when": "2026-12-27T17:25:50+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "Spooky False Sharing at a Distance",
+   "url": "https://orlp.net/blog/spooky-false-sharing/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-27T17:05:54+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them…",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-27T16:00:00+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "Indian Startup IPO Tracker 2026",
+   "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+   "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-27T15:41:54+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
+   "url": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
+   "summary": "Messaging is back on YouTube, but Google's implementation comes with a generous helping of \"privacy nightmare\" on the side. Here's what to do.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-27T17:15:00+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "2026 Winners and losers: Samsung",
+   "url": "https://www.gsmarena.com/2026_winners_and_losers_samsung-news-75967.php",
+   "summary": "2026 was a tough year in the smartphone world. Squeezed by the skyrocketing memory prices, brands limited their R&D budgets and focused on refining existing technologies like batteries, displays and cameras, instead of delivering…",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-27T17:01:02+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\".",
+   "source": "TechCrunch",
+   "category": "Security",
+   "when": "2026-12-27T17:18:49+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
+  {
+   "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+   "summary": "Luxury yachts are increasingly targeted by cyber attackers, say reports.",
+   "source": "Tom's Hardware",
+   "category": "Security",
+   "when": "2026-12-27T17:10:13+00:00",
+   "batch": "2026-12-27T17:26:54+00:00"
+  },
   {
    "title": "Rust’s LLM policy doesn’t work",
    "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-21T18:00:00+00:00",
    "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "Building a Real-Time Ads Entity Graph",
-   "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
-   "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of 100M relationships between 245 entity types and 65M entity instances.",
-   "source": "Netflix Tech",
-   "category": "Data Science",
-   "when": "2026-12-21T18:20:37+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
-   "url": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
-   "summary": "Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-21T14:00:00+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-   "url": "https://www.wired.com/story/best-tech-gifts-2026/",
-   "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-   "source": "Wired",
-   "category": "Tech",
-   "when": "2026-12-21T20:15:00+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "HP Cuts Battery Life of School Chromebooks in Half Because They Might Catch Fire",
-   "url": "https://gizmodo.com/hp-cuts-battery-life-of-school-chromebooks-in-half-because-they-might-catch-fire-2000854742",
-   "summary": "The laptops have caused property damage in Minnesota and an injury at an elementary school in Japan.",
-   "source": "Gizmodo",
-   "category": "Tech",
-   "when": "2026-12-21T20:10:53+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "Nazara founder Nitish Mittersain offloads 2.42% stake worth Rs 350 Cr after exiting board",
-   "url": "https://entrackr.com/news/nazara-founder-nitish-mittersain-offloads-242-stake-worth-rs-350-cr-after-exiting-board-12934624",
-   "summary": "Nazara Technologies founder Nitish Mittersain has offloaded a 2.42% stake in the gaming company for around Rs 350 crore through bulk deal n the BSE.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-21T18:34:09+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-21T17:42:29+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "Apple will launch 22+ new products next year, here’s what’s coming",
-   "url": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
-   "summary": "Apple has a huge roadmap of new products rumored to launch in 2027. Here’s everything that’s coming next year. more.",
-   "source": "9to5Mac",
-   "category": "Gadgets",
-   "when": "2026-12-21T19:53:21+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "AT&T will pay out millions of dollars following two massive data breaches",
-   "url": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
-   "summary": "This is to settle allegations that the company failed to protect customer data.",
-   "source": "Engadget",
-   "category": "Security",
-   "when": "2026-12-21T19:22:04+00:00",
-   "batch": "2026-12-21T20:20:36+00:00"
-  },
-  {
-   "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
-   "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
-   "summary": "Lab halted internal exercise after finding that agents had ‘sought to preserve aspects of their identity’.",
-   "source": "Financial Times Tech",
-   "category": "AI",
-   "when": "2026-12-21T09:12:25+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "Desert Ant Labs raises €21M to run AI on phones instead of data centres",
-   "url": "https://thenextweb.com/news/desert-ant-labs-21m-seed-on-device-ai",
-   "summary": "Desert Ant Labs, an Amsterdam AI lab that builds small models to run on the phones and laptops people already own, has raised €21M in seed funding.",
-   "source": "The Next Web",
-   "category": "AI",
-   "when": "2026-12-21T08:54:24+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "From the Archives] Data Engineering After AI",
-   "url": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
-   "summary": "Moving Data Was Never the Point. Meaning It Is.",
-   "source": "Data Engineering Weekly",
-   "category": "Data Engineering",
-   "when": "2026-12-21T03:11:15+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
-  },
-  {
-   "title": "AWS on the future of data lakes, metadata, and AI innovation | Blog | Fivetran",
-   "url": "https://wf.fivetran.com/blog/aws-on-the-future-of-data-lakes-metadata-and-ai-innovation",
-   "summary": "The Director of Product Management at AWS sat down with Fivetran to unpack how Iceberg and metadata are reshaping the future of data lakes, data warehouses and AI.",
-   "source": "Fivetran",
-   "category": "Data Engineering",
-   "when": "2026-12-20T21:49:15+00:00",
-   "batch": "2026-12-21T09:15:56+00:00"
   }
  ]
 }
