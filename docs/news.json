@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-28T09:59:14+00:00",
+ "updated": "2026-12-28T21:36:28+00:00",
  "stories": [
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "source": "TechCrunch AI",
+   "category": "AI",
+   "when": "2026-12-28T21:27:00+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Trump Warns That AI Chip Export Bill Could Spark World War III",
+   "url": "https://gizmodo.com/trump-warns-that-ai-chip-export-bill-could-spark-world-war-iii-2000857227",
+   "summary": "The president refused to sign the legislation—but he has not yet vetoed it, either.",
+   "source": "Gizmodo",
+   "category": "AI",
+   "when": "2026-12-28T21:16:09+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Inside WalListener: Open sourcing and technical deep-dive",
+   "url": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
+   "summary": "WalListener, the small Rust process that takes the place of a second standby in ClickHouse Managed Postgres, is now open source. Here is how it persists WAL, tracks the primary, handles failover, and runs on Kubernetes.",
+   "source": "ClickHouse",
+   "category": "Data Engineering",
+   "when": "2026-12-28T18:42:51+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Monitor Amazon MWAA database health using Amazon CloudWatch",
+   "url": "https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/",
+   "summary": "Learn how to deploy an Amazon CloudWatch dashboard and alarms that give you early visibility into the health of your Amazon MWAA metadata database, so you can catch connection spikes and memory pressure before they cascade into…",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-28T16:32:53+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+   "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+   "summary": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our…",
+   "source": "Netflix Tech",
+   "category": "Data Science",
+   "when": "2026-12-28T16:47:45+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+   "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
+   "summary": "I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-28T14:36:00+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
+   "url": "https://www.techmeme.com/261228/p18",
+   "summary": "Jennifer Pattison Tuohy / The Verge : Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey — Amazon's new Echo Show 16…",
+   "source": "Techmeme",
+   "category": "BI & Analytics",
+   "when": "2026-12-28T16:40:01+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Scientists Created Noodle-Shaped Batteries. Yes, You Can Eat Them",
+   "url": "https://gizmodo.com/scientists-created-noodle-shaped-batteries-yes-you-can-eat-them-2000857330",
+   "summary": "While the invention has yet to be tested on humans, it could revolutionize how sensitive in-body medical devices are powered.",
+   "source": "Gizmodo",
+   "category": "Tech",
+   "when": "2026-12-28T21:30:53+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Trump's attempts to prop up coal aren't working",
+   "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+   "source": "Ars Technica",
+   "category": "Tech",
+   "when": "2026-12-28T21:06:04+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Megaspeed now faces criminal charges in Singapore",
+   "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+   "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-28T21:24:37+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+   "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+   "summary": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps.",
+   "source": "Engadget",
+   "category": "Gadgets",
+   "when": "2026-12-28T21:00:00+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
+  {
+   "title": "Seagate Apologizes For Destroying YouTuber's Rare Cyberpunk SSD",
+   "url": "https://hardware.slashdot.org/story/26/12/28/1933208/seagate-apologizes-for-destroying-youtubers-rare-cyberpunk-ssd",
+   "summary": "Seagate has apologized and offered to replace YouTuber Avrona's limited-edition Cyberpunk 2077 SSD after destroying it during a failed data recovery attempt.",
+   "source": "Slashdot",
+   "category": "Security",
+   "when": "2026-12-28T21:00:00+00:00",
+   "batch": "2026-12-28T21:36:28+00:00"
+  },
   {
    "title": "UNMANND Secures $5 Mn to Scale its Drone Defence Systems",
    "url": "https://analyticsindiamag.com/ai-news/unmannd-secures-5-mn-to-scale-its-drone-defence-systems",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-23T02:58:07+00:00",
    "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
-   "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-   "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-22T18:25:40+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "The Plain Person’s Guide to Plain Text Social Science",
-   "url": "https://www.r-bloggers.com/2026/12/the-plain-persons-guide-to-plain-text-social-science/",
-   "summary": "For the past few semesters I’ve taught a seminar called Modern Plain Text Computing (MPTC) to the graduate students in my department.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-22T15:19:32+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "Q&A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more (Dwarkesh Patel/Dwarkesh Podcast)",
-   "url": "https://www.techmeme.com/261223/p4",
-   "summary": "Dwarkesh Patel / Dwarkesh Podcast : Q&A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more — The most important and…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-23T07:35:02+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
-   "url": "https://www.infoq.com/news/2026/12/node-27-alpha/",
-   "summary": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization formats and memory defaults.",
-   "source": "InfoQ",
-   "category": "Tech",
-   "when": "2026-12-23T07:21:00+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "She challenged inaccessible trains. Now she's challenging perceptions",
-   "url": "https://yourstory.com/2026/12/she-challenged-inaccessible-trains-now-shes-challenging-perceptions",
-   "summary": "A campaign for accessible trains took Virali Modi from speaking about her own experiences to pushing for wider changes across Indian Railways.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-23T08:38:03+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "Travelstack Shares Fall Over 6% Intraday After First Earnings Call",
-   "url": "https://inc42.com/buzz/travelstack-shares-fall-over-6-intraday-after-first-earnings-call/",
-   "summary": "Shares of recently listed Travelstack Tech, the parent of FabHotels, fell 6.18% to an intraday low of ₹150.30 on the.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-23T08:19:30+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "Redmi Watch 6 Lite's India launch date announced",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_watch_6_lite_india_launch_date-news-76031.php",
-   "summary": "Xiaomi will launch the Redmi Note 17 Aura Edition in India on January 5. Alongside that, the company will launch the Redmi Watch 6 Lite.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-23T08:22:02+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-23T08:30:49+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "Motorola’s Moto AI Pin surfaces in two colors with an automatic lens cover for privacy",
-   "url": "https://www.androidauthority.com/moto-ai-pin-leak-3749394/",
-   "summary": "Leaked images give us a look at Motorola’s wearable 4K camera ahead of CES 2027.",
-   "source": "Android Authority",
-   "category": "AI",
-   "when": "2026-12-22T17:56:25+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "source": "CNBC Tech",
-   "category": "AI",
-   "when": "2026-12-22T17:41:51+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Lessons From Strict Overcommit on Postgres",
-   "url": "https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres",
-   "summary": "Strict memory overcommit protects ClickHouse Managed Postgres from the OOM killer, but every process on the VM shares the commit limit. Here is how a Ruby upgrade and preloading pg tokenizer hit it, and how we fixed both.",
-   "source": "ClickHouse",
-   "category": "Data Engineering",
-   "when": "2026-12-22T16:34:02+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Build vs. buy in the AI era | Blog | Fivetran",
-   "url": "https://wf.fivetran.com/blog/build-vs-buy-in-the-ai-era",
-   "summary": "The real question is not whether your engineers can build data infrastructure — it’s whether rebuilding and maintaining it for every AI initiative is the best use of their time and budget.",
-   "source": "Fivetran",
-   "category": "Data Engineering",
-   "when": "2026-12-22T15:27:09+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
   }
  ]
 }
