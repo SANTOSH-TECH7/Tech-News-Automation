@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-27T21:31:55+00:00",
+ "updated": "2026-12-28T09:59:14+00:00",
  "stories": [
+  {
+   "title": "UNMANND Secures $5 Mn to Scale its Drone Defence Systems",
+   "url": "https://analyticsindiamag.com/ai-news/unmannd-secures-5-mn-to-scale-its-drone-defence-systems",
+   "summary": "The Bengaluru startup plans to take its aerial interceptor system from proof of concept to customer deployment while doubling its engineering and R&D team.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-28T09:56:43+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+   "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+   "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.",
+   "source": "MarkTechPost",
+   "category": "AI",
+   "when": "2026-12-28T09:55:58+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "Alexey's favorite features of 2026",
+   "url": "https://clickhouse.com/blog/alexey-favorite-features-2026",
+   "summary": "Alexey Milovidov looks back at his favorite ClickHouse features of 2026, from faster vector search and JOINs to browser tools, executable UDFs, compiled regex, and Vortex.",
+   "source": "ClickHouse",
+   "category": "Data Engineering",
+   "when": "2026-12-28T00:00:00+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "How Petar Musa’s 2026 Season Ranks Among FC Dallas Forwards",
+   "url": "https://www.r-bloggers.com/2026/12/how-petar-musas-2026-season-ranks-among-fc-dallas-forwards/",
+   "summary": "I am an FC Dallas fan, and Petar Musa had quite a 2026. So I wanted to know how good his season really was compared with the forwards who came before him. Was it the best season by an FC Dallas forward, or just a very good one?",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-28T00:25:43+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "How common is my dog Yofi’s name?",
+   "url": "https://www.r-bloggers.com/2026/12/how-common-is-my-dog-yofis-name/",
+   "summary": "Yofi Social Security provides a distribution of human US baby names by year at https://www.ssa.gov/oact/babynames/limits.html . Out of approximately 1.6 million US female births and 1.7 million US male birt.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-27T20:55:06+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+   "url": "https://www.thehindu.com/sci-tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/article71864387.ece",
+   "summary": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands, citing privacy concerns.",
+   "source": "The Hindu Tech",
+   "category": "Tech",
+   "when": "2026-12-28T09:25:09+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "Sam Altman is turning his Napa ranch into a prepper compound, NYT reports",
+   "url": "https://thenextweb.com/news/sam-altman-napa-ranch-prepper-compound",
+   "summary": "Sam Altman, OpenAI CEO, is quietly fortifying his 950-acre ranch in California’s Napa Valley by adding an off-grid solar array, large water tanks, propane storage, and roughly $550,000 in backup generators.",
+   "source": "The Next Web",
+   "category": "Tech",
+   "when": "2026-12-28T09:19:50+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "Amid Rising Digital Lending Fraud, RBI Revokes 8 NBFC Licences: FM Sitharaman",
+   "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+   "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year with the RBI Sachet portal receiving 8,936 complaints.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-28T09:13:59+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "Fast&Up parent Fullife crosses Rs 400 Cr in total income; spends Rs 150 Cr on ads",
+   "url": "https://entrackr.com/fintrackr/fastup-parent-fullife-crosses-rs-400-cr-in-total-income-spends-rs-150-cr-on-ads-12956601",
+   "summary": "Wellness categories such as hydration, metabolic health, sports nutrition and beauty have gained traction in recent years as consumers become more conscious about their health and fitness.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-28T08:49:25+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "The best smartwatches and wearables of 2026",
+   "url": "https://www.digitaltrends.com/wearables/best-smartwatches-and-wearables/",
+   "summary": "After months of expert testing, we pick the best smartwatches and wearables, from the Apple Watch Series 12 and Pixel Watch 5 to the Oura Ring 5 and Ray-Ban Meta Gen 3.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2026-12-28T09:47:47+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "Peanuts Native now lets you turn over 500 Switch games into unofficial Android ports",
+   "url": "https://www.androidauthority.com/peanuts-native-update-514-switch-games-3750095/",
+   "summary": "Over 500 Switch games can now be converted to run natively on Android.",
+   "source": "Android Authority",
+   "category": "Gadgets",
+   "when": "2026-12-28T09:22:27+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
+  {
+   "title": "Maybank confirms cyberattack in Singapore, ₹1.62 crore stolen from customer accounts",
+   "url": "https://www.livemint.com/technology/maybank-confirms-cyberattack-in-singapore-rs-1-62-crore-stolen-from-customer-accounts-11798448070460.html",
+   "summary": "Maybank Singapore has reported a cyberattack in which hackers stole S$227,000 (approximately ₹1.62 crore) from 138 customer accounts. As many as 1,160 accounts are affected.",
+   "source": "Livemint Tech",
+   "category": "Security",
+   "when": "2026-12-28T09:01:52+00:00",
+   "batch": "2026-12-28T09:59:14+00:00"
+  },
   {
    "title": "Claude Code’s creator hasn’t read every code change ‘in a while’",
    "url": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-22T15:27:09+00:00",
    "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
-   "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
-   "summary": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-22T16:53:47+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
-   "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-   "summary": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-22T15:00:00+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
-   "url": "https://www.techmeme.com/261222/p33",
-   "summary": "No Priors on YouTube : An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more — NVIDIA's next chapter could reshape not just…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-22T17:50:02+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
-   "url": "https://vimeo.com/127605643",
-   "summary": "This short film, documenting the transition from hot-metal typesetting to a computerized photographic production process, felt as relevant as it could ever be as many of us go through grief over what our craft has become.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-22T17:46:14+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-   "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-22T17:21:13+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-   "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-22T16:36:21+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
-   "url": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
-   "summary": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-22T17:45:00+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-   "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
-   "source": "Cloudflare",
-   "category": "Security",
-   "when": "2026-12-22T17:10:18+00:00",
-   "batch": "2026-12-22T18:03:37+00:00"
-  },
-  {
-   "title": "Sources: ByteDance, Alibaba, Tencent, and others commit to buying 2M+ Intel Crescent Island AI chips, potentially worth $20B+, but have yet to place firm orders (Reuters)",
-   "url": "https://www.techmeme.com/261222/p8",
-   "summary": "Reuters : Sources: ByteDance, Alibaba, Tencent, and others commit to buying 2M+ Intel Crescent Island AI chips, potentially worth $20B+, but have yet to place firm orders — Intel has won major purchase commitments for its new…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-22T09:10:01+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day waiting period aimed at slowing recursive self-improvement (Anthropic)",
-   "url": "https://www.techmeme.com/261222/p7",
-   "summary": "Anthropic : Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day waiting period aimed at slowing recursive self-improvement — On November 30, we announced a small step toward a…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-22T09:04:03+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "Your Business, Always Current: Wherever It Runs",
-   "url": "https://www.confluent.io/blog/your-business-always-current-wherever-it-runs/",
-   "summary": "Your most important systems aren't moving to the cloud. Learn how to build a Streamhouse on Confluent Platform and Private Cloud, and decide what leaves your environment.",
-   "source": "Confluent",
-   "category": "Data Engineering",
-   "when": "2026-12-22T06:31:15+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
-  },
-  {
-   "title": "The modern data mindset is your key to unlocking data integration",
-   "url": "https://wf.fivetran.com/blog/the-modern-data-mindset-is-your-key-to-unlocking-data-integration",
-   "summary": "Command and control your data with our new ultimate guide.",
-   "source": "Fivetran",
-   "category": "Data Engineering",
-   "when": "2026-12-22T02:34:33+00:00",
-   "batch": "2026-12-22T09:15:17+00:00"
   }
  ]
 }
