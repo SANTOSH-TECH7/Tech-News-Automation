@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-29T09:46:12+00:00",
+ "updated": "2026-12-29T18:57:25+00:00",
  "stories": [
+  {
+   "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+   "url": "https://www.techmeme.com/261229/p15",
+   "summary": "Reuters : Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a “security incident” — A hacker stole software code from two of Google's widely…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-29T18:55:01+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+   "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+   "summary": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.",
+   "source": "Engadget",
+   "category": "AI",
+   "when": "2026-12-29T18:23:59+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "How a global trading firm runs real-time dashboards on 100x more data",
+   "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+   "summary": "For a proprietary trading firm, dashboards are the main way to see, minute by minute,.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-29T14:33:44+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "Deconstructing Lakebase",
+   "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+   "summary": "This post is adapted from this talk at PGConf.EU 2026. Databricks Lakebase is a fully.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-28T23:23:59+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
+   "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
+   "summary": "Testing a storyboard product at three layers — the model, the task, and the agent — exposed retries that hid a 57% first-draw failure rate.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-29T18:00:00+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
+   "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
+   "summary": "How to account for LLM judge errors and uncertainty when measuring product quality.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-29T16:42:16+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "The Government Is Probing 3.7 Million Teslas Over Potential Safety Defect",
+   "url": "https://gizmodo.com/the-government-is-probing-3-7-million-teslas-over-potential-safety-defect-2000858016",
+   "summary": "The Tesla door handle probe has been expanded to more models, including Cybertrucks and Model S.",
+   "source": "Gizmodo",
+   "category": "Tech",
+   "when": "2026-12-29T18:45:09+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-29T18:32:36+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
+   "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool",
+   "summary": "The acquisition of SmartSchool gives PhysicsWallah a strong foothold in the K-12 school education segment.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-29T17:13:31+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+   "url": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/",
+   "summary": "The Central Bureau of Investigation (CBI) has filed two chargesheets against 23 people, including alleged masterminds Ajay Bhardwaj and Vivek.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-29T16:20:05+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "Apple TV’s latest canceled shows make sense, except for one",
+   "url": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
+   "summary": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception. more.",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-29T18:39:50+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
+  {
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+   "source": "CNBC Tech",
+   "category": "Security",
+   "when": "2026-12-29T18:51:49+00:00",
+   "batch": "2026-12-29T18:57:25+00:00"
+  },
   {
    "title": "AIM's 2026 Roundtables: 6 Rooms in Bengaluru and 1 in Chicago",
    "url": "https://analyticsindiamag.com/ai-highlights/aim-roundtable-city-map-2026",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-23T13:00:00+00:00",
    "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench",
-   "url": "https://www.r-bloggers.com/2026/12/can-llms-and-digital-twins-replace-market-research-evidence-from-the-b4p-bench/",
-   "summary": "Synthetic respondents and “digital twins” are currently one of the loudest promises in market research: skip recruitment, skip fieldwork, and ask an LLM-backed audience panel instead.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-23T00:00:00+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
-   "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece",
-   "summary": "Nothing did not launch any flagship phone in 2026, but focused upon mid segment additions due to rising memory costs.",
-   "source": "The Hindu Tech",
-   "category": "Tech",
-   "when": "2026-12-24T08:43:05+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
-   "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-24T08:18:22+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "Unilever Ventures leads Rs 15 Cr seed round in Mainrōse",
-   "url": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774",
-   "summary": "Fragrance-first body care brand Mainrōse has raised Rs 15 crore in a seed funding round led by Unilever Ventures. The fresh capital will be used to develop new products, strengthen product innovation, expand the team and explore…",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-24T08:28:38+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "Startup news and updates: daily roundup (December 24, 2026)",
-   "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026",
-   "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Thursday, December 24, 2026.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-24T08:12:55+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "Samsung Galaxy S23 FE finally gets One UI 9 beta",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php",
-   "summary": "Samsung rolled out the stable One UI 9 update for the Galaxy S23 series in October, but it wasn't clear when it would release the update for the Galaxy S23 FE, since it wasn't even part of the beta program.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-24T08:22:02+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "'Twas The Night Before Tom's Christmas 2026",
-   "url": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
-   "summary": "Enjoy the 2026 holiday poem from the editors of Tom's Hardware.",
-   "source": "Tom's Hardware",
-   "category": "Gadgets",
-   "when": "2026-12-24T08:01:00+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
-   "url": "https://www.techmeme.com/261224/p9",
-   "summary": "Microsoft Security Blog : Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks — By Microsoft Security Research and Microsoft…",
-   "source": "Techmeme",
-   "category": "Security",
-   "when": "2026-12-24T07:25:03+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
-   "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
-   "summary": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
-   "source": "ZDNET",
-   "category": "AI",
-   "when": "2026-12-23T17:29:40+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "Apple HomePod mini 2 review: Siri AI isn't the game-changer it needs to be for a 50% price jump",
-   "url": "https://www.techradar.com/home/smart-speakers/apple-homepod-mini-2-review",
-   "summary": "The HomePod mini 2 is an excellent Apple smart speaker that looks better than ever, but its increased price puts it in competition with better-sounding rivals.",
-   "source": "TechRadar",
-   "category": "AI",
-   "when": "2026-12-23T17:27:24+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context",
-   "url": "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/",
-   "summary": "AWS Glue Data Catalog now captures data lineage from source tables through transformation jobs to the Amazon SageMaker AI models built on them.",
-   "source": "AWS Big Data",
-   "category": "Data Engineering",
-   "when": "2026-12-23T16:30:13+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "Mind the gap between rocket ships and reality",
-   "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
-   "summary": "Mina Alaghband, Field Chief Customer Officer at Databricks, has spoken with dozens.",
-   "source": "Databricks",
-   "category": "Data Engineering",
-   "when": "2026-12-23T16:00:00+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
   }
  ]
 }

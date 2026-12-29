@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
-"t": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://www.techmeme.com/261129/p7",
-"t": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://www.techmeme.com/261129/p6",
-"t": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
-"t": "Smartphone prices surged around 17% in last 12 months, laptops and tablets rose 13.5% and 13.3%",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
-"t": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://minimaxir.com/2026/11/opus-fable/",
-"t": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://entrackr.com/exclusive/exclusive-battery-smart-converts-into-public-company-after-back-to-back-fundraises-12850986",
-"t": "Exclusive: Battery Smart converts into public company after back-to-back fundraises",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
-"t": "Flipkart’s Losing Its Edge, And Walmart’s Patience",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
-"t": "Grab this RTX 5070 for just $799",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
-"t": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://www.thehindu.com/sci-tech/technology/cybercrime-takes-a-darker-turn-deepfakes-revenge-and-stalking-fuel-surge-in-online-abuse/article71752293.ece",
-"t": "Cybercrime takes a darker turn: Deepfakes, revenge and stalking fuel surge in online abuse",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
-"u": "https://www.livemint.com/technology/tech-news/worried-about-misuse-of-your-whatsapp-here-s-a-list-of-precautions-to-keep-your-account-safe-from-cybercriminals-11795937686242.html",
-"t": "Worried about misuse of your WhatsApp? Here’s a list of precautions to keep your account safe from cybercriminals",
-"ts": "2026-11-29T10:41:39.708248+00:00"
-},
-{
 "u": "https://www.techradar.com/pro/security/insanely-dangerous-flaw-in-electric-trailer-braking-system-found-after-claude-reverse-engineers-software",
 "t": "Insanely dangerous flaw in electric trailer braking system found after Claude reverse-engineers software",
 "ts": "2026-11-29T19:27:37.970722+00:00"
@@ -3539,6 +3479,66 @@
 "u": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
 "t": "CISA confirms SonicWall auth bypass now exploited in attacks",
 "ts": "2026-12-29T09:46:12.597014+00:00"
+},
+{
+"u": "https://www.techmeme.com/261229/p15",
+"t": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+"t": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+"t": "How a global trading firm runs real-time dashboards on 100x more data",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/deconstructing-lakebase",
+"t": "Deconstructing Lakebase",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
+"t": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
+"t": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://gizmodo.com/the-government-is-probing-3-7-million-teslas-over-potential-safety-defect-2000858016",
+"t": "The Government Is Probing 3.7 Million Teslas Over Potential Safety Defect",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+"t": "Small, quirky, needy: building language models from scratch (CCC talk)",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool",
+"t": "PhysicsWallah to acquire digital learning platform SmartSchool",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/",
+"t": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
+"t": "Apple TV’s latest canceled shows make sense, except for one",
+"ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+"t": "Google says attacker stole code of Gemini AI models in cyber breach",
+"ts": "2026-12-29T18:57:25.084965+00:00"
 }
 ]
 }
