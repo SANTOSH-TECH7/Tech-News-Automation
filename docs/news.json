@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-28T21:36:28+00:00",
+ "updated": "2026-12-29T09:46:12+00:00",
  "stories": [
+  {
+   "title": "AIM's 2026 Roundtables: 6 Rooms in Bengaluru and 1 in Chicago",
+   "url": "https://analyticsindiamag.com/ai-highlights/aim-roundtable-city-map-2026",
+   "summary": "Where AIM held its 12 closed-door roundtables in 2026, when they ran and who was in the room, by city, month and seniority, with no names attached.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-29T09:30:00+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "AI Infrastructure Boom Pushes US Trade Deficit to All-Time High",
+   "url": "https://analyticsindiamag.com/ai-news/ai-infrastructure-boom-pushes-us-trade-deficit-to-an-all-time-high",
+   "summary": "The US goods trade deficit widened 8.7% to a record $162.7 billion in November, data from the Census Bureau showed on Monday.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-29T09:07:32+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "New functions you might have missed in 2026",
+   "url": "https://clickhouse.com/blog/new-functions-2026",
+   "summary": "Explore ClickHouse functions introduced in 2026, with examples for AI, text search, Unicode normalization, inequality, regression, and selecting the top and bottom values in arrays.",
+   "source": "ClickHouse",
+   "category": "Data Engineering",
+   "when": "2026-12-29T07:38:12+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "Scaling the DuckDB Korea Community in 2027: Weekly Meetups, Quarterly Workshops, and Semi-Annual Conferences",
+   "url": "https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html",
+   "summary": "The DuckDB Korea User Group Community is expanding its program in 2027, with weekly online meetups starting on January 30, quarterly in-person workshops in Seoul, and two hybrid technical conferences in May and November.",
+   "source": "DuckDB",
+   "category": "Data Engineering",
+   "when": "2026-12-29T00:00:00+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
+   "url": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
+   "summary": "Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for tracing, evaluating and self-hosting AI agents, with the same example agent instrumented in each so you can pick the right one for your stack.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-28T13:00:00+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+   "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
+   "summary": "All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-28T12:00:00+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "What happened in the DAX world in 2026",
+   "url": "https://www.sqlbi.com/blog/marco/2026/12/28/what-happened-in-the-dax-world-in-2026/",
+   "summary": "It is time for our annual review of what happened in the DAX and SQLBI worlds, and what we should expect in 2027! If 2025 was the year of major additions to the DAX language, 2026 was the year that.",
+   "source": "SQLBI",
+   "category": "BI & Analytics",
+   "when": "2026-12-28T20:00:11+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
+   "url": "https://www.techmeme.com/261229/p2",
+   "summary": "Yuval Goel / Notebookcheck : Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS — More than 34 years after its launch…",
+   "source": "Techmeme",
+   "category": "Tech",
+   "when": "2026-12-29T09:40:01+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+   "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+   "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies.",
+   "source": "The Register",
+   "category": "Tech",
+   "when": "2026-12-29T09:28:00+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "FarEye Technologies files IPO papers",
+   "url": "https://yourstory.com/2026/12/elevation-capital-microsoft-backed-fareye-technologies-files-ipo-papers",
+   "summary": "The IPO will be completely an offer for sale with promoters and investors tendering their shares in the company, which is backed by Elevation Capital, Microsoft, and DHL.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2026-12-29T08:49:46+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "Ultrahuman disables blood oxygen tracking on its Ring Air and Ring Pro over accuracy concerns",
+   "url": "https://www.androidauthority.com/ultrahuman-ring-air-pro-blood-oxygen-tracking-disabled-3750563/",
+   "summary": "A firmware update should restore the missing health metric.",
+   "source": "Android Authority",
+   "category": "Gadgets",
+   "when": "2026-12-29T09:30:42+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
+  {
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by…",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-29T09:16:32+00:00",
+   "batch": "2026-12-29T09:46:12+00:00"
+  },
   {
    "title": "Can a word-guessing game keep AI under control?",
    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -1332,114 +1440,6 @@
    "category": "Data Engineering",
    "when": "2026-12-23T16:00:00+00:00",
    "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
-   "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
-   "summary": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-23T15:00:00+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
-   "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
-   "summary": "A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-23T14:00:00+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "Compare different storage engines for semantic models",
-   "url": "https://www.sqlbi.com/tv/compare-different-storage-engines-for-semantic-models/",
-   "summary": "Semantic models can store data using different storage engines: VertiPaq (Import), Delta/Parquet (Direct Lake), DirectQuery over SQL, and composite models (formerly known as DirectQuery over Analysis Services and Power BI…",
-   "source": "SQLBI",
-   "category": "BI & Analytics",
-   "when": "2026-12-22T12:00:43+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "Parquet files and Delta tables in Direct Lake",
-   "url": "https://www.sqlbi.com/articles/parquet-files-and-delta-tables-in-direct-lake/",
-   "summary": "This article describes the structure of the Parquet files of a Delta table and explains how Direct Lake transcodes them into VertiPaq dictionaries and segments. This content is exclusive to SQLBI+ subscribers.",
-   "source": "SQLBI",
-   "category": "BI & Analytics",
-   "when": "2026-12-22T11:08:41+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "Get an RTX 5090 laptop for less than $3,900 — Lenovo’s 16-inch Legion Pro 7i with 1TB SSD and 32GB RAM is now $1,400 cheaper with Microsoft’s 25 years of XBOX bundle",
-   "url": "https://www.techradar.com/pro/get-an-rtx-5090-laptop-for-less-than-usd3-900-lenovos-16-inch-legion-pro-7i-with-1tb-ssd-and-32gb-ram-is-now-usd1-400-cheaper-with-microsofts-25-years-of-xbox-bundle",
-   "summary": "For creative professionals, the Legion Pro 7i holds nothing back.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-23T17:51:41+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "Steadview Capital Sells BlueStone Shares Via ₹139 Cr Block Deal",
-   "url": "https://inc42.com/buzz/steadview-capital-sells-bluestone-shares-via-%e2%82%b9139-cr-block-deal/",
-   "summary": "Early backer and hedge fund Steadview Capital today sold 18.9 Lakh shares of listed omnichannel jewellery brand BlueStone via an.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-23T17:00:15+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "Acer ProDesigner PE270X 27-inch 5K professional monitor review: Tremendous pixel density and perfect color",
-   "url": "https://www.tomshardware.com/monitors/acer-prodesigner-pe270x-27-inch-5k-professional-monitor-review",
-   "summary": "Acer delivers a professional monitor with 5K 5120x2880 pixels that’s suitable for casual gaming with a 72 Hz refresh rate and 144 Hz in QHD resolution.",
-   "source": "Tom's Hardware",
-   "category": "Gadgets",
-   "when": "2026-12-23T17:40:00+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-23T17:40:49+00:00",
-   "batch": "2026-12-23T17:59:48+00:00"
-  },
-  {
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "summary": "The chip giant has been given the nickname the \"central bank of AI.\".",
-   "source": "CNBC Tech",
-   "category": "AI",
-   "when": "2026-12-23T08:46:15+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "AI Investment Cycle Has Longevity says JPMorgan's Clee",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
-   "summary": "International Investment Specialists Head, Global FICC at JPMorgan Asset Management, Jemma Clee, joins Bloomberg's Anna Edwards and Tom Mackenzie on \"The Opening Trade\" to discuss where the firm sees opportunities in the bond…",
-   "source": "Bloomberg Tech",
-   "category": "AI",
-   "when": "2026-12-23T08:22:55+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "From the Archives] Thinking Like a Data Engineer",
-   "url": "https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
-   "summary": "A Journey Beyond Code — Toward Systems, Curiosity, and Confidence.",
-   "source": "Data Engineering Weekly",
-   "category": "Data Engineering",
-   "when": "2026-12-23T04:53:20+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
-  },
-  {
-   "title": "What is smart manufacturing, and how does it benefit companies?",
-   "url": "https://wf.fivetran.com/blog/smart-manufacturing",
-   "summary": "Learn what smart manufacturing is, the Industry 4.0 technologies behind it, and how manufacturers use connected data and AI to improve operations.",
-   "source": "Fivetran",
-   "category": "Data Engineering",
-   "when": "2026-12-23T02:58:07+00:00",
-   "batch": "2026-12-23T08:55:36+00:00"
   }
  ]
 }
