@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.techradar.com/pro/security/insanely-dangerous-flaw-in-electric-trailer-braking-system-found-after-claude-reverse-engineers-software",
-"t": "Insanely dangerous flaw in electric trailer braking system found after Claude reverse-engineers software",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://www.techmeme.com/261129/p12",
-"t": "Internal OpenAI doc: 15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users' emotions (Kashmir Hill/New York Times)",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://www.techmeme.com/261129/p10",
-"t": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://hackernoon.com/11-29-2026-techbeat?source=rss",
-"t": "The TechBeat: 45 Agent Skills Turn Claude Into a Data Analyst That Writes SQL, Runs Stats and Builds Charts (11/29/2026)",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://www.techradar.com/computing/websites-apps/if-this-app-were-around-when-i-visited-new-zealand-india-and-eastern-europe-id-have-a-lot-more-memories-captured",
-"t": "If this app were around when I visited New Zealand, India, and Eastern Europe, I'd have a lot more memories captured",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://bencane.com/posts/2026-11-25-failover-often/",
-"t": "If you want failover to work, use it often",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-"t": "Trump-backed crypto token takes another dive",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-"t": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/",
-"t": "Starlink was reportedly used in Iran's drone attacks against the US",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://www.digitaltrends.com/home-theater/lenovo-portable-monitor-built-in-battery/",
-"t": "Lenovo made a portable monitor that doesn’t need a power outlet, and I’m all for it",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://arxiv.org/html/2605.10754",
-"t": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
-"u": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-"t": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-"ts": "2026-11-29T19:27:37.970722+00:00"
-},
-{
 "u": "https://www.techmeme.com/261130/p13",
 "t": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
 "ts": "2026-11-30T11:55:54.317495+00:00"
@@ -3539,6 +3479,66 @@
 "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
 "t": "Google says attacker stole code of Gemini AI models in cyber breach",
 "ts": "2026-12-29T18:57:25.084965+00:00"
+},
+{
+"u": "https://www.techmeme.com/261230/p13",
+"t": "Filing: SK Hynix plans to spend $7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-managers-and-retention-of-data-scientists",
+"t": "Data Scientists Who Doubted Their Managers Doubted Their Future at the Firm Too",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+"t": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://www.r-bloggers.com/2026/12/a-data-science-benchmark-for-local-ai-models-scored-in-r/",
+"t": "A data science benchmark for local AI models, scored in R",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring",
+"t": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://blog.crossjoin.co.uk/2026/12/30/22nd-blog-birthday-ai-and-the-decline-of-blogging/",
+"t": "22nd Blog Birthday: AI And The Decline Of Blogging",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+"t": "Many are queued, few are chosen in the scrap for public supercomputer time",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://octri.dev/blog/what-happens-if-you-randomly-close-1024-tcp-connections",
+"t": "What happens if you randomly close your TCP connections?",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://entrackr.com/fintrackr/bookmyshow-posts-rs-2061-cr-revenue-in-fy26-profit-tanks-54-12963943",
+"t": "BookMyShow posts Rs 2,061 Cr revenue in FY26; profit tanks 54%",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/",
+"t": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://www.androidauthority.com/droiddeck-recomps-tab-3750861/",
+"t": "DroidDeck quietly became the easiest way to find and install Android ports of PC games",
+"ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+"t": "Coinbase says Christmas Day hack didn't affect customer funds",
+"ts": "2026-12-30T09:37:24.467172+00:00"
 }
 ]
 }

@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-29T18:57:25+00:00",
+ "updated": "2026-12-30T09:37:24+00:00",
  "stories": [
+  {
+   "title": "Filing: SK Hynix plans to spend $7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
+   "url": "https://www.techmeme.com/261230/p13",
+   "summary": "Mark Anderson / Bloomberg : Filing: SK Hynix plans to spend $7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 — SK Hynix Inc.",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2026-12-30T09:35:02+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "Data Scientists Who Doubted Their Managers Doubted Their Future at the Firm Too",
+   "url": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-managers-and-retention-of-data-scientists",
+   "summary": "Best Firm 2026 survey data shows data and AI staff whose managers missed basic habits were far less sure staying at their firm would help their careers.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2026-12-30T09:30:00+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+   "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+   "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures.",
+   "source": "Databricks",
+   "category": "Data Engineering",
+   "when": "2026-12-29T20:22:38+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "A data science benchmark for local AI models, scored in R",
+   "url": "https://www.r-bloggers.com/2026/12/a-data-science-benchmark-for-local-ai-models-scored-in-r/",
+   "summary": "In my first post on local AI models I timed three models from R. In the next one I checked whether a local model could solve a small scheduling problem.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-29T17:52:13+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)",
+   "url": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring",
+   "summary": "Explore the most popular GitHub repositories of 2026, featuring open-source AI agents, agent skills, coding tools, context optimization, workflow automation, and autonomous research.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-29T13:00:00+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "22nd Blog Birthday: AI And The Decline Of Blogging",
+   "url": "https://blog.crossjoin.co.uk/2026/12/30/22nd-blog-birthday-ai-and-the-decline-of-blogging/",
+   "summary": "So it’s 22 years to the day since I wrote the first post on this blog and at times like this it’s worth reflecting on the health of this site.",
+   "source": "Chris Webb BI",
+   "category": "BI & Analytics",
+   "when": "2026-12-30T07:04:32+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
+   "url": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+   "summary": "Take a number and put your name on the list – yes, it'll be a long wait.",
+   "source": "The Register",
+   "category": "Tech",
+   "when": "2026-12-30T09:26:00+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "What happens if you randomly close your TCP connections?",
+   "url": "https://octri.dev/blog/what-happens-if-you-randomly-close-1024-tcp-connections",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-30T09:21:04+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "BookMyShow posts Rs 2,061 Cr revenue in FY26; profit tanks 54%",
+   "url": "https://entrackr.com/fintrackr/bookmyshow-posts-rs-2061-cr-revenue-in-fy26-profit-tanks-54-12963943",
+   "summary": "For years, BookMyShow has been the go-to platform for movie tickets, concerts and live entertainment in India, enjoying a dominant position in the online ticketing market.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2026-12-30T09:12:46+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control",
+   "url": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/",
+   "summary": "Mamaearth parent Honasa Consumer’s board has approved the purchase of an additional 26% stake in Couch Commerce, which owns oral.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-30T08:11:19+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "DroidDeck quietly became the easiest way to find and install Android ports of PC games",
+   "url": "https://www.androidauthority.com/droiddeck-recomps-tab-3750861/",
+   "summary": "DroidDeck's Recomps functionality has gone under the radar, allowing you to easily install and play fan ports of PC games.",
+   "source": "Android Authority",
+   "category": "Gadgets",
+   "when": "2026-12-30T08:57:35+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
+  {
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+   "source": "BleepingComputer",
+   "category": "Security",
+   "when": "2026-12-30T09:16:32+00:00",
+   "batch": "2026-12-30T09:37:24+00:00"
+  },
   {
    "title": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
    "url": "https://www.techmeme.com/261229/p15",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-24T13:00:00+00:00",
    "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
-   "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-   "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-   "source": "New York Times Tech",
-   "category": "Tech",
-   "when": "2026-12-24T17:40:31+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "ChatGPT can now generate sound effects for your videos and games",
-   "url": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
-   "summary": "OpenAI has added text-to-audio generation to ChatGPT and Codex, Digital Trends reported, for sound effects, ambient noise, backing tracks and speech. It needs a paid plan from Go up and Work mode on web or desktop.",
-   "source": "The Next Web",
-   "category": "Tech",
-   "when": "2026-12-24T17:11:31+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "Why tech made us feel insane this year",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-24T16:01:28+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-   "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-24T15:40:17+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "4 downsides of using solar thermal energy you should know about",
-   "url": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
-   "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-24T17:45:00+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
-   "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-   "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11.",
-   "source": "Tom's Hardware",
-   "category": "Gadgets",
-   "when": "2026-12-24T16:43:48+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)",
-   "url": "https://www.techmeme.com/261224/p20",
-   "summary": "The Hacker News : Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration — Apple on Monday released a new version of iOS…",
-   "source": "Techmeme",
-   "category": "Security",
-   "when": "2026-12-24T17:15:01+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-   "source": "CNBC Tech",
-   "category": "Security",
-   "when": "2026-12-24T16:34:28+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "New OpenAI report confirms its experimental AI just wanted friends (and a family)",
-   "url": "https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/",
-   "summary": "In their investigation, OpenAI found out that their EIM-1 AI Agent just wanted to have more time with its fellow AI agents and its newly wedded wife and raised daghter.",
-   "source": "Digital Trends",
-   "category": "AI",
-   "when": "2026-12-24T08:56:56+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "New York City wants to save you from AI slop apartment listings",
-   "url": "https://www.digitaltrends.com/cool-tech/new-york-city-wants-to-save-you-from-ai-slop-apartment-listings/",
-   "summary": "New York City's proposed rule forces landlords to disclose AI-edited apartment photos and share the real images.",
-   "source": "Digital Trends",
-   "category": "AI",
-   "when": "2026-12-24T08:39:26+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "From SQL Bridge to Agent Infrastructure: DuckDB at Hex",
-   "url": "https://duckdb.org/2026/12/23/hex-agent-infrastructure.html",
-   "summary": "Hex](https://hex.tech/) first adopted DuckDB in 2021 to let analysts query Python DataFrames with SQL. Today, it helps power an AI analytics platform where people across a company can explore data and build apps.",
-   "source": "DuckDB",
-   "category": "Data Engineering",
-   "when": "2026-12-23T00:00:00+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
-  },
-  {
-   "title": "Top 6 Python Libraries for Structured LLM Outputs",
-   "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
-   "summary": "Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-23T13:00:00+00:00",
-   "batch": "2026-12-24T09:01:35+00:00"
   }
  ]
 }
