@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-30T09:37:24+00:00",
+ "updated": "2026-12-30T23:06:04+00:00",
  "stories": [
+  {
+   "title": "Quote of the day by tech veteran Mo Gawdat: \"AI isn't the real threat, human choices are\"",
+   "url": "https://www.techradar.com/pro/quote-of-the-day-by-tech-veteran-mo-gawdat-ai-isnt-the-real-threat-human-choices-are-grounding-collective-worries-about-ai-in-context",
+   "summary": "Although AI is increasingly capable of performing impressive tasks, it remains a tool that can be wielded for good or bad.",
+   "source": "TechRadar",
+   "category": "AI",
+   "when": "2026-12-30T23:00:00+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "Elon Musk’s SpaceX Secretly Used Claude to Train Grok: Report",
+   "url": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014",
+   "summary": "Musk quickly fired back, calling the New York Times \"truly the worst piece of shit rag that has ever blighted the face of this Earth.\".",
+   "source": "Gizmodo",
+   "category": "AI",
+   "when": "2026-12-30T22:49:32+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "A database written in blood",
+   "url": "https://clickhouse.com/blog/a-database-written-in-blood",
+   "summary": "Over the holidays I let a $110/month agent swarm port ClickHouse into an 11-day-old programming language called Blood without reading a single line of code—and four optimizations made it back into ClickHouse C++.",
+   "source": "ClickHouse",
+   "category": "Data Engineering",
+   "when": "2026-12-30T17:27:24+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "Query Atlan metadata using catalog federation in AWS Glue Data Catalog",
+   "url": "https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/",
+   "summary": "Many customers run analytics on AWS while keeping metadata and governance in Atlan. This post shows how AWS Glue Data Catalog catalog federation lets you query Atlan-registered Apache Iceberg tables from Amazon Athena without…",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-30T16:25:28+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "The Plain Person’s PDF (and ePub)",
+   "url": "https://www.r-bloggers.com/2026/12/the-plain-persons-pdf-and-epub/",
+   "summary": "December somewhat unexpectedly got taken over by writing up a fully-revised and much-expanded The Plain Person’s Guide to Plain-Text Social Science. As noted earlier, this started life as lecture notes, slides, and various talks.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-30T16:55:20+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "The 2027 Tech Stack for Vibe Coding",
+   "url": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
+   "summary": "Learn what vibe coding really means, what changed in 2026, and how the nine layers of a modern stack fit together, with tools to pick for each layer and two starter stacks for developers and non-developers.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-30T15:00:00+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "Release Roger Corman’s ‘Fantastic Four,’ You Cowards",
+   "url": "https://gizmodo.com/release-roger-cormans-fantastic-four-you-cowards-2000859018",
+   "summary": "Joseph Culp, who starred in the shelved 1994 'Fantastic Four' film as Doctor Doom, is asking fans to sign a petition lobbying for its release.",
+   "source": "Gizmodo",
+   "category": "Tech",
+   "when": "2026-12-30T23:00:42+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "The EPA won’t pull the plug on its online archive just yet",
+   "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+   "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for…",
+   "source": "The Verge",
+   "category": "Tech",
+   "when": "2026-12-30T22:59:07+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
+   "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+   "summary": "The Enforcement Directorate (ED) has flagged cross-border cryptocurrency transactions, worth ₹47,000 Cr, linked to Bitcipher Labs LLP, the parent entity.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-30T20:08:18+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "Is Kalshi stacked against the little guy?",
+   "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+   "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-30T18:49:46+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+   "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+   "summary": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple?",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-30T22:56:06+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
+  {
+   "title": "Hackers also tried to break into Anthropic and failed, Reuters reports",
+   "url": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
+   "summary": "Hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source.",
+   "source": "The Next Web",
+   "category": "Security",
+   "when": "2026-12-30T23:03:00+00:00",
+   "batch": "2026-12-30T23:06:04+00:00"
+  },
   {
    "title": "Filing: SK Hynix plans to spend $7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027 (Mark Anderson/Bloomberg)",
    "url": "https://www.techmeme.com/261230/p13",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-25T07:15:00+00:00",
    "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "The isotib Package",
-   "url": "https://www.r-bloggers.com/2026/12/the-isotib-package/",
-   "summary": "Everyday data analysis comes down to taking a rectangular table, splitting it into groups, doing something to each group, and putting the results back together as a new table. This is the Split, Apply, Combine approach.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-24T17:01:29+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again",
-   "url": "https://www.livemint.com/technology/flights-payments-emails-how-tech-outages-brought-2026-to-a-standstill-again-and-again-11798188172048.html",
-   "summary": "",
-   "source": "Livemint Tech",
-   "category": "Tech",
-   "when": "2026-12-25T08:42:51+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "My vibe-coded Go WiFi supplicant gets me online",
-   "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-25T08:41:55+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
-   "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
-   "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-25T08:55:06+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "PhonePe's financials: what the numbers show beyond UPI scale",
-   "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
-   "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-25T07:50:39+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "Google’s Pixel 11 lineup is getting up to $160 pricier in a key market, just months after launch",
-   "url": "https://www.digitaltrends.com/phones/googles-pixel-11-lineup-is-getting-up-to-160-pricier-in-a-key-market-just-months-after-launch/",
-   "summary": "Google is reportedly raising Pixel 11 prices in India from January 1, and US buyers have good reason to be nervous.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-25T07:10:50+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "This $7.99 app turns an old Apple Watch into a Cover Flow iPod Nano",
-   "url": "https://www.digitaltrends.com/movies/sleeve-app-can-make-your-apple-watch-feel-like-an-ipod-nano/",
-   "summary": "Sleeve is a tiny app that can make your unused Apple Watch into an iPod Nano 6, but with some catch.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-25T06:54:44+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-12-25T06:53:34+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-   "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-   "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn…",
-   "source": "Guardian Tech",
-   "category": "AI",
-   "when": "2026-12-24T17:00:28+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "Three Numbers Decide Your LLM Bill — and None of Them Is the Input Price",
-   "url": "https://hackernoon.com/three-numbers-decide-your-llm-bill-and-none-of-them-is-the-input-price?source=rss",
-   "summary": "List prices hide the bill: an output/input multiplier of 2.0x-8.3x, cache discounts of 75-98% and long-context cliffs decide what 20 LLM APIs really cost.",
-   "source": "Hacker Noon",
-   "category": "AI",
-   "when": "2026-12-24T17:00:03+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks",
-   "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
-   "summary": "How Gemini, Claude, Qwen, Mistral, Textract, and others compare on text, tables, schema, geometry, and price.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-24T14:18:00+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
-  },
-  {
-   "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-   "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
-   "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-24T13:00:00+00:00",
-   "batch": "2026-12-24T17:50:30+00:00"
   }
  ]
 }

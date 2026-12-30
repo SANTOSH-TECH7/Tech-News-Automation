@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.techmeme.com/261130/p13",
-"t": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/articles/2026-11-30/ai-debt-boom-has-upended-credit-s-playbook-for-market-stress",
-"t": "AI Debt Boom Has Upended Credit’s Playbook for Market Stress",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
-"t": "Data Engineering Weekly #298",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://www.r-bloggers.com/2026/11/october-2026-top-40-new-cran-packages/",
-"t": "October 2026 Top 40 New CRAN Packages",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://www.r-bloggers.com/2026/11/you-probably-dont-care-about-unix-file-mode-octmode-bitwise-comparison-but-lets-talk-about-it-anyway/",
-"t": "You probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://blog.crossjoin.co.uk/2026/11/29/handling-errors-action-sequences-in-dataflows-gen2/",
-"t": "Handling Errors Action Sequences In Dataflows Gen2",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://thenextweb.com/news/samsung-humanoid-robot-ces-2027-board-demo",
-"t": "Samsung plans to unveil its first humanoid robot at CES in January",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://www.techradar.com/pro/jackery-explorer-2000-plus-v2-review-with-battery-pack-2000",
-"t": "Jackery Explorer 2000 Plus v2 review with Battery Pack 2000",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://entrackr.com/snippets/peak-xvs-mohit-bhatnagar-rohit-bhagat-exit-meeshos-board-12853731",
-"t": "Peak XV’s Mohit Bhatnagar, Rohit Bhagat exit Meesho’s board",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://yourstory.com/2026/11/two-independent-directors-resign-from-meesho-board",
-"t": "Two independent directors resign from Meesho board",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://www.digitaltrends.com/cars/a-tesla-spacex-merger-could-simplify-musks-empire-but-the-customer-payoff-is-less-clear/",
-"t": "A Tesla–SpaceX merger could simplify Musk’s empire, but the customer payoff is less clear",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
-"u": "https://www.tomshardware.com/desktops/gaming-pcs/grab-this-cyberpowerpc-9800x3d-gaming-rig-at-a-nearly-pre-ai-shortage-price-radeon-rx-9070-gre-powered-gaming-pc-is-just-usd1599",
-"t": "Grab this CyberPowerPC 9800X3D gaming rig at a nearly pre-AI shortage price",
-"ts": "2026-11-30T11:55:54.317495+00:00"
-},
-{
 "u": "https://www.livemint.com/technology/tech-news/nothing-essential-app-teased-ahead-of-8-december-launch-what-to-expect-from-its-new-ai-powered-features-11796097967307.html",
 "t": "Nothing Essential app teased ahead of 8 December launch: What to expect from its new AI-powered features",
 "ts": "2026-12-01T04:49:04.251554+00:00"
@@ -3539,6 +3479,66 @@
 "u": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
 "t": "Coinbase says Christmas Day hack didn't affect customer funds",
 "ts": "2026-12-30T09:37:24.467172+00:00"
+},
+{
+"u": "https://www.techradar.com/pro/quote-of-the-day-by-tech-veteran-mo-gawdat-ai-isnt-the-real-threat-human-choices-are-grounding-collective-worries-about-ai-in-context",
+"t": "Quote of the day by tech veteran Mo Gawdat: \"AI isn't the real threat, human choices are\"",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014",
+"t": "Elon Musk’s SpaceX Secretly Used Claude to Train Grok: Report",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://clickhouse.com/blog/a-database-written-in-blood",
+"t": "A database written in blood",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/",
+"t": "Query Atlan metadata using catalog federation in AWS Glue Data Catalog",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://www.r-bloggers.com/2026/12/the-plain-persons-pdf-and-epub/",
+"t": "The Plain Person’s PDF (and ePub)",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
+"t": "The 2027 Tech Stack for Vibe Coding",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://gizmodo.com/release-roger-cormans-fantastic-four-you-cowards-2000859018",
+"t": "Release Roger Corman’s ‘Fantastic Four,’ You Cowards",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+"t": "The EPA won’t pull the plug on its online archive just yet",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+"t": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+"t": "Is Kalshi stacked against the little guy?",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+"t": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+"ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
+"t": "Hackers also tried to break into Anthropic and failed, Reuters reports",
+"ts": "2026-12-30T23:06:04.791903+00:00"
 }
 ]
 }
