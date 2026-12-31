@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-31T09:38:03+00:00",
+ "updated": "2026-12-31T18:54:04+00:00",
  "stories": [
+  {
+   "title": "Anthropic is now being sued for snooping around Claude users’ computers",
+   "url": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/",
+   "summary": "On Tuesday, Anthropic apologized for secretly running device checks on Claude Desktop, and by Wednesday, two of their paying customers had sued them.",
+   "source": "Digital Trends",
+   "category": "AI",
+   "when": "2026-12-31T18:40:00+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "source": "TechCrunch AI",
+   "category": "AI",
+   "when": "2026-12-31T18:30:00+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "When can an AI agent benefit from a Lakehouse?",
+   "url": "https://aws.amazon.com/blogs/big-data/when-can-an-ai-agent-benefit-from-a-lakehouse/",
+   "summary": "AI agents are changing how enterprises use their data, raising a practical architecture question: when does an AI agent need a lakehouse?",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-30T16:06:07+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
+   "url": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
+   "summary": "Here are the 10 articles you read the most this year, plus 10 more that came close.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-31T13:00:00+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "Cars and Income in New York City",
+   "url": "https://www.r-bloggers.com/2026/12/cars-and-income-in-new-york-city/",
+   "summary": "Yesterday Jamelle Bouie described an argument on TikTok about who owns cars in New York. The claim on TikTok, apparently, was that “real New Yorkers” own cars, and that the typical car owner is one of the working poor.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-31T12:09:22+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "Performance Prompts",
+   "url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-31T18:47:31+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "Ruby 4.1 changes",
+   "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2026-12-31T18:26:15+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+   "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-31T18:13:23+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+   "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2026-12-31T16:10:00+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
+   "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
+   "summary": "Skydance is the new owner of both HBO Max and Paramount+, with plans to eventually merge the services. As a first step, select shows from each streaming service are now available across both. more.",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2026-12-31T18:42:12+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "2026 Winners and losers: Motorola",
+   "url": "https://www.gsmarena.com/2026_winners_and_losers_motorola-news-75930.php",
+   "summary": "Introduction Motorola is a legendary phone maker from the early days and it even handled the transition to a smartphone-dominated world better than most of its contemporaries, many of which are now out of the phone business.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-31T18:33:02+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
+  {
+   "title": "Deflating New Tesla Cybercab Details Emerge, Clarifying What ‘Owners’ Actually Own",
+   "url": "https://gizmodo.com/deflating-new-tesla-cybercab-details-emerge-clarifying-what-owners-actually-own-2000859284",
+   "summary": "They own a lot of hassles, that's for sure.",
+   "source": "Gizmodo",
+   "category": "Security",
+   "when": "2026-12-31T18:45:14+00:00",
+   "batch": "2026-12-31T18:54:04+00:00"
+  },
   {
    "title": "Here are 4 things I actually want AI to get right in 2027",
    "url": "https://www.techradar.com/ai-platforms-assistants/i-dont-want-smarter-ai-in-2027-i-want-more-control-over-how-much-of-my-life-it-gets-to-occupy",
@@ -1332,114 +1440,6 @@
    "category": "Tech",
    "when": "2026-12-26T08:00:00+00:00",
    "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
-   "url": "https://www.techmeme.com/261226/p5",
-   "summary": "Wall Street Journal : A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US — Cyber fraud schemes have surpassed other…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-26T07:30:13+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "A Hardware Blitz Would Power Apple’s Next Leap",
-   "url": "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html",
-   "summary": "Apple will release 15 to 20 new products in 2027, one analyst says. One possibility is AirPods with cameras in them.",
-   "source": "Livemint Tech",
-   "category": "Tech",
-   "when": "2026-12-26T07:14:01+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
-   "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
-   "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-26T08:14:39+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
-   "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
-   "summary": "CRED has received approval from the Reserve Bank of India (RBI) to acquire the remaining 74.78% stake in Newtap Finance, paving the way for the fintech to make the non-banking financial company (NBFC) its wholly owned subsidiary.",
-   "source": "Entrackr",
-   "category": "Startups",
-   "when": "2026-12-26T06:59:21+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now",
-   "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_ultra_is_a_470_off_right_now-news-76066.php",
-   "summary": "Samsung’s latest foldable smartphone, the Galaxy Z Fold8 Ultra, is currently available at a heavily discounted price on Amazon UK.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-26T08:01:02+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "The Honor Tablet X10 Note is going on sale before the year ends",
-   "url": "https://www.gsmarena.com/the_honor_tablet_x10_note_is_going_on_sale_before_the_year_ends-news-76063.php",
-   "summary": "Honor has been teasing the Tablet X10 Note for a couple of weeks now, and today pre-orders have opened in China ahead of a December 30 first sale.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-26T05:02:01+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
-   "url": "https://www.techmeme.com/261226/p4",
-   "summary": "Josh Spero / Financial Times : Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail — Lawyers and advisers warn of rising…",
-   "source": "Techmeme",
-   "category": "Security",
-   "when": "2026-12-26T06:55:01+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-12-26T06:46:11+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says",
-   "url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
-   "summary": "Andreessen Horowitz has invested in AI apps that could make sexualised images of people or run sexual chatbots, according to a watchdog report.",
-   "source": "The Next Web",
-   "category": "AI",
-   "when": "2026-12-25T17:45:19+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "‘Wake Up, O Man’: Pope and King’s Christmas Messages Both Fret About AI",
-   "url": "https://gizmodo.com/pope-christmas-ai-2000856705",
-   "summary": "How can one not?",
-   "source": "Gizmodo",
-   "category": "AI",
-   "when": "2026-12-25T17:36:09+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
-   "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
-   "summary": "Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-25T12:00:00+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "Can Topological Data Analysis improve Bitcoin price predictions through feature engineering alone?",
-   "url": "https://www.r-bloggers.com/2026/12/can-topological-data-analysis-improve-bitcoin-price-predictions-through-feature-engineering-alone/",
-   "summary": "Inspired by recent research on persistent homology in cryptocurrency volatility forecasting, this case study investigates whether the geometric and topological structure of historical Bitcoin returns contains predictive…",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-25T10:07:13+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
   }
  ]
 }
