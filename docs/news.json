@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-30T23:06:04+00:00",
+ "updated": "2026-12-31T09:38:03+00:00",
  "stories": [
+  {
+   "title": "Here are 4 things I actually want AI to get right in 2027",
+   "url": "https://www.techradar.com/ai-platforms-assistants/i-dont-want-smarter-ai-in-2027-i-want-more-control-over-how-much-of-my-life-it-gets-to-occupy",
+   "summary": "What would AI actually look like if our wellbeing mattered as much as its intelligence?",
+   "source": "TechRadar",
+   "category": "AI",
+   "when": "2026-12-31T09:00:00+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+   "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+   "summary": "Government departments can use homegrown AI models hosted on government-owned infrastructure to draft, summarise, and translate official documents, the Centre.",
+   "source": "Inc42",
+   "category": "AI",
+   "when": "2026-12-31T08:35:49+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "ClickHouse releases in numbers: 2026",
+   "url": "https://clickhouse.com/blog/clickhouse-releases-in-numbers-2026",
+   "summary": "Explore ClickHouse’s 2026 releases in numbers, with interactive charts for new features, functions, bug fixes, performance optimizations, contributors, and release webinars.",
+   "source": "ClickHouse",
+   "category": "Data Engineering",
+   "when": "2026-12-31T04:37:41+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "Amazon S3 Tables as a cold tier for Amazon OpenSearch Service",
+   "url": "https://aws.amazon.com/blogs/big-data/amazon-s3-tables-as-a-cold-tier-for-amazon-opensearch-service/",
+   "summary": "Amazon OpenSearch Service can now publish aged indices from optimized-engine domains directly into Apache Iceberg tables in Amazon S3 Tables, giving you a low-cost cold tier for logs.",
+   "source": "AWS Big Data",
+   "category": "Data Engineering",
+   "when": "2026-12-30T16:08:40+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861",
+   "url": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+   "summary": "Claude encodes text as Prolog facts and SWI-Prolog answers each question with a checkable proof; across 84 formalisms, query grounding mattered most.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-30T14:00:00+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
+   "url": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
+   "summary": "From zero-shot basics to production-grade techniques, here’s how to get consistent, reliable results from large language models in your data science work.",
+   "source": "KDnuggets",
+   "category": "Data Science",
+   "when": "2026-12-30T13:00:00+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "LG wants AI to run your whole dashboard, and it makes regular CarPlay look like a glorified phone mirror",
+   "url": "https://www.digitaltrends.com/cars/lg-wants-ai-to-run-your-whole-dashboard-and-it-makes-regular-carplay-look-like-a-glorified-phone-mirror/",
+   "summary": "LG Onspire uses a master agent to run your car's screens, sensors, and AI tools, so you can spend less time in menus.",
+   "source": "Digital Trends",
+   "category": "BI & Analytics",
+   "when": "2026-12-31T04:36:29+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+   "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028.",
+   "source": "The Register",
+   "category": "Tech",
+   "when": "2026-12-31T09:15:00+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "Article: Building a Self-Service Performance Testing Platform",
+   "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/",
+   "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs.",
+   "source": "InfoQ",
+   "category": "Tech",
+   "when": "2026-12-31T09:00:00+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
+   "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+   "summary": "Kolkata-based driver booking startup Drivers4Me has raised $2 Mn (around ₹18 Cr) in a pre-Series A funding round co-led by.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2026-12-31T08:47:36+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "Motorola Razr 27 images leak",
+   "url": "https://www.gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php",
+   "summary": "Motorola is expected to unveil the Razr Flex 27, its first wide foldable, on January 6 at CES 2027, and it will not be alone.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2026-12-31T08:57:03+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
+  {
+   "title": "Australia's Woolworths reveals massive sales hit after cyberattack",
+   "url": "https://www.thehindu.com/sci-tech/technology/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/article71876068.ece",
+   "summary": "The firm said a number of critical systems were now operational and that inventory management was \"progressively improving\".",
+   "source": "The Hindu Tech",
+   "category": "Security",
+   "when": "2026-12-31T09:16:45+00:00",
+   "batch": "2026-12-31T09:38:03+00:00"
+  },
   {
    "title": "Quote of the day by tech veteran Mo Gawdat: \"AI isn't the real threat, human choices are\"",
    "url": "https://www.techradar.com/pro/quote-of-the-day-by-tech-veteran-mo-gawdat-ai-isnt-the-real-threat-human-choices-are-grounding-collective-worries-about-ai-in-context",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-25T10:07:13+00:00",
    "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "What makes a Quantum Programming Language?",
-   "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-25T17:32:22+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
-   "url": "https://www.techmeme.com/261225/p11",
-   "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years — China's rapidly growing ranks of humanoid robots began…",
-   "source": "Techmeme",
-   "category": "Tech",
-   "when": "2026-12-25T17:25:01+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
-   "url": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
-   "summary": "A favourite fragrance need not stop at perfume. It can extend to the body wash or lotion a consumer reaches.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-25T14:45:51+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
-   "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
-   "summary": "India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums,.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-25T13:23:53+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-   "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
-   "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-25T17:45:00+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "Android Auto workaround brings the YouTube app to more cars [Gallery",
-   "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
-   "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked.",
-   "source": "9to5Google",
-   "category": "Gadgets",
-   "when": "2026-12-25T16:30:00+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-12-25T17:19:21+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.",
-   "source": "The Hacker News",
-   "category": "Security",
-   "when": "2026-12-25T15:53:47+00:00",
-   "batch": "2026-12-25T17:51:57+00:00"
-  },
-  {
-   "title": "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
-   "url": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html",
-   "summary": "Artificial Intelligence (AI) will transform the IT services industry by changing its traditional business models rather than making the sector disappear, while creating larger opportunities for India, Mahindra Group Chairman…",
-   "source": "Livemint Tech",
-   "category": "AI",
-   "when": "2026-12-25T08:04:15+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched",
-   "url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
-   "summary": "The company also revealed that its Chief Scientist, Jakub Pachocki, attended the wedding as a guest.",
-   "source": "Gizmodo",
-   "category": "AI",
-   "when": "2026-12-25T06:46:39+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context",
-   "url": "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
-   "summary": "Amazon Redshift now publishes metadata to the AWS Glue Data Catalog when you turn on auto-discovery, and AWS Context uses it so your agents can find your Amazon Redshift assets and learn what each one means, with no crawlers and…",
-   "source": "AWS Big Data",
-   "category": "Data Engineering",
-   "when": "2026-12-23T23:02:13+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
-  },
-  {
-   "title": "Advent of 2026, Day 25 – T-SQL Math – Wishlist and 25 days of T-SQL Math",
-   "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-25-t-sql-math-wishlist-and-25-days-of-t-sql-math/",
-   "summary": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Common Multiple (LCM) in T-SQL Dec…",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-25T07:15:00+00:00",
-   "batch": "2026-12-25T09:14:17+00:00"
   }
  ]
 }

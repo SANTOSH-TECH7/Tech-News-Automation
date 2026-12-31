@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.livemint.com/technology/tech-news/nothing-essential-app-teased-ahead-of-8-december-launch-what-to-expect-from-its-new-ai-powered-features-11796097967307.html",
-"t": "Nothing Essential app teased ahead of 8 December launch: What to expect from its new AI-powered features",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video",
-"t": "Anthropic Delays AI Model, Renews Calls for Safeguards",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
-"t": "Databricks wins five 2026 AWS Partner of the Year awards",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-on-demand-billing-and-Zero-provisioned-F0-Capacity/ba-p/5377585",
-"t": "Fabric on-demand billing and Zero-provisioned (F0) Capacity (Preview)",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/",
-"t": "Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/",
-"t": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-"t": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://www.techmeme.com/261130/p59",
-"t": "Filing: SpaceX plans to use Bloom Energy's natural gas-powered fuel cells to deploy 4.3GW of capacity to power a super-compute facility at Starbase, Texas (Bloomberg)",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
-"t": "Malaysia Asks US for Nvidia Chip Buyer List to Aid Enforcement",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
-"t": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
-"t": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces’",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
-"u": "https://www.techmeme.com/261130/p57",
-"t": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools (Thomas Seal/Bloomberg)",
-"ts": "2026-12-01T04:49:04.251554+00:00"
-},
-{
 "u": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
 "t": "Cerebras stock soars 17% on Nvidia AI inference partnership",
 "ts": "2026-12-02T00:03:05.837528+00:00"
@@ -3539,6 +3479,66 @@
 "u": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
 "t": "Hackers also tried to break into Anthropic and failed, Reuters reports",
 "ts": "2026-12-30T23:06:04.791903+00:00"
+},
+{
+"u": "https://www.techradar.com/ai-platforms-assistants/i-dont-want-smarter-ai-in-2027-i-want-more-control-over-how-much-of-my-life-it-gets-to-occupy",
+"t": "Here are 4 things I actually want AI to get right in 2027",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+"t": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://clickhouse.com/blog/clickhouse-releases-in-numbers-2026",
+"t": "ClickHouse releases in numbers: 2026",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://aws.amazon.com/blogs/big-data/amazon-s3-tables-as-a-cold-tier-for-amazon-opensearch-service/",
+"t": "Amazon S3 Tables as a cold tier for Amazon OpenSearch Service",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+"t": "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
+"t": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/cars/lg-wants-ai-to-run-your-whole-dashboard-and-it-makes-regular-carplay-look-like-a-glorified-phone-mirror/",
+"t": "LG wants AI to run your whole dashboard, and it makes regular CarPlay look like a glorified phone mirror",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
+"t": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://www.infoq.com/articles/performance-testing-platform-self-service/",
+"t": "Article: Building a Self-Service Performance Testing Platform",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+"t": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://www.gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php",
+"t": "Motorola Razr 27 images leak",
+"ts": "2026-12-31T09:38:03.330299+00:00"
+},
+{
+"u": "https://www.thehindu.com/sci-tech/technology/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/article71876068.ece",
+"t": "Australia's Woolworths reveals massive sales hit after cyberattack",
+"ts": "2026-12-31T09:38:03.330299+00:00"
 }
 ]
 }
