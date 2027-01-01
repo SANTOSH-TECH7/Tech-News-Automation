@@ -1,6 +1,114 @@
 {
- "updated": "2027-01-01T09:56:42+00:00",
+ "updated": "2027-01-01T18:56:27+00:00",
  "stories": [
+  {
+   "title": "Claude Opus 5.6 built user tracking in 25 of 25 tests, researcher finds",
+   "url": "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
+   "summary": "Anthropic’s newest Opus model is more willing to build user tracking into an app than older versions are, a researcher has found. Asked to do it in an invented scenario, Claude Opus 5.6 agreed 25 times out of 25.",
+   "source": "The Next Web",
+   "category": "AI",
+   "when": "2027-01-01T18:47:34+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "Doing more with less in the age of AI",
+   "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "AI",
+   "when": "2027-01-01T18:20:05+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design",
+   "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
+   "summary": "Redesign of MEMS increases net heat dissipation of 3rd Generation AirJet Mini by 107% at the cost of 20% higher power consumption.",
+   "source": "Tom's Hardware",
+   "category": "Data Engineering",
+   "when": "2027-01-01T16:00:00+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "3 Claude Skills Every Data Scientist Needs in 2027",
+   "url": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/",
+   "summary": "A CLAUDE.md data dictionary, 100 hand-labeled comments scored on precision and recall, and a fresh-session review that hunts for leakage and bad splits.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2027-01-01T12:00:00+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "Lisp interpreter in SQL",
+   "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+   "summary": "Comments.",
+   "source": "Lobsters",
+   "category": "Tech",
+   "when": "2027-01-01T18:54:41+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+   "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components.",
+   "source": "Financial Times Tech",
+   "category": "Tech",
+   "when": "2027-01-01T18:31:22+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2027-01-01T18:00:00+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+   "source": "TechCrunch",
+   "category": "Startups",
+   "when": "2027-01-01T17:00:00+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "Google Pixel 11 series prices go up across the board",
+   "url": "https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php",
+   "summary": "Google has raised the prices of its Google Pixel 11, Google Pixel 11 Pro, Google Pixel 11 Pro XL, and Google Pixel 11 Pro Fold in the US, UK, EU, and India, four months after the phones went on sale in August.",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2027-01-01T18:01:02+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
+   "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027/",
+   "summary": "Apple Watch ( from $199, reg. $249 ) can be a great motivator if getting more active is one of your New Year’s resolutions for 2027.",
+   "source": "9to5Mac",
+   "category": "Gadgets",
+   "when": "2027-01-01T17:38:59+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "Hacker got into Apache’s internal systems through a public demo",
+   "url": "https://thenextweb.com/news/apache-breach-syncope-demo-admin-login",
+   "summary": "An intruder got into internal systems at the Apache Software Foundation, the non-profit behind the Apache web server and hundreds of other open-source projects.",
+   "source": "The Next Web",
+   "category": "Security",
+   "when": "2027-01-01T18:15:16+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
+  {
+   "title": "Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks",
+   "url": "https://gizmodo.com/virginia-becomes-the-latest-state-to-declare-a-state-of-emergency-over-cyberattacks-2000859372",
+   "summary": "That's at least five states now. Where's the federal response?",
+   "source": "Gizmodo",
+   "category": "Security",
+   "when": "2027-01-01T18:09:28+00:00",
+   "batch": "2027-01-01T18:56:27+00:00"
+  },
   {
    "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
    "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-26T00:00:00+00:00",
    "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "Grew up obsessed with Harry Potter? Let's see if you can ace our 30-question quiz",
-   "url": "https://www.techradar.com/entertainment/spent-christmas-rewatching-harry-potter-put-your-hogwarts-knowledge-to-the-test-with-our-30-question-quiz",
-   "summary": "Think your years of devotion to the wizarding world make you an expert? Test your knowledge of the books, movies and everything they've inspired since.",
-   "source": "TechRadar",
-   "category": "Tech",
-   "when": "2026-12-26T20:00:00+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-26T19:56:57+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "It’s a tough time for influencers",
-   "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-   "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-26T20:56:38+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
-   "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
-   "summary": "Most new-age tech stocks under Inc42’s coverage declined during the holiday-shortened week, mirroring weakness in the broader Indian equity market.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-26T17:35:19+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "What is the most powerful handheld PC in 2026?",
-   "url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/",
-   "summary": "The most powerful handheld PC is here, but it comes with a hefty price tag. See how it compares to the PS5 Pro and whether the Steam Deck still wins.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-26T20:45:00+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "The 5 coolest new iOS 27 features that came out in 2026",
-   "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-   "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-26T20:30:00+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "After 20 years of decline, Xerox stock soared 42% in one session — because old-school paper is suddenly a defense against hackers",
-   "url": "https://www.techradar.com/pro/after-20-years-of-decline-xerox-stock-ripped-42-in-one-session-because-old-school-paper-is-suddenly-a-defense-against-hackers",
-   "summary": "AI cyberattack fears have revived interest in printed business records, helping Xerox shares surge despite prolonged losses and serious financial pressures.",
-   "source": "TechRadar",
-   "category": "Security",
-   "when": "2026-12-26T19:05:00+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "Canadian telecom Rogers warns of its second customer data breach this year",
-   "url": "https://thenextweb.com/news/rogers-data-breach-internet-tv-customers-canada",
-   "summary": "Canadian telecoms company Rogers has warned some internet and TV customers that someone broke into an internal system.",
-   "source": "The Next Web",
-   "category": "Security",
-   "when": "2026-12-26T18:12:15+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "US hospital group Orlando Health believes it has contained an AI attack",
-   "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
-   "summary": "US hospital group Orlando Health believes it has contained a cyberattack that disrupted patient care for days, it said in an update on Saturday. The group blames ARTEX, an AI hacking tool.",
-   "source": "The Next Web",
-   "category": "AI",
-   "when": "2026-12-26T16:07:31+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
-   "url": "https://www.techmeme.com/261226/p7",
-   "summary": "Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-26T15:55:00+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "Checking a Local AI Model’s Schedule with R and lpSolve",
-   "url": "https://www.r-bloggers.com/2026/12/checking-a-local-ai-models-schedule-with-r-and-lpsolve/",
-   "summary": "In my last post I timed three local models from R. This time I wanted to know something different. Can a local model solve a small scheduling problem, and how would I know if the answer is right?",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-26T14:40:16+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "12 New Python Libraries You Need to Try in 2027",
-   "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
-   "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
-   "source": "KDnuggets",
-   "category": "Data Science",
-   "when": "2026-12-26T13:00:00+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
   }
  ]
 }
