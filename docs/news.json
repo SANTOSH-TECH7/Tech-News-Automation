@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-31T18:54:04+00:00",
+ "updated": "2027-01-01T09:56:42+00:00",
  "stories": [
+  {
+   "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+   "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
+   "source": "YourStory",
+   "category": "AI",
+   "when": "2027-01-01T09:27:22+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "China calls on AI developers to ‘control extreme risks’",
+   "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+   "summary": "Beijing publishes draft of its first comprehensive law governing the technology.",
+   "source": "Financial Times Tech",
+   "category": "AI",
+   "when": "2027-01-01T09:18:00+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+   "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/",
+   "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a…",
+   "source": "InfoQ",
+   "category": "Data Engineering",
+   "when": "2026-12-31T19:52:00+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "DEW 2027 - Trends & Predictions",
+   "url": "https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions",
+   "summary": "From 2026’s unforgiving AI agents to 2027’s shifts in data modeling, infrastructure, and decision engineering—a roadmap for what to learn next.",
+   "source": "Data Engineering Weekly",
+   "category": "Data Engineering",
+   "when": "2026-12-31T19:15:02+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
+   "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/",
+   "summary": "Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge.",
+   "source": "Towards Data Science",
+   "category": "Data Science",
+   "when": "2026-12-31T12:00:00+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "Agentic Commerce: Narrower Choice Distributions, Higher Complexity, and Virtual Pre-Testing",
+   "url": "https://www.r-bloggers.com/2026/12/agentic-commerce-narrower-choice-distributions-higher-complexity-and-virtual-pre-testing/",
+   "summary": "Shopping is starting to shift from humans browsing product grids to AI agents—such as Meta’s Muse, ChatGPT Shopping, and Amazon Rufus—researching, comparing, and buying on a consumer’s behalf.",
+   "source": "R-bloggers",
+   "category": "Data Science",
+   "when": "2026-12-31T00:00:00+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "The Odd Lots 2026 AMA Episode",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-01/the-odd-lots-2026-ama-episode-video",
+   "summary": "It's our first episode of the new year and so, as has become tradition around here, we're spending it answering some of your questions!",
+   "source": "Bloomberg Tech",
+   "category": "Tech",
+   "when": "2027-01-01T09:11:39+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "The iPhone is turning 20: share your memories",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+   "summary": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world.",
+   "source": "Guardian Tech",
+   "category": "Tech",
+   "when": "2027-01-01T09:00:16+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+   "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+   "summary": "The company allotted 145 million compulsorily convertible preference shares of face value Rs 10 each at Rs 30.63 apiece on December 31, 2026.",
+   "source": "YourStory",
+   "category": "Startups",
+   "when": "2027-01-01T09:45:21+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+   "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+   "summary": "It was a turbulent 2026 for Indian SaaS startups. According to Inc42’s Annual Indian Tech & Startup Trends Report, 2026,.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2027-01-01T07:30:04+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "ChatGPT Mac app made your privacy switches look pretty useless for protecting local code",
+   "url": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/",
+   "summary": "Security firm Mooth found the ChatGPT desktop app for Mac sent local code changes to OpenAI with training and analytics off. OpenAI calls it a June bug and has started deleting the data.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2027-01-01T09:49:01+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
+  {
+   "title": "AI could upend cybersecurity; online world will never be the same again: Vaishnaw",
+   "url": "https://www.livemint.com/technology/ai-could-upend-cybersecurity-online-world-will-never-be-the-same-again-vaishnaw-11798791853045.html",
+   "summary": "AI could upend cybersecurity; online world will 'never be the same again': Vaishnaw.",
+   "source": "Livemint Tech",
+   "category": "Security",
+   "when": "2027-01-01T08:24:12+00:00",
+   "batch": "2027-01-01T09:56:42+00:00"
+  },
   {
    "title": "Anthropic is now being sued for snooping around Claude users’ computers",
    "url": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/",
@@ -1332,114 +1440,6 @@
    "category": "Data Science",
    "when": "2026-12-26T13:00:00+00:00",
    "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
-   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-26T16:40:00+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "The year the big tech backlash got real",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-   "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note.",
-   "source": "Guardian Tech",
-   "category": "Tech",
-   "when": "2026-12-26T16:00:26+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-   "source": "TechCrunch",
-   "category": "Startups",
-   "when": "2026-12-26T16:00:00+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "Startup Profitability: Who Turned The Corner In 2026?",
-   "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
-   "summary": "For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-26T15:42:44+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "The meaning of the briefcase icon on your Android phone",
-   "url": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
-   "summary": "An Android Work Profile separates your work and personal data on one phone. Learn how it works, how to set one up on a personal device and how to remove it.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-26T16:45:00+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "Avoid this costly mistake when buying an external SSD",
-   "url": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
-   "summary": "Shopping for an external SSD for storage or gaming? There's more to consider than the drive's capacity. Here's the most important feature to look for.",
-   "source": "Engadget",
-   "category": "Gadgets",
-   "when": "2026-12-26T16:30:00+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-26T16:49:38+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
-   "source": "BleepingComputer",
-   "category": "Security",
-   "when": "2026-12-26T15:32:34+00:00",
-   "batch": "2026-12-26T16:54:56+00:00"
-  },
-  {
-   "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
-   "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
-   "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam.",
-   "source": "Inc42",
-   "category": "AI",
-   "when": "2026-12-26T08:09:38+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "Western public opinion towards AI defined by distrust, survey finds",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-   "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies…",
-   "source": "Guardian Tech",
-   "category": "AI",
-   "when": "2026-12-26T08:08:11+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
-   "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/",
-   "summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%.",
-   "source": "InfoQ",
-   "category": "AI",
-   "when": "2026-12-26T07:07:00+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
-  },
-  {
-   "title": "CDC Unveils Plan To Regain US Measles Elimination Status as Cases Hit 35-Year High",
-   "url": "https://science.slashdot.org/story/26/12/24/0650244/cdc-unveils-plan-to-regain-us-measles-elimination-status-as-cases-hit-35-year-high",
-   "summary": "The CDC has unveiled a five-point plan to regain the nation's measles elimination status, which the U.S. lost last month after 26 years.",
-   "source": "Slashdot",
-   "category": "Tech",
-   "when": "2026-12-26T08:00:00+00:00",
-   "batch": "2026-12-26T08:50:27+00:00"
   }
  ]
 }

@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-"t": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://www.bloomberg.com/news/videos/2026-12-01/pinto-ai-investors-will-demand-proof-of-returns-in-2027-video",
-"t": "Marc Pinto Says AI Investors Will Demand Proof of Returns in 2027",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://montecarlo.ai/blog-the-architecture-behind-agent-trust-how-monte-carlo-is-built",
-"t": "The architecture behind agent trust: how Monte Carlo is built",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://www.techmeme.com/261201/p52",
-"t": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
-"t": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
-"t": "Frameworks That Will Define Agentic AI Development in 2027",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://www.techmeme.com/261201/p56",
-"t": "Republican Sen. John Kennedy says Howard Lutnick is \"no longer willing to appear\" before the Senate Banking Committee next week to discuss US chip exports (Joey Garrison/USA Today)",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://kirancodes.me/posts/log-fizzbuzz-frontier.html",
-"t": "FizzBuzz at the Frontier: Humans Need Not Apply",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-"t": "The unfolding Jensen Huang scandal: a timeline",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-"t": "Tariffs and taxes push battery prices up, but maybe not for long",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
-"t": "iPhone 18 and iPhone 18e RAM details surface in new leak",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
-"u": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
-"t": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
-"ts": "2026-12-02T00:03:05.837528+00:00"
-},
-{
 "u": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
 "t": "FarMart Nets $35 Mn To Scale AI Stack",
 "ts": "2026-12-03T00:44:51.687431+00:00"
@@ -3599,6 +3539,66 @@
 "u": "https://gizmodo.com/deflating-new-tesla-cybercab-details-emerge-clarifying-what-owners-actually-own-2000859284",
 "t": "Deflating New Tesla Cybercab Details Emerge, Clarifying What ‘Owners’ Actually Own",
 "ts": "2026-12-31T18:54:04.516379+00:00"
+},
+{
+"u": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+"t": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+"t": "China calls on AI developers to ‘control extreme risks’",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/",
+"t": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions",
+"t": "DEW 2027 - Trends & Predictions",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/",
+"t": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://www.r-bloggers.com/2026/12/agentic-commerce-narrower-choice-distributions-higher-complexity-and-virtual-pre-testing/",
+"t": "Agentic Commerce: Narrower Choice Distributions, Higher Complexity, and Virtual Pre-Testing",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/videos/2027-01-01/the-odd-lots-2026-ama-episode-video",
+"t": "The Odd Lots 2026 AMA Episode",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+"t": "The iPhone is turning 20: share your memories",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+"t": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+"t": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/",
+"t": "ChatGPT Mac app made your privacy switches look pretty useless for protecting local code",
+"ts": "2027-01-01T09:56:42.017545+00:00"
+},
+{
+"u": "https://www.livemint.com/technology/ai-could-upend-cybersecurity-online-world-will-never-be-the-same-again-vaishnaw-11798791853045.html",
+"t": "AI could upend cybersecurity; online world will never be the same again: Vaishnaw",
+"ts": "2027-01-01T09:56:42.017545+00:00"
 }
 ]
 }
