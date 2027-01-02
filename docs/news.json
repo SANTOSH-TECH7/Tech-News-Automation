@@ -1,6 +1,114 @@
 {
- "updated": "2027-01-01T18:56:27+00:00",
+ "updated": "2027-01-02T09:23:12+00:00",
  "stories": [
+  {
+   "title": "No more trivial problems",
+   "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+   "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it.",
+   "source": "Simon Willison",
+   "category": "AI",
+   "when": "2027-01-02T09:01:52+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "Bengaluru Residents Want Potholes Fixed. Their AI Agents are Calling BBMP",
+   "url": "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp",
+   "summary": "From garbage collection to potholes and broken streetlights, some Bengaluru residents are turning to AI assistants to file complaints and contact officials.",
+   "source": "Analytics India",
+   "category": "AI",
+   "when": "2027-01-02T08:43:47+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+   "url": "https://www.techmeme.com/270102/p3",
+   "summary": "South China Morning Post : A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more — Rednote is best known as a Chinese…",
+   "source": "Techmeme",
+   "category": "AI",
+   "when": "2027-01-02T06:35:00+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "From Xiaomi 18 Pro to Redmi’s special edition Note 17: Here’s a list of smartphones expected to launch next week",
+   "url": "https://www.livemint.com/technology/tech-news/from-xiaomi-18-pro-to-redmi-s-special-edition-note-17-here-s-a-list-of-smartphones-expected-to-launch-next-week-11798879833258.html",
+   "summary": "The first week of January will see several smartphone launches in India across price segments. From the Redmi Note 17 Aura Edition and OPPO Reno 17 series to premium devices such as the iQOO 16 and Xiaomi 18 Pro, here's what…",
+   "source": "Livemint Tech",
+   "category": "Tech",
+   "when": "2027-01-02T09:03:07+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "China Tightens Oversight of Mini-App Commerce Platforms",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/china-tightens-oversight-of-mini-app-commerce-platforms",
+   "summary": "China has issued new compliance guidelines for mini-app commerce platforms, requiring operators to strengthen merchant verification, transaction monitoring and consumer protection.",
+   "source": "Bloomberg Tech",
+   "category": "Tech",
+   "when": "2027-01-02T08:21:01+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "'200 Feet Away From Hell': Living Next Door To a Data Center",
+   "url": "https://tech.slashdot.org/story/26/12/30/0134253/200-feet-away-from-hell-living-next-door-to-a-data-center",
+   "summary": "Tuesday CNN's front page promised a story titled \"'200 feet away from hell': Living next door to a data center.\" \"I've gotta breathe poison...\" an angry Ohio man says at a hearing of city officials. \"I'm 200 feet away from hell.",
+   "source": "Slashdot",
+   "category": "Tech",
+   "when": "2027-01-02T08:00:00+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "Funding and acquisitions in Indian startups this week [Dec 28- Jan 02",
+   "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-28-jan-02-12979264",
+   "summary": "This week, 8 Indian startups raised a total of $74.58 million across 4 growth-stage and 4 early-stage funding rounds. The ecosystem also witnessed 2 mergers and acquisitions and one shutdown.",
+   "source": "Entrackr",
+   "category": "Startups",
+   "when": "2027-01-02T08:22:40+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+   "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
+   "summary": "Indian edtech startups missed the broader funding recovery in 2026, raising $91.1 Mn, down 39% from $149.5 Mn in 2025.",
+   "source": "Inc42",
+   "category": "Startups",
+   "when": "2027-01-02T05:00:59+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "Deal: the Xiaomi 18 Pro and 18 Pro Max are up to £150 off",
+   "url": "https://www.gsmarena.com/deal_the_xiaomi_18_pro_and_18_pro_max_are_up_to_100_off-news-76140.php",
+   "summary": "It’s a brand-new year, which could be the perfect time to upgrade your smartphone. Those interested in Xiaomi’s latest flagships, the 18 Pro and 18 Pro Max, will be delighted to know that the phones are now available at…",
+   "source": "GSMArena",
+   "category": "Gadgets",
+   "when": "2027-01-02T09:02:02+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "Tesla Optimus Gen 3 humanoid wants you to believe it’s doing everything on its own this time",
+   "url": "https://www.digitaltrends.com/cool-tech/tesla-optimus-gen-3-humanoid-finally-kicks-off-though-owning-one-remains-a-distant-dream/",
+   "summary": "Tesla's first Optimus Gen 3 video shows humanoid robots playing soccer, carrying a sofa and handling groceries, and Tesla says it was all autonomous. There's still no price or release date.",
+   "source": "Digital Trends",
+   "category": "Gadgets",
+   "when": "2027-01-02T07:33:38+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+   "url": "https://www.techmeme.com/270102/p4",
+   "summary": "Joshua Franklin / Financial Times : Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats — Salaries stretch into millions…",
+   "source": "Techmeme",
+   "category": "Security",
+   "when": "2027-01-02T07:31:09+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
+  {
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI.",
+   "source": "The Hacker News",
+   "category": "Security",
+   "when": "2027-01-02T01:52:58+00:00",
+   "batch": "2027-01-02T09:23:12+00:00"
+  },
   {
    "title": "Claude Opus 5.6 built user tracking in 25 of 25 tests, researcher finds",
    "url": "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
@@ -1332,114 +1440,6 @@
    "category": "Tech",
    "when": "2026-12-27T08:52:00+00:00",
    "batch": "2026-12-27T09:02:13+00:00"
-  },
-  {
-   "title": "NetBSD The operating system that refuses to retire",
-   "url": "https://yespress.io/netbsd",
-   "summary": "Comments.",
-   "source": "Lobsters",
-   "category": "Tech",
-   "when": "2026-12-27T08:03:08+00:00",
-   "batch": "2026-12-27T09:02:13+00:00"
-  },
-  {
-   "title": "Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more",
-   "url": "https://www.livemint.com/technology/discounts-on-apple-products-vijay-sales-offers-for-premium-iphones-and-macbooks-check-no-cost-emi-options-and-more-11798356644328.html",
-   "summary": "Vijay Sales is offering discounts of up to 10% on select iPhone 18 Pro and Pro Max models, with prices starting at ₹1,53,390 and a listed ₹12,000 bank offer.",
-   "source": "Livemint Tech",
-   "category": "Tech",
-   "when": "2026-12-27T07:38:49+00:00",
-   "batch": "2026-12-27T09:02:13+00:00"
-  },
-  {
-   "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
-   "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
-   "summary": "Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
-   "source": "YourStory",
-   "category": "Startups",
-   "when": "2026-12-27T08:36:41+00:00",
-   "batch": "2026-12-27T09:02:13+00:00"
-  },
-  {
-   "title": "Ola’s Financial Troubles Are Coming Full Circle",
-   "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
-   "summary": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.",
-   "source": "Inc42",
-   "category": "Startups",
-   "when": "2026-12-27T01:30:35+00:00",
-   "batch": "2026-12-27T09:02:13+00:00"
-  },
-  {
-   "title": "Queen’s Domain review: A love letter to old-school RPGs that reignited my love for exploration",
-   "url": "https://www.digitaltrends.com/gaming/queens-domain-game-review/",
-   "summary": "Queens’s Domain is a retro fantasy action RPG with traversal-focused exploration developed by Freshly Baked Games, a two-person indie studio that started working on this project 3 years ago.",
-   "source": "Digital Trends",
-   "category": "Gadgets",
-   "when": "2026-12-27T08:57:58+00:00",
-   "batch": "2026-12-27T09:02:13+00:00"
-  },
-  {
-   "title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
-   "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
-   "summary": "Huawei has confirmed the nova 17 series will debut in China on January 5, with the wide nova 17 View as the only model officially acknowledged so far.",
-   "source": "GSMArena",
-   "category": "Gadgets",
-   "when": "2026-12-27T05:32:02+00:00",
-   "batch": "2026-12-27T09:02:13+00:00"
-  },
-  {
-   "title": "AI-driven cyberattacks cut across sectors in 2026",
-   "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
-   "summary": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024.",
-   "source": "YourStory",
-   "category": "Security",
-   "when": "2026-12-27T08:19:48+00:00",
-   "batch": "2026-12-27T09:02:13+00:00"
-  },
-  {
-   "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
-   "url": "https://www.techmeme.com/261227/p5",
-   "summary": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan — Hackers using AI tools attacked settlement accounts…",
-   "source": "Techmeme",
-   "category": "Security",
-   "when": "2026-12-27T06:30:45+00:00",
-   "batch": "2026-12-27T09:02:13+00:00"
-  },
-  {
-   "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-   "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
-   "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models.",
-   "source": "InfoQ",
-   "category": "AI",
-   "when": "2026-12-26T20:19:00+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
-   "url": "https://www.techmeme.com/261226/p9",
-   "summary": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry — Traditionally…",
-   "source": "Techmeme",
-   "category": "AI",
-   "when": "2026-12-26T20:10:03+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
-   "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
-   "summary": "How you can build a skill in Claude to set up a consistent design for all your dashboards.",
-   "source": "Towards Data Science",
-   "category": "Data Science",
-   "when": "2026-12-26T11:09:00+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
-  },
-  {
-   "title": "Maximum likelihood for any Machine Learning model, with hyperparameters as the parameters: a suggestion for a generalization of GLMs, Pt.2",
-   "url": "https://www.r-bloggers.com/2026/12/maximum-likelihood-for-any-machine-learning-model-with-hyperparameters-as-the-parameters-a-suggestion-for-a-generalization-of-glms-pt-2/",
-   "summary": "Take the likelihoods of glmnet, replace the linear predictor by the predictions of any model, and evaluate them on held-out data. The hyperparameters become the parameters to estimate, and tuning becomes maximum likelihood. Pt.2.",
-   "source": "R-bloggers",
-   "category": "Data Science",
-   "when": "2026-12-26T00:00:00+00:00",
-   "batch": "2026-12-26T20:59:14+00:00"
   }
  ]
 }

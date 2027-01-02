@@ -1,66 +1,6 @@
 {
 "sent": [
 {
-"u": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
-"t": "FarMart Nets $35 Mn To Scale AI Stack",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.techmeme.com/261202/p44",
-"t": "OpenAI and SpaceX reach an agreement to bring OpenAI models to Grok Build, formerly Cursor; OpenAI said in August it planned to stop providing models to Cursor (Carlos Méndez/Reuters)",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.techmeme.com/261202/p41",
-"t": "Snowflake reports Q3 revenue up 43% YoY to $1.74B, vs. $1.65B est., raises FY 2027 guidance, and expands its Azure partnership; SNOW jumps 7%+ after hours (Harshita Mary Varghese/Reuters)",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
-"t": "Incremental rewind with Spark Declarative Pipelines",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.r-bloggers.com/2026/12/lontologie-a-lere-de-lia-agentique/",
-"t": "L’Ontologie à l’ère de l’IA Agentique",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
-"t": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.sqlbi.com/tv/handling-blank-dates-in-dax/",
-"t": "Handling blank dates in DAX",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.metabase.com/blog/dataconnect-2026-recap",
-"t": "DataConnect 2026 recap: what data leaders said about trust and AI",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-"t": "Tim Teter, Nvidia’s Top Lawyer, Testifies to Congress Behind Closed Doors",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://entrackr.com/news/agrifood-services-platform-farmart-raises-35-mn-in-series-c-round-12860927",
-"t": "Agrifood services platform FarMart raises $35 Mn in Series C round",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.gsmarena.com/pixel_11_pros_hilight_gets_support_for_priority_notifications_in_android_17_beta-news-75738.php",
-"t": "Pixel 11 Pro's HiLight gets support for priority notifications in Android 17 beta",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
-"u": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-"t": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-"ts": "2026-12-03T00:44:51.687431+00:00"
-},
-{
 "u": "https://www.techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making",
 "t": "Palantir signs another major government defense deal — Poland picks controversial AI firm for military decision-making",
 "ts": "2026-12-04T03:22:02.814036+00:00"
@@ -3659,6 +3599,66 @@
 "u": "https://gizmodo.com/virginia-becomes-the-latest-state-to-declare-a-state-of-emergency-over-cyberattacks-2000859372",
 "t": "Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks",
 "ts": "2027-01-01T18:56:27.883672+00:00"
+},
+{
+"u": "https://simonwillison.net/2027/Jan/2/trivial/",
+"t": "No more trivial problems",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp",
+"t": "Bengaluru Residents Want Potholes Fixed. Their AI Agents are Calling BBMP",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://www.techmeme.com/270102/p3",
+"t": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://www.livemint.com/technology/tech-news/from-xiaomi-18-pro-to-redmi-s-special-edition-note-17-here-s-a-list-of-smartphones-expected-to-launch-next-week-11798879833258.html",
+"t": "From Xiaomi 18 Pro to Redmi’s special edition Note 17: Here’s a list of smartphones expected to launch next week",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://www.bloomberg.com/news/articles/2027-01-02/china-tightens-oversight-of-mini-app-commerce-platforms",
+"t": "China Tightens Oversight of Mini-App Commerce Platforms",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://tech.slashdot.org/story/26/12/30/0134253/200-feet-away-from-hell-living-next-door-to-a-data-center",
+"t": "'200 Feet Away From Hell': Living Next Door To a Data Center",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-28-jan-02-12979264",
+"t": "Funding and acquisitions in Indian startups this week [Dec 28- Jan 02",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
+"t": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://www.gsmarena.com/deal_the_xiaomi_18_pro_and_18_pro_max_are_up_to_100_off-news-76140.php",
+"t": "Deal: the Xiaomi 18 Pro and 18 Pro Max are up to £150 off",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://www.digitaltrends.com/cool-tech/tesla-optimus-gen-3-humanoid-finally-kicks-off-though-owning-one-remains-a-distant-dream/",
+"t": "Tesla Optimus Gen 3 humanoid wants you to believe it’s doing everything on its own this time",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://www.techmeme.com/270102/p4",
+"t": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+"ts": "2027-01-02T09:23:12.833332+00:00"
+},
+{
+"u": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+"t": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+"ts": "2027-01-02T09:23:12.833332+00:00"
 }
 ]
 }
